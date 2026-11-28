@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-11-28T04:23:13+08:00
-- Requested window: 2026-11-27 to 2026-11-28
+- Generated at: 2026-11-29T03:12:26+08:00
+- Requested window: 2026-11-28 to 2026-11-29
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-11-27 to 2026-11-28
-- Generated at: 2026-11-28T04:22:53.494977+08:00
-- 窗口: 2026-11-27 至 2026-11-28
-- GitHub 增量: 531 commits / 0 releases
-- 最近 push: 2026-11-27
+- Window: 2026-11-28 to 2026-11-29
+- Generated at: 2026-11-29T03:12:07.102799+08:00
+- 窗口: 2026-11-28 至 2026-11-29
+- GitHub 增量: 526 commits / 1 releases
+- 最近 push: 2026-11-28
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(linux): add desktop-managed shortcut sessions (#158554)
-  - feat: let Learn from Memory imports continue where they stopped (#206325)
-  - feat(ios): add the Control UI's wording for tool calls (#206463)
-  - feat(ios): new app icons for iPhone and Apple Watch, release and debug (#206450)
-  - feat(gateway): stop a person's started work when a writer removes or lowers their access (#206813)
-  - feat: let nine more doctor --fix steps tell when they have nothing to do (#206557)
-  - feat(clawrouter): consume qualified native Google image offers (#192223)
-  - feat(android): add smaller architecture-specific APKs (#154942)
+  - Trusted-proxy authentication: add opt-in Cloudflare Access JWT verification instead of relying only on forwarded identity headers. (#200376). Fixes #200361 Thanks @daniel-lxs. [v2026.12.1-beta.1]
+  - Automations: back off when a provider pushes back, allow up to eight extra runs when memory permits, and name new jobs from their prompts. (#197395, #197394, #201184) Thanks @daniel-lxs and @vyctorbrzezowski. [v2026.12.1-beta.1]
+  - Providers: add Nano Banana 2.1 image generation and route qualified Bedrock Converse streams through ClawRouter. (#200468, #192450) Thanks @markmcd, @obviyus, and @vincentkoc. [v2026.12.1-beta.1]
+  - feat: let the managed GitHub tool add PR assignees (#207377)
+  - feat: rename saved model accounts in Models (#203237)
+  - feat(ios): Talk lives in the composer card, with mute, camera, End and a language choice (#206685)
+  - feat(ios): one toast for the whole app, with Undo and Try again (#206682)
+  - feat(ios): connection problems show in one strip above the composer, named by host (#206678)
 - Fixes and constraints:
-  - fix(telegram): tell users when a reply will resume after restart (#206839)
-  - fix: label conversation data in system updates
-  - fix(agents): watch every model for repetitive output (#206896)
-  - fix: tell context engines when you run /compact and explain no-op results (#206909)
-  - fix(infra): join the shared worker host at terminal native close (#206930)
-  - fix: check that gateway turns stop when a member loses access (#206923)
-  - fix(browser): restore AI snapshot query coverage (#191685)
-  - fix(ui): calculate usage throughput from timed turns (#200699)
+  - fix(ios): align unread dots and running indicators in the sidebar (#207474)
+  - fix(ci): reuse prepared modules in the Gateway watchdog test
+  - fix(ios): distinguish Ultrafast from Fast in chat (#207471)
+  - fix(ui): make browser checks reliable for legacy comments and returning to latest (#207664)
+  - fix: restore the glass circle around the iOS chat menu (#207467)
+  - fix: show agents the requester's verified GitHub profile (#196833)
+  - fix: restore Doctor’s archive interruption test coverage (#207648)
+  - fix(ui): open chat actions on the first tap in mobile WebKit (#207433)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

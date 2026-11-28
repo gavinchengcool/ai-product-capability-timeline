@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-11-29T03:12:07.102799+08:00",
+  "window": {
+    "start_local": "2026-11-28T03:12:07.102799+08:00",
+    "end_local": "2026-11-29T03:12:07.102799+08:00",
+    "start_utc": "2026-11-27T19:12:07Z",
+    "end_utc": "2026-11-28T19:12:07Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 395370,
+    "forks": 83005,
+    "open_issues": 9452,
+    "pushed_at": "2026-11-28T19:11:49Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.1-beta.1",
+      "published_at": "2026-11-28T00:21:04Z",
+      "name": "openclaw 2026.12.1-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1"
+    }
+  ],
+  "commit_count": 526,
+  "commit_headlines": [
+    "test(agents): isolate explicit silence preference (#207564)",
+    "test(gateway): remove retired update error tests (#207556)",
+    "fix(ios): align unread dots and running indicators in the sidebar (#207474)",
+    "fix(ci): reuse prepared modules in the Gateway watchdog test",
+    "fix(ios): distinguish Ultrafast from Fast in chat (#207471)",
+    "fix(ui): make browser checks reliable for legacy comments and returning to latest (#207664)",
+    "improve(ui): show OAuth providers first in the Models catalog (#207662)",
+    "fix: restore the glass circle around the iOS chat menu (#207467)",
+    "fix: show agents the requester's verified GitHub profile (#196833)",
+    "fix: restore Doctor’s archive interruption test coverage (#207648)",
+    "fix(ui): open chat actions on the first tap in mobile WebKit (#207433)",
+    "test(gateway): move update admission tests to the current handler (#207545)",
+    "fix: keep plugin handover tests working after repeated tool calls (#207634)",
+    "fix: show the terminal an agent opens instead of an empty-looking session list (#207654)",
+    "fix(ci): check the current iOS Settings navigation in the screenshot guard",
+    "fix(agents): run sessions_spawn children in one-shot agent --local (#207557)",
+    "fix: show provider refusals after tool work",
+    "fix(ios): restore the toast action typography token (#207629)",
+    "refactor(ui): parse each Settings search once (#207372)",
+    "fix(ci): remove the unused model setup test fixture",
+    "fix(ui): keep your place when scrolling older chat history",
+    "refactor(ui): remove dead navigation, Ask OpenClaw, Dashboards and Meetings text (#201417)",
+    "test(projects): keep the refresh timeout case off a 60 ms budget for real Git (#207632)",
+    "fix(ui): preload the model picker in the locked model test (#207627)",
+    "fix(codex): stop detached children during forced Linux shutdown (#207578)",
+    "refactor(update): remove native post-activation Doctor subprocess (#207585)",
+    "test(ui): await the lazy Chat notice before asserting its text (#207623)",
+    "test(agents): isolate non-vision image rejection (#207533)",
+    "test(gateway): start the auth-removal Gateway under process custody like production (#207615)",
+    "improve(ui): unify first-run model setup onto the Models page (#207591)",
+    "fix(models): make sign-in menus searchable with consistent provider ordering (#171889)",
+    "test(ui): wait for provider config after reload in remove-offline e2e (#207613)",
+    "refactor(ui): resolve agent redirect paths only when needed (#207371)",
+    "test(agents): await stale auth refresh before checking rotation (#207524)",
+    "refactor: prepare automation form suggestions in one place (#207367)",
+    "test(gateway): verify the cron bind parameter rejection (#207523)",
+    "docs: add 2026.11.11 patch release notes (#205753)",
+    "test: retire the database process role between test files (#207606)",
+    "fix(qa): isolate legacy node recovery from finalization load (#186141)",
+    "test(agents): remove unused private fixture branches (#207511)",
+    "fix(anthropic): show Claude CLI quota usage from the native login (#207543)",
+    "test(agents): consolidate output-limit recovery cases (#207519)",
+    "test(agents): guard targeted alias lookup in equality test (#207518)",
+    "fix(ui): give long Logbook activity titles room to wrap (#203822)",
+    "fix: let pasted images attach in the terminal composer (#207598)",
+    "fix: make iPhone chat tests interact with visible controls (#207370)",
+    "fix(control-ui): keep assistant display content out of the Chat boot chunk (#207592)",
+    "fix: recognize the current resume message in Gateway restart QA (#207440)",
+    "test(codex): pin agents.enabled false after sessions_spawn became the only subagent surface (#207595)",
+    "fix: keep the Logbook capture ID compact until opened (#203806)"
+  ],
+  "feature_items": [
+    "Trusted-proxy authentication: add opt-in Cloudflare Access JWT verification instead of relying only on forwarded identity headers. (#200376). Fixes #200361 Thanks @daniel-lxs. [v2026.12.1-beta.1]",
+    "Automations: back off when a provider pushes back, allow up to eight extra runs when memory permits, and name new jobs from their prompts. (#197395, #197394, #201184) Thanks @daniel-lxs and @vyctorbrzezowski. [v2026.12.1-beta.1]",
+    "Providers: add Nano Banana 2.1 image generation and route qualified Bedrock Converse streams through ClawRouter. (#200468, #192450) Thanks @markmcd, @obviyus, and @vincentkoc. [v2026.12.1-beta.1]",
+    "feat: let the managed GitHub tool add PR assignees (#207377)",
+    "feat: rename saved model accounts in Models (#203237)",
+    "feat(ios): Talk lives in the composer card, with mute, camera, End and a language choice (#206685)",
+    "feat(ios): one toast for the whole app, with Undo and Try again (#206682)",
+    "feat(ios): connection problems show in one strip above the composer, named by host (#206678)",
+    "feat(ios): chat details as a session profile with media, files and automations (#206676)",
+    "feat(ios): search everything from a full screen with the field at the bottom (#206663)",
+    "feat(ios): Settings pages for tools, chat display, your profile and notifications (#206656)",
+    "feat(ios): approve a command from a card that answers its own request (#206655)",
+    "feat(ios): a message sends at the tap and its state replaces its time (#206643)",
+    "feat(ios): the composer's + opens a sheet with camera, recent photos, skills and connectors (#206621)",
+    "feat(ios): pull request pills open a page with checks and Open on GitHub (#206640)",
+    "feat(ios): read and edit a chat's Goal in its sheet (#206638)",
+    "feat(ios): the working line says what the agent is doing (#206629)",
+    "feat(ios): activity pills above the composer, and a Subagents sheet that can stop a run (#206639)",
+    "feat(ios): tool rows say what each call did and open a timeline sheet (#206602)",
+    "feat(ios): sign in to model providers and set effort from the model sheet (#206613)",
+    "feat(ios): a sidebar with pins, and Sessions grouped by what needs you (#206666)",
+    "feat: let memory search index only supported media when requested (#206615)",
+    "feat(ios): pick a model in a system sheet, with an effort bar over the composer (#206616)",
+    "feat(ios): a sent message rises from the composer, and times show while dragging left (#206521)",
+    "feat(ios): sent videos play inline in the chat (#206514)",
+    "feat(ios): the chat header shows the agent and title, a more menu, and fits landscape (#206519)",
+    "feat(ios): photos sit above the bubble and open in a viewer that grows from the thumbnail (#206507)",
+    "feat(ios): messages read like the web, with quotes, softer links and Show more (#206506)",
+    "feat(ios): choose a chat's access and web search in a permissions sheet (#206532)",
+    "feat(status): say when the last request sent no prompt cache key (#207050)"
+  ],
+  "fix_items": [
+    "fix(ios): align unread dots and running indicators in the sidebar (#207474)",
+    "fix(ci): reuse prepared modules in the Gateway watchdog test",
+    "fix(ios): distinguish Ultrafast from Fast in chat (#207471)",
+    "fix(ui): make browser checks reliable for legacy comments and returning to latest (#207664)",
+    "fix: restore the glass circle around the iOS chat menu (#207467)",
+    "fix: show agents the requester's verified GitHub profile (#196833)",
+    "fix: restore Doctor’s archive interruption test coverage (#207648)",
+    "fix(ui): open chat actions on the first tap in mobile WebKit (#207433)",
+    "fix: keep plugin handover tests working after repeated tool calls (#207634)",
+    "fix: show the terminal an agent opens instead of an empty-looking session list (#207654)",
+    "fix(ci): check the current iOS Settings navigation in the screenshot guard",
+    "fix(agents): run sessions_spawn children in one-shot agent --local (#207557)",
+    "fix: show provider refusals after tool work",
+    "fix(ios): restore the toast action typography token (#207629)",
+    "fix(ci): remove the unused model setup test fixture",
+    "fix(ui): keep your place when scrolling older chat history",
+    "fix(ui): preload the model picker in the locked model test (#207627)",
+    "fix(codex): stop detached children during forced Linux shutdown (#207578)",
+    "fix(models): make sign-in menus searchable with consistent provider ordering (#171889)",
+    "fix(qa): isolate legacy node recovery from finalization load (#186141)",
+    "fix(anthropic): show Claude CLI quota usage from the native login (#207543)",
+    "fix(ui): give long Logbook activity titles room to wrap (#203822)",
+    "fix: let pasted images attach in the terminal composer (#207598)",
+    "fix: make iPhone chat tests interact with visible controls (#207370)",
+    "fix(control-ui): keep assistant display content out of the Chat boot chunk (#207592)",
+    "fix: recognize the current resume message in Gateway restart QA (#207440)",
+    "fix: keep the Logbook capture ID compact until opened (#203806)",
+    "fix(memory-lancedb): keep Doctor lint and memory stats out of the table directory (#207559)",
+    "fix: keep an update's Doctor pass from locking itself out of the state database (#207535)",
+    "fix: let operators re-enable a transferred one-shot automation (#207568)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 132
+    },
+    {
+      "scope": "agents",
+      "count": 57
+    },
+    {
+      "scope": "ios",
+      "count": 40
+    },
+    {
+      "scope": "ui",
+      "count": 36
+    },
+    {
+      "scope": "test",
+      "count": 36
+    },
+    {
+      "scope": "gateway",
+      "count": 18
+    },
+    {
+      "scope": "ci",
+      "count": 18
+    },
+    {
+      "scope": "improve",
+      "count": 17
+    },
+    {
+      "scope": "channels",
+      "count": 15
+    },
+    {
+      "scope": "improve(ui)",
+      "count": 11
+    },
+    {
+      "scope": "subagents",
+      "count": 10
+    },
+    {
+      "scope": "cli",
+      "count": 9
+    },
+    {
+      "scope": "codex",
+      "count": 8
+    },
+    {
+      "scope": "update",
+      "count": 7
+    },
+    {
+      "scope": "doctor",
+      "count": 6
+    }
+  ]
+}
