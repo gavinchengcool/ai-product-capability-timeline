@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-11-29T03:12:26+08:00
-- Requested window: 2026-11-28 to 2026-11-29
+- Generated at: 2026-11-30T03:37:03+08:00
+- Requested window: 2026-11-29 to 2026-11-30
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-11-28 to 2026-11-29
-- Generated at: 2026-11-29T03:12:07.102799+08:00
-- 窗口: 2026-11-28 至 2026-11-29
-- GitHub 增量: 526 commits / 1 releases
-- 最近 push: 2026-11-28
+- Window: 2026-11-29 to 2026-11-30
+- Generated at: 2026-11-30T03:36:44.006291+08:00
+- 窗口: 2026-11-29 至 2026-11-30
+- GitHub 增量: 476 commits / 3 releases
+- 最近 push: 2026-11-29
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - Trusted-proxy authentication: add opt-in Cloudflare Access JWT verification instead of relying only on forwarded identity headers. (#200376). Fixes #200361 Thanks @daniel-lxs. [v2026.12.1-beta.1]
-  - Automations: back off when a provider pushes back, allow up to eight extra runs when memory permits, and name new jobs from their prompts. (#197395, #197394, #201184) Thanks @daniel-lxs and @vyctorbrzezowski. [v2026.12.1-beta.1]
-  - Providers: add Nano Banana 2.1 image generation and route qualified Bedrock Converse streams through ClawRouter. (#200468, #192450) Thanks @markmcd, @obviyus, and @vincentkoc. [v2026.12.1-beta.1]
-  - feat: let the managed GitHub tool add PR assignees (#207377)
-  - feat: rename saved model accounts in Models (#203237)
-  - feat(ios): Talk lives in the composer card, with mute, camera, End and a language choice (#206685)
-  - feat(ios): one toast for the whole app, with Undo and Try again (#206682)
-  - feat(ios): connection problems show in one strip above the composer, named by host (#206678)
+  - feat: choose where automations run (#201285)
+  - feat(ios): show messages with many images as a stack that opens the whole gallery (#207679)
+  - feat(huggingface): offer optional Hub tools alongside inference
+  - improve: do less work when a new Gateway log line arrives (#208163)
+  - feat: find Knowledge records when a question has an extra word or a different word form (#206642)
+  - feat(ui): offer Add to Home agent when Home sidebar is open (#207773)
+  - feat: let Knowledge add someone's email or other alias to a page without rewriting it (#207881)
+  - feat: let Knowledge learn from your Gmail through Composio (#207266)
 - Fixes and constraints:
-  - fix(ios): align unread dots and running indicators in the sidebar (#207474)
-  - fix(ci): reuse prepared modules in the Gateway watchdog test
-  - fix(ios): distinguish Ultrafast from Fast in chat (#207471)
-  - fix(ui): make browser checks reliable for legacy comments and returning to latest (#207664)
-  - fix: restore the glass circle around the iOS chat menu (#207467)
-  - fix: show agents the requester's verified GitHub profile (#196833)
-  - fix: restore Doctor’s archive interruption test coverage (#207648)
-  - fix(ui): open chat actions on the first tap in mobile WebKit (#207433)
+  - Security and credentials: keep other agents’ credentials during secrets migration, preserve configured CA trust through nested secrets egress proxies, and keep a disabled browser off when only hardening relay authentication. (#198880, #206439, #203137) Related #196381, #135955, #202959 Thanks @RomneyDa, @dananotech, @JD8855122, and @mulderp82. [v2026.12.1-beta.2]
+  - fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)
+  - fix: check recorded automation owners before running (#201287)
+  - fix: keep unrelated tools running when a batch hits the repeat limit
+  - fix: avoid waiting for immutable update records during Gateway startup (#208471)
+  - fix: keep Matrix DM replies in the original thread (#208128)
+  - fix: ask for an agent before Linux Quick Chat sends (#208431)
+  - fix: preserve child completion inputs across Gateway restarts (#208367)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

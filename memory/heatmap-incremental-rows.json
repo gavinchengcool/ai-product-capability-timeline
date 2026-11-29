@@ -3490,5 +3490,20 @@
     },
     "source": "daily-incremental",
     "generatedAt": "2026-11-29T03:12:07.102799+08:00"
+  },
+  {
+    "date": "2026-11-30",
+    "stage": "openclaw",
+    "summary": "移动端入口、gateway / 会话控制面、Docker / 运维、browser / tools继续增强，最近一天的增量也并入主矩阵。",
+    "axisEntries": {
+      "models": "",
+      "tools": "Browser existing-session / MCP attach 模式继续简化并加固。",
+      "devices": "Android settings UI、dark theme 和扫码体验继续迭代。 iOS onboarding welcome pager 进入主线。 macOS canvas actions 被进一步限制到 trusted surfaces。",
+      "control": "Gateway health monitor、pairing 与 watch 链路继续打磨。 Session / plugin 路由与配置基线继续收敛。",
+      "security": "",
+      "ops": "服务重装、重启与 cleanup 路径继续修补。"
+    },
+    "source": "daily-incremental",
+    "generatedAt": "2026-11-30T03:36:44.006291+08:00"
   }
 ]
