@@ -1,21 +1,21 @@
 # OpenClaw GitHub Snapshot
 
-生成时间：2026-11-30T03:36:44.006291+08:00
+生成时间：2026-12-01T08:28:07.155230+08:00
 
 ## Repo Snapshot
 
 - Repo: `openclaw/openclaw`
 - Created at: 2025-11-24T10:16:47Z
-- Last pushed at: 2026-11-29T19:35:32Z
-- Stars: 395433
-- Forks: 83032
-- Open issues: 9578
+- Last pushed at: 2026-12-01T00:27:16Z
+- Stars: 395486
+- Forks: 83037
+- Open issues: 9506
 - Default branch: `main`
 - Description: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 ## Release Snapshot
 
-- Stable releases sampled: 56
+- Stable releases sampled: 55
 - Latest stable release: `v2026.11.12` published 2026-11-29T05:53:09Z
 
 ## Recent Stable Releases

@@ -1,113 +1,99 @@
 window.OPENCLAW_LATEST_DELTA = {
-  "generatedAt": "2026-11-30T03:36:44.006291+08:00",
+  "generatedAt": "2026-12-01T08:28:07.155230+08:00",
   "window": {
-    "start_local": "2026-11-29T03:36:44.006291+08:00",
-    "end_local": "2026-11-30T03:36:44.006291+08:00",
-    "start_utc": "2026-11-28T19:36:44Z",
-    "end_utc": "2026-11-29T19:36:44Z"
+    "start_local": "2026-11-30T08:28:07.155230+08:00",
+    "end_local": "2026-12-01T08:28:07.155230+08:00",
+    "start_utc": "2026-11-30T00:28:07Z",
+    "end_utc": "2026-12-01T00:28:07Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395433,
-    "forks": 83032,
-    "open_issues": 9578,
-    "pushed_at": "2026-11-29T19:35:32Z"
+    "stars": 395486,
+    "forks": 83037,
+    "open_issues": 9506,
+    "pushed_at": "2026-12-01T00:27:16Z"
   },
   "summary": {
-    "commitCount": 476,
-    "releaseCount": 3,
-    "stableReleaseCount": 2,
+    "commitCount": 769,
+    "releaseCount": 1,
+    "stableReleaseCount": 0,
     "betaReleaseCount": 1,
-    "stars": 395433,
-    "forks": 83032,
-    "openIssues": 9578
+    "stars": 395486,
+    "forks": 83037,
+    "openIssues": 9506
   },
   "releases": [
     {
-      "tag_name": "v2026.11.12",
-      "published_at": "2026-11-29T05:53:09Z",
-      "name": "openclaw 2026.11.12",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"
-    },
-    {
-      "tag_name": "v2026.12.1-beta.2",
-      "published_at": "2026-11-29T18:58:37Z",
-      "name": "openclaw 2026.12.1-beta.2",
+      "tag_name": "v2026.12.1-beta.3",
+      "published_at": "2026-11-30T21:45:01Z",
+      "name": "openclaw 2026.12.1-beta.3",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
-    },
-    {
-      "tag_name": "v2026.11.11",
-      "published_at": "2026-11-29T00:48:37Z",
-      "name": "openclaw 2026.11.11",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3"
     }
   ],
   "featureItems": [
-    "feat: choose where automations run (#201285)",
-    "feat(ios): show messages with many images as a stack that opens the whole gallery (#207679)",
-    "feat(huggingface): offer optional Hub tools alongside inference",
-    "improve: do less work when a new Gateway log line arrives (#208163)",
-    "feat: find Knowledge records when a question has an extra word or a different word form (#206642)",
-    "feat(ui): offer Add to Home agent when Home sidebar is open (#207773)",
-    "feat: let Knowledge add someone's email or other alias to a page without rewriting it (#207881)",
-    "feat: let Knowledge learn from your Gmail through Composio (#207266)"
+    "feat(ui): separate dictation and Talk buttons in the chat composer (#204505)",
+    "feat: snooze child sessions without snoozing their parents",
+    "feat(talk): let Talk choose its own speech-to-text provider (#204674)",
+    "feat(apple): add Talk status chimes (#204362)",
+    "feat(ui): warn a day before a Google AI Ultra plan sign-in ends (#209270)",
+    "feat(google): finish plan sign-in from another computer and show its weekly end (#208965)",
+    "feat(doctor): move Google AI Ultra plan pilot state to the google provider (#208966)",
+    "feat(google): sign in with Google AI Ultra plan (#208947)"
   ],
   "fixItems": [
-    "Security and credentials: keep other agents’ credentials during secrets migration, preserve configured CA trust through nested secrets egress proxies, and keep a disabled browser off when only hardening relay authentication. (#198880, #206439, #203137) Related #196381, #135955, #202959 Thanks @RomneyDa, @dananotech, @JD8855122, and @mulderp82. [v2026.12.1-beta.2]",
-    "fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)",
-    "fix: check recorded automation owners before running (#201287)",
-    "fix: keep unrelated tools running when a batch hits the repeat limit",
-    "fix: avoid waiting for immutable update records during Gateway startup (#208471)",
-    "fix: keep Matrix DM replies in the original thread (#208128)",
-    "fix: ask for an agent before Linux Quick Chat sends (#208431)",
-    "fix: preserve child completion inputs across Gateway restarts (#208367)"
+    "fix(node): show the size of rejected workspace uploads (#209677)",
+    "perf(ci): scope root-test lint to qualified consumers (#209669)",
+    "fix(infra): exercise synchronous lock failures in tests (#209506)",
+    "perf(ci): avoid redundant database guard traversals (#209668)",
+    "fix(ci): keep the MCP catalog failure helper private (#209666)",
+    "fix: explain pending worker results in the Processes panel (#209662)",
+    "fix(ci): keep performance schema probes working without ripgrep (#209650)",
+    "fix: skip lookalike app names when setup finds an exact match (#209636)"
   ],
   "topScopes": [
     {
       "scope": "fix",
-      "count": 196
+      "count": 215
+    },
+    {
+      "scope": "ci",
+      "count": 73
     },
     {
       "scope": "ui",
-      "count": 54
+      "count": 62
     },
     {
       "scope": "gateway",
-      "count": 33
-    },
-    {
-      "scope": "improve",
-      "count": 16
-    },
-    {
-      "scope": "infra",
-      "count": 15
-    },
-    {
-      "scope": "agents",
-      "count": 14
+      "count": 51
     },
     {
       "scope": "ios",
-      "count": 11
+      "count": 28
     },
     {
-      "scope": "workboard",
-      "count": 8
+      "scope": "agents",
+      "count": 21
+    },
+    {
+      "scope": "test",
+      "count": 20
+    },
+    {
+      "scope": "improve(ci)",
+      "count": 19
     }
   ],
   "headlineCommits": [
-    "test(gateway): remove unused steering cancellation default (#208173)",
-    "chore(release): close out 2026.11.12 on main (#208158)",
-    "fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)",
-    "fix: check recorded automation owners before running (#201287)",
-    "fix: keep unrelated tools running when a batch hits the repeat limit",
-    "fix: avoid waiting for immutable update records during Gateway startup (#208471)",
-    "feat: choose where automations run (#201285)",
-    "fix: keep Matrix DM replies in the original thread (#208128)"
+    "fix(node): show the size of rejected workspace uploads (#209677)",
+    "improve: reduce sidebar work when busy sessions change (#209644)",
+    "chore(ui): refresh control ui locales (#209682)",
+    "test(commands): remove unused fixture parameter defaults (#207848)",
+    "test(ci): register nested snooze proof as a private-server UI e2e (#209664)",
+    "perf(ci): scope root-test lint to qualified consumers (#209669)",
+    "fix(infra): exercise synchronous lock failures in tests (#209506)",
+    "feat(ui): separate dictation and Talk buttons in the chat composer (#204505)"
   ],
   "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
 };

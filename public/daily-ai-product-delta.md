@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-11-30T03:37:03+08:00
-- Requested window: 2026-11-29 to 2026-11-30
+- Generated at: 2026-12-01T08:28:25+08:00
+- Requested window: 2026-11-30 to 2026-12-01
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-11-29 to 2026-11-30
-- Generated at: 2026-11-30T03:36:44.006291+08:00
-- 窗口: 2026-11-29 至 2026-11-30
-- GitHub 增量: 476 commits / 3 releases
-- 最近 push: 2026-11-29
+- Window: 2026-11-30 to 2026-12-01
+- Generated at: 2026-12-01T08:28:07.155230+08:00
+- 窗口: 2026-11-30 至 2026-12-01
+- GitHub 增量: 769 commits / 1 releases
+- 最近 push: 2026-12-01
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat: choose where automations run (#201285)
-  - feat(ios): show messages with many images as a stack that opens the whole gallery (#207679)
-  - feat(huggingface): offer optional Hub tools alongside inference
-  - improve: do less work when a new Gateway log line arrives (#208163)
-  - feat: find Knowledge records when a question has an extra word or a different word form (#206642)
-  - feat(ui): offer Add to Home agent when Home sidebar is open (#207773)
-  - feat: let Knowledge add someone's email or other alias to a page without rewriting it (#207881)
-  - feat: let Knowledge learn from your Gmail through Composio (#207266)
+  - feat(ui): separate dictation and Talk buttons in the chat composer (#204505)
+  - feat: snooze child sessions without snoozing their parents
+  - feat(talk): let Talk choose its own speech-to-text provider (#204674)
+  - feat(apple): add Talk status chimes (#204362)
+  - feat(ui): warn a day before a Google AI Ultra plan sign-in ends (#209270)
+  - feat(google): finish plan sign-in from another computer and show its weekly end (#208965)
+  - feat(doctor): move Google AI Ultra plan pilot state to the google provider (#208966)
+  - feat(google): sign in with Google AI Ultra plan (#208947)
 - Fixes and constraints:
-  - Security and credentials: keep other agents’ credentials during secrets migration, preserve configured CA trust through nested secrets egress proxies, and keep a disabled browser off when only hardening relay authentication. (#198880, #206439, #203137) Related #196381, #135955, #202959 Thanks @RomneyDa, @dananotech, @JD8855122, and @mulderp82. [v2026.12.1-beta.2]
-  - fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)
-  - fix: check recorded automation owners before running (#201287)
-  - fix: keep unrelated tools running when a batch hits the repeat limit
-  - fix: avoid waiting for immutable update records during Gateway startup (#208471)
-  - fix: keep Matrix DM replies in the original thread (#208128)
-  - fix: ask for an agent before Linux Quick Chat sends (#208431)
-  - fix: preserve child completion inputs across Gateway restarts (#208367)
+  - fix(node): show the size of rejected workspace uploads (#209677)
+  - perf(ci): scope root-test lint to qualified consumers (#209669)
+  - fix(infra): exercise synchronous lock failures in tests (#209506)
+  - perf(ci): avoid redundant database guard traversals (#209668)
+  - fix(ci): keep the MCP catalog failure helper private (#209666)
+  - fix: explain pending worker results in the Processes panel (#209662)
+  - fix(ci): keep performance schema probes working without ripgrep (#209650)
+  - fix: skip lookalike app names when setup finds an exact match (#209636)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

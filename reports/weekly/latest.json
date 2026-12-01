@@ -1,200 +1,186 @@
 {
-  "generated_at": "2026-11-30T03:36:44.006291+08:00",
+  "generated_at": "2026-12-01T08:28:07.155230+08:00",
   "window": {
-    "start_local": "2026-11-29T03:36:44.006291+08:00",
-    "end_local": "2026-11-30T03:36:44.006291+08:00",
-    "start_utc": "2026-11-28T19:36:44Z",
-    "end_utc": "2026-11-29T19:36:44Z"
+    "start_local": "2026-11-30T08:28:07.155230+08:00",
+    "end_local": "2026-12-01T08:28:07.155230+08:00",
+    "start_utc": "2026-11-30T00:28:07Z",
+    "end_utc": "2026-12-01T00:28:07Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395433,
-    "forks": 83032,
-    "open_issues": 9578,
-    "pushed_at": "2026-11-29T19:35:32Z"
+    "stars": 395486,
+    "forks": 83037,
+    "open_issues": 9506,
+    "pushed_at": "2026-12-01T00:27:16Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.11.12",
-      "published_at": "2026-11-29T05:53:09Z",
-      "name": "openclaw 2026.11.12",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"
-    },
-    {
-      "tag_name": "v2026.12.1-beta.2",
-      "published_at": "2026-11-29T18:58:37Z",
-      "name": "openclaw 2026.12.1-beta.2",
+      "tag_name": "v2026.12.1-beta.3",
+      "published_at": "2026-11-30T21:45:01Z",
+      "name": "openclaw 2026.12.1-beta.3",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
-    },
-    {
-      "tag_name": "v2026.11.11",
-      "published_at": "2026-11-29T00:48:37Z",
-      "name": "openclaw 2026.11.11",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3"
     }
   ],
-  "commit_count": 476,
+  "commit_count": 769,
   "commit_headlines": [
-    "test(gateway): remove unused steering cancellation default (#208173)",
-    "chore(release): close out 2026.11.12 on main (#208158)",
-    "fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)",
-    "fix: check recorded automation owners before running (#201287)",
-    "fix: keep unrelated tools running when a batch hits the repeat limit",
-    "fix: avoid waiting for immutable update records during Gateway startup (#208471)",
-    "feat: choose where automations run (#201285)",
-    "fix: keep Matrix DM replies in the original thread (#208128)",
-    "fix: ask for an agent before Linux Quick Chat sends (#208431)",
-    "test(gateway): remove unused steering fallback default (#208181)",
-    "fix: preserve child completion inputs across Gateway restarts (#208367)",
-    "fix(android): avoid scanning system CAs before pinned Gateway connections (#208425)",
-    "fix: dismiss passkey prompts from the remote Browser panel (#208407)",
-    "fix: keep plugin migrations out of early update preparation (#208473)",
-    "fix(gateway): keep the access-loss notice out of a reset conversation (#208495)",
-    "fix(macos): recover credentials from the legacy app directory (#208315)",
-    "test(gateway): remove unused request fixture default (#208180)",
-    "fix(ui): keep desktop chat Details from failing after shell recovery (#208485)",
-    "fix: tell sessions_send notify callers when the target's event queue is full (#208411)",
-    "fix: stop switching models when a session entry changes during a turn (#208480)",
-    "fix: retain callers in main-thread stall profiles (#208503)",
-    "docs: show where to find run status in Threads (#208486)",
-    "fix(packaging): preserve root Ciao when packing hardlinked dependencies (#201049)",
-    "fix: keep the sidebar reload test’s pins in its owner filter (#208510)",
-    "feat(ios): show messages with many images as a stack that opens the whole gallery (#207679)",
-    "fix: report image size presets without marking them ignored (#208436)",
-    "test(gateway): remove unused request fixture defaults (#208141)",
-    "fix: keep unrelated work going during background waits",
-    "fix(ollama): preserve model namespaces and custom-provider shortcuts (#208401)",
-    "fix: keep agent work moving past recoverable setup failures",
-    "fix: tell browser users when to retry after throttling",
-    "fix: model empty announcements in the stream script checkpoint test (#208482)",
-    "test(gateway): remove unreachable approval-reader branches (#208148)",
-    "chore(ui): refresh control ui locales (#208500)",
-    "fix: check the current notice for revoked runs after restart (#208484)",
-    "test(gateway): remove unused injection source defaults (#208171)",
-    "fix: exercise the parent’s final check in child-handoff tests (#208478)",
-    "fix: report skipped manual automation runs without timing out (#208453)",
-    "fix(ios): show the chat's name and actions for older chats (#207694)",
-    "test(gateway): remove unused global identity fixture default (#208168)",
-    "fix(ios): show the chat's name in the header for older chats (#207685)",
-    "fix(memory): avoid rereading unchanged transcripts during offline backfill (#208434)",
-    "improve(ios): hop the subagent avatars only when three or more are working (#207687)",
-    "fix: let Workshop target agents on a remote Gateway (#208457)",
-    "fix(ui): show automation actions and the calendar icon in chat (#208475)",
-    "fix: restore the sidebar snapshot lint check (#208479)",
-    "fix(ios): match the Fast and Ultrafast bolts in the dial and Speed menu (#207692)",
-    "fix: keep the cached sidebar roster check reliable on a cold worker (#208461)",
-    "test(gateway): remove unused prediction fixture default (#208166)",
-    "chore(ui): refresh control ui locales (#208476)"
+    "fix(node): show the size of rejected workspace uploads (#209677)",
+    "improve: reduce sidebar work when busy sessions change (#209644)",
+    "chore(ui): refresh control ui locales (#209682)",
+    "test(commands): remove unused fixture parameter defaults (#207848)",
+    "test(ci): register nested snooze proof as a private-server UI e2e (#209664)",
+    "perf(ci): scope root-test lint to qualified consumers (#209669)",
+    "fix(infra): exercise synchronous lock failures in tests (#209506)",
+    "feat(ui): separate dictation and Talk buttons in the chat composer (#204505)",
+    "test(doctor): remove unused repair fixture defaults (#207844)",
+    "perf(ci): avoid redundant database guard traversals (#209668)",
+    "fix(ci): keep the MCP catalog failure helper private (#209666)",
+    "test(doctor): consolidate MCP working directory coverage (#207842)",
+    "fix: explain pending worker results in the Processes panel (#209662)",
+    "fix(ci): keep performance schema probes working without ripgrep (#209650)",
+    "fix: skip lookalike app names when setup finds an exact match (#209636)",
+    "fix(qa): keep Matrix encryption and thread fixtures isolated (#209655)",
+    "fix(qa): keep Linux memory samples when child processes exit (#209654)",
+    "fix(ci): isolate volume fixtures from runtime timing policy (#209651)",
+    "fix(cron): honor configured default destination at creation and in the automations tool text (#209556)",
+    "fix(ui): stabilize chat recovery and camera test fixtures (#209652)",
+    "test: tighten WhatsApp reply and plugin setup fixtures (#209640)",
+    "fix: preserve worker input timestamps across replay (#209638)",
+    "fix: finish native browser relay cleanup before closing the client (#209634)",
+    "fix: keep restart discovery within the agent scope already selected (#209629)",
+    "fix: avoid re-compacting chats when they resume from a text checkpoint (#209625)",
+    "perf(ci): reuse fixed hosted offload test plan (#209643)",
+    "perf(ci): use runtime workers for recap freshness tests (#209647)",
+    "test(infra): remove unused restart intent fixture inputs (#207658)",
+    "fix: complete realtime transcription drains and report timeouts (#209635)",
+    "fix: avoid reading the indexing backlog for transcript searches (#209614)",
+    "fix(gateway): keep the original workspace save failure (#209594)",
+    "test(outbound): remove unused message action fixture branches (#207660)",
+    "fix(ci): include talk chime keys in macOS fixture (#209569)",
+    "test(gateway): read verbatim-result history through the TUI's retrying reader (#209624)",
+    "fix(ci): avoid unrelated scans in volume test setup (#209613)",
+    "feat: snooze child sessions without snoozing their parents",
+    "fix: balance Stop and Send while dictating in New Session",
+    "improve(ci): reuse verified tooling during frozen admission (#209615)",
+    "fix(ui): reuse unchanged off-page pin trees",
+    "fix(gateway): select Stop and withdrawal work by chat membership (#209497)",
+    "test(infra): remove unused update diagnostic fixtures (#207665)",
+    "fix(ci): exercise the real-time page adapter in fixtures (#209588)",
+    "fix(ui): start speaking while browser Talk replies stream (#204595)",
+    "fix(mcp): start session stdio servers on first use (#209449)",
+    "test(outbound): remove unused fixture inputs (#207666)",
+    "improve(ci): reuse package admission fixture seeds (#209587)",
+    "fix(ci): isolate the CLI scheduler fixture (#209584)",
+    "fix(ci): assert visible session identity errors (#209583)",
+    "fix(ci): await rich composer import before browser assertions (#209576)",
+    "fix: show the missing-answer warning after one-shot tool runs (#209549)"
   ],
   "feature_items": [
-    "feat: choose where automations run (#201285)",
-    "feat(ios): show messages with many images as a stack that opens the whole gallery (#207679)",
-    "feat(huggingface): offer optional Hub tools alongside inference",
-    "improve: do less work when a new Gateway log line arrives (#208163)",
-    "feat: find Knowledge records when a question has an extra word or a different word form (#206642)",
-    "feat(ui): offer Add to Home agent when Home sidebar is open (#207773)",
-    "feat: let Knowledge add someone's email or other alias to a page without rewriting it (#207881)",
-    "feat: let Knowledge learn from your Gmail through Composio (#207266)",
-    "feat(workboard): choose which sessions appear on a board (#207781)",
-    "feat(clawrouter): consume qualified native memory embeddings (#191874)",
-    "feat(workboard): hide sessions and filter subagents per board (#207744)",
-    "feat(ios): show provider account details and supported actions (#207480)"
+    "feat(ui): separate dictation and Talk buttons in the chat composer (#204505)",
+    "feat: snooze child sessions without snoozing their parents",
+    "feat(talk): let Talk choose its own speech-to-text provider (#204674)",
+    "feat(apple): add Talk status chimes (#204362)",
+    "feat(ui): warn a day before a Google AI Ultra plan sign-in ends (#209270)",
+    "feat(google): finish plan sign-in from another computer and show its weekly end (#208965)",
+    "feat(doctor): move Google AI Ultra plan pilot state to the google provider (#208966)",
+    "feat(google): sign in with Google AI Ultra plan (#208947)",
+    "feat(ios): check usage and plan limits without leaving the app (#207462)",
+    "feat(ios): show build details at the bottom of Settings (#208944)",
+    "feat: let plugins bring their own sidebar icon (#208885)",
+    "feat(ui): open and highlight the setting named by a link (#204987)"
   ],
   "fix_items": [
-    "Security and credentials: keep other agents’ credentials during secrets migration, preserve configured CA trust through nested secrets egress proxies, and keep a disabled browser off when only hardening relay authentication. (#198880, #206439, #203137) Related #196381, #135955, #202959 Thanks @RomneyDa, @dananotech, @JD8855122, and @mulderp82. [v2026.12.1-beta.2]",
-    "fix(gateway): start under a group-writable HOME when file logs are unavailable (#208499)",
-    "fix: check recorded automation owners before running (#201287)",
-    "fix: keep unrelated tools running when a batch hits the repeat limit",
-    "fix: avoid waiting for immutable update records during Gateway startup (#208471)",
-    "fix: keep Matrix DM replies in the original thread (#208128)",
-    "fix: ask for an agent before Linux Quick Chat sends (#208431)",
-    "fix: preserve child completion inputs across Gateway restarts (#208367)",
-    "fix(android): avoid scanning system CAs before pinned Gateway connections (#208425)",
-    "fix: dismiss passkey prompts from the remote Browser panel (#208407)",
-    "fix: keep plugin migrations out of early update preparation (#208473)",
-    "fix(gateway): keep the access-loss notice out of a reset conversation (#208495)",
-    "fix(macos): recover credentials from the legacy app directory (#208315)",
-    "fix(ui): keep desktop chat Details from failing after shell recovery (#208485)",
-    "fix: tell sessions_send notify callers when the target's event queue is full (#208411)",
-    "fix: stop switching models when a session entry changes during a turn (#208480)",
-    "fix: retain callers in main-thread stall profiles (#208503)",
-    "fix(packaging): preserve root Ciao when packing hardlinked dependencies (#201049)",
-    "fix: keep the sidebar reload test’s pins in its owner filter (#208510)",
-    "fix: report image size presets without marking them ignored (#208436)",
-    "fix: keep unrelated work going during background waits",
-    "fix(ollama): preserve model namespaces and custom-provider shortcuts (#208401)",
-    "fix: keep agent work moving past recoverable setup failures",
-    "fix: tell browser users when to retry after throttling",
-    "fix: model empty announcements in the stream script checkpoint test (#208482)",
-    "fix: check the current notice for revoked runs after restart (#208484)",
-    "fix: exercise the parent’s final check in child-handoff tests (#208478)",
-    "fix: report skipped manual automation runs without timing out (#208453)",
-    "fix(ios): show the chat's name and actions for older chats (#207694)",
-    "fix(ios): show the chat's name in the header for older chats (#207685)"
+    "fix(node): show the size of rejected workspace uploads (#209677)",
+    "perf(ci): scope root-test lint to qualified consumers (#209669)",
+    "fix(infra): exercise synchronous lock failures in tests (#209506)",
+    "perf(ci): avoid redundant database guard traversals (#209668)",
+    "fix(ci): keep the MCP catalog failure helper private (#209666)",
+    "fix: explain pending worker results in the Processes panel (#209662)",
+    "fix(ci): keep performance schema probes working without ripgrep (#209650)",
+    "fix: skip lookalike app names when setup finds an exact match (#209636)",
+    "fix(qa): keep Matrix encryption and thread fixtures isolated (#209655)",
+    "fix(qa): keep Linux memory samples when child processes exit (#209654)",
+    "fix(ci): isolate volume fixtures from runtime timing policy (#209651)",
+    "fix(cron): honor configured default destination at creation and in the automations tool text (#209556)",
+    "fix(ui): stabilize chat recovery and camera test fixtures (#209652)",
+    "fix: preserve worker input timestamps across replay (#209638)",
+    "fix: finish native browser relay cleanup before closing the client (#209634)",
+    "fix: keep restart discovery within the agent scope already selected (#209629)",
+    "fix: avoid re-compacting chats when they resume from a text checkpoint (#209625)",
+    "perf(ci): reuse fixed hosted offload test plan (#209643)",
+    "perf(ci): use runtime workers for recap freshness tests (#209647)",
+    "fix: complete realtime transcription drains and report timeouts (#209635)",
+    "fix: avoid reading the indexing backlog for transcript searches (#209614)",
+    "fix(gateway): keep the original workspace save failure (#209594)",
+    "fix(ci): include talk chime keys in macOS fixture (#209569)",
+    "fix(ci): avoid unrelated scans in volume test setup (#209613)",
+    "fix: balance Stop and Send while dictating in New Session",
+    "fix(ui): reuse unchanged off-page pin trees",
+    "fix(gateway): select Stop and withdrawal work by chat membership (#209497)",
+    "fix(ci): exercise the real-time page adapter in fixtures (#209588)",
+    "fix(ui): start speaking while browser Talk replies stream (#204595)",
+    "fix(mcp): start session stdio servers on first use (#209449)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 196
+      "count": 215
+    },
+    {
+      "scope": "ci",
+      "count": 73
     },
     {
       "scope": "ui",
-      "count": 54
+      "count": 62
     },
     {
       "scope": "gateway",
-      "count": 33
-    },
-    {
-      "scope": "improve",
-      "count": 16
-    },
-    {
-      "scope": "infra",
-      "count": 15
-    },
-    {
-      "scope": "agents",
-      "count": 14
+      "count": 51
     },
     {
       "scope": "ios",
-      "count": 11
+      "count": 28
     },
     {
-      "scope": "workboard",
-      "count": 8
-    },
-    {
-      "scope": "release",
-      "count": 6
-    },
-    {
-      "scope": "update",
-      "count": 6
-    },
-    {
-      "scope": "qa",
-      "count": 6
+      "scope": "agents",
+      "count": 21
     },
     {
       "scope": "test",
-      "count": 6
+      "count": 20
     },
     {
-      "scope": "docs",
-      "count": 5
-    },
-    {
-      "scope": "chore",
-      "count": 5
+      "scope": "improve(ci)",
+      "count": 19
     },
     {
       "scope": "doctor",
-      "count": 5
+      "count": 13
+    },
+    {
+      "scope": "cron",
+      "count": 13
+    },
+    {
+      "scope": "improve",
+      "count": 11
+    },
+    {
+      "scope": "update",
+      "count": 10
+    },
+    {
+      "scope": "qa",
+      "count": 9
+    },
+    {
+      "scope": "docs",
+      "count": 8
+    },
+    {
+      "scope": "android",
+      "count": 8
     }
   ]
 }
