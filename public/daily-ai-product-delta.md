@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-01T08:28:25+08:00
-- Requested window: 2026-11-30 to 2026-12-01
+- Generated at: 2026-12-02T17:35:02+08:00
+- Requested window: 2026-12-01 to 2026-12-02
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-11-30 to 2026-12-01
-- Generated at: 2026-12-01T08:28:07.155230+08:00
-- 窗口: 2026-11-30 至 2026-12-01
-- GitHub 增量: 769 commits / 1 releases
-- 最近 push: 2026-12-01
+- Window: 2026-12-01 to 2026-12-02
+- Generated at: 2026-12-02T17:34:44.522478+08:00
+- 窗口: 2026-12-01 至 2026-12-02
+- GitHub 增量: 452 commits / 1 releases
+- 最近 push: 2026-12-02
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(ui): separate dictation and Talk buttons in the chat composer (#204505)
-  - feat: snooze child sessions without snoozing their parents
-  - feat(talk): let Talk choose its own speech-to-text provider (#204674)
-  - feat(apple): add Talk status chimes (#204362)
-  - feat(ui): warn a day before a Google AI Ultra plan sign-in ends (#209270)
-  - feat(google): finish plan sign-in from another computer and show its weekly end (#208965)
-  - feat(doctor): move Google AI Ultra plan pilot state to the google provider (#208966)
-  - feat(google): sign in with Google AI Ultra plan (#208947)
+  - feat(acpx): select Google Antigravity models in native chat (#210487)
+  - feat: observe tool execution attempts and automatic exec reviews (#210409)
+  - feat: attribute authenticated approval reviewers and bind verified node invoke call IDs (#210400)
+  - feat: report worker-local model calls and HTTP attempts to Gateway observers (#210419)
+  - feat(ui): show provider icons beside subagent models (#209861)
+  - feat(macos): unify the onboarding AI picker and sign-in (#201296)
+  - feat(minimax): add MiniMax Music 3.0 model support (#210117)
+  - feat(clawrouter): consume qualified MiniMax H3 image offers (#209879)
 - Fixes and constraints:
-  - fix(node): show the size of rejected workspace uploads (#209677)
-  - perf(ci): scope root-test lint to qualified consumers (#209669)
-  - fix(infra): exercise synchronous lock failures in tests (#209506)
-  - perf(ci): avoid redundant database guard traversals (#209668)
-  - fix(ci): keep the MCP catalog failure helper private (#209666)
-  - fix: explain pending worker results in the Processes panel (#209662)
-  - fix(ci): keep performance schema probes working without ripgrep (#209650)
-  - fix: skip lookalike app names when setup finds an exact match (#209636)
+  - fix(ui): wait for loaded PR chips in layout tests (#210655)
+  - perf(ci): reject stale worker inputs before scanning outputs (#210650)
+  - fix: show linked OpenClaw ID on tunnel profile pages (#198497)
+  - fix(ios): show sub-sessions under their parent in the sidebar and Sessions page (#210551)
+  - perf(sessions): shorten cleanup checks for archived chats (#210620)
+  - fix(update): isolate managed Git build context (#210200)
+  - fix: deliver attachments addressed to the current WebChat
+  - fix(openclaw-id): refuse inherited member account names (#204106)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
