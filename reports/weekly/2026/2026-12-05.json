@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-05T03:57:39.246985+08:00",
+  "window": {
+    "start_local": "2026-12-04T03:57:39.246985+08:00",
+    "end_local": "2026-12-05T03:57:39.246985+08:00",
+    "start_utc": "2026-12-03T19:57:39Z",
+    "end_utc": "2026-12-04T19:57:39Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 395643,
+    "forks": 83081,
+    "open_issues": 9852,
+    "pushed_at": "2026-12-04T19:57:32Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.2",
+      "published_at": "2026-12-03T20:44:28Z",
+      "name": "openclaw 2026.12.2",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+    }
+  ],
+  "commit_count": 458,
+  "commit_headlines": [
+    "refactor: share the Gateway lease test fixtures",
+    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
+    "fix: remove unused items main carries (#212482)",
+    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
+    "fix(slack): keep replies to compact progress with the running task (#212195)",
+    "fix: give llama.cpp users a working custom server setup (#212323)",
+    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
+    "docs: ask PR authors what prompted the change (#212533)",
+    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
+    "fix: install Git plugins from relative checkout paths (#212455)",
+    "fix: stop once watchers from running twice after an interval edit (#212190)",
+    "fix: explain unexpected model lists during LM Studio setup (#211755)",
+    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
+    "fix: keep the vision login when pinning an image model (#212398)",
+    "improve: rename the web sidebar Inbox to Notifications (#212015)",
+    "fix(macos): send native chat replies linked to the original (#212350)",
+    "fix: show the matching text in long messages opened from chat search",
+    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
+    "fix: keep earlier chat search results openable after clearing (#212233)",
+    "fix: stop the committed mention check from hanging after delivery (#212513)",
+    "docs(doctor): say ownerless automations run as the seeded system agent (#212528)",
+    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
+    "fix: trim the agent CLI attribution error (#212516)",
+    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
+    "fix: keep cron scripts on the updated OpenClaw release",
+    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
+    "fix: tell Git update lookup failures apart from unsupported versions",
+    "fix: restore the macOS Swift formatting check (#212346)",
+    "fix: show why Antigravity sign-in stopped (#212366)",
+    "fix: check interrupted chat work after both runs finish",
+    "fix: keep desktop PR actions beside session Details",
+    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
+    "fix: show Find matches inside collapsed code blocks (#212370)",
+    "fix: keep session menu actions under the pointer (#212192)",
+    "fix: avoid spurious agent-selection warnings when a run has no owner (#212326)",
+    "fix: show Linux Quick Chat replies that finished while disconnected (#212155)",
+    "fix: keep side answers visible when changing thinking in TUI settings (#212230)",
+    "fix: keep Default in the chat model picker after switching to Codex (#212270)",
+    "fix: let proxy run capture guarded model requests (#208666)",
+    "chore(ui): refresh control ui locales (#212523)",
+    "fix(update): project retired heartbeat config for delegated owner checks (#204816) (#208178)",
+    "fix(llama-cpp): explain why managed models do not fit in memory (#211530)",
+    "fix(gateway): bind the request Gateway for tools.invoke tool calls (#212461)",
+    "refactor: share platform mocking across setup tests",
+    "fix(cli): keep input-validation remedies visible for guards outside the runtime wrapper",
+    "fix(agents): stop showing an unavailable route as a provider internal error (#212505)",
+    "improve: post GitHub comments without a separate approval (#212460)",
+    "fix: retain the failed chat visit in sidebar E2E CI",
+    "fix: exercise Moonshot tool choice with an available tool (#212439)",
+    "fix: keep removed background commands out of the process list after restart (#212443)"
+  ],
+  "feature_items": [
+    "improve: ship less CSS for the New Session destination picker (#212345)",
+    "feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)",
+    "feat(usage): store report usage as SQLite rows created on first use (#211546)",
+    "feat(ios): open pull request links from chat and filter pull request pills (#211147)",
+    "feat: preview cross-thread messages with sender descriptions",
+    "feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)",
+    "feat(acpx): sign the agy CLI in from Installed agents (#210956)",
+    "feat(zai): use a profile for GLM 5.2 reasoning (#211774)",
+    "feat(acpx): run Google Antigravity through the agy CLI's own ACP server (#210897)",
+    "feat(models): apply prepared defaults to profile-owned catalog rows (#211742)",
+    "feat(minimax): source M3.1 Flash defaults from a profile (#211732)"
+  ],
+  "fix_items": [
+    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
+    "fix: remove unused items main carries (#212482)",
+    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
+    "fix(slack): keep replies to compact progress with the running task (#212195)",
+    "fix: give llama.cpp users a working custom server setup (#212323)",
+    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
+    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
+    "fix: install Git plugins from relative checkout paths (#212455)",
+    "fix: stop once watchers from running twice after an interval edit (#212190)",
+    "fix: explain unexpected model lists during LM Studio setup (#211755)",
+    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
+    "fix: keep the vision login when pinning an image model (#212398)",
+    "fix(macos): send native chat replies linked to the original (#212350)",
+    "fix: show the matching text in long messages opened from chat search",
+    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
+    "fix: keep earlier chat search results openable after clearing (#212233)",
+    "fix: stop the committed mention check from hanging after delivery (#212513)",
+    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
+    "fix: trim the agent CLI attribution error (#212516)",
+    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
+    "fix: keep cron scripts on the updated OpenClaw release",
+    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
+    "fix: tell Git update lookup failures apart from unsupported versions",
+    "fix: restore the macOS Swift formatting check (#212346)",
+    "fix: show why Antigravity sign-in stopped (#212366)",
+    "fix: check interrupted chat work after both runs finish",
+    "fix: keep desktop PR actions beside session Details",
+    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
+    "fix: show Find matches inside collapsed code blocks (#212370)",
+    "fix: keep session menu actions under the pointer (#212192)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 215
+    },
+    {
+      "scope": "agents",
+      "count": 15
+    },
+    {
+      "scope": "docs",
+      "count": 12
+    },
+    {
+      "scope": "ui",
+      "count": 12
+    },
+    {
+      "scope": "gateway",
+      "count": 11
+    },
+    {
+      "scope": "ci",
+      "count": 10
+    },
+    {
+      "scope": "release",
+      "count": 10
+    },
+    {
+      "scope": "refactor",
+      "count": 9
+    },
+    {
+      "scope": "improve",
+      "count": 9
+    },
+    {
+      "scope": "test",
+      "count": 9
+    },
+    {
+      "scope": "i18n",
+      "count": 6
+    },
+    {
+      "scope": "codex",
+      "count": 6
+    },
+    {
+      "scope": "browser",
+      "count": 5
+    },
+    {
+      "scope": "android",
+      "count": 5
+    },
+    {
+      "scope": "models",
+      "count": 5
+    }
+  ]
+}

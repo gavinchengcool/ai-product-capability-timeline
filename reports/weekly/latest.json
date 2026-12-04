@@ -1,191 +1,185 @@
 {
-  "generated_at": "2026-12-02T17:34:44.522478+08:00",
+  "generated_at": "2026-12-05T03:57:39.246985+08:00",
   "window": {
-    "start_local": "2026-12-01T17:34:44.522478+08:00",
-    "end_local": "2026-12-02T17:34:44.522478+08:00",
-    "start_utc": "2026-12-01T09:34:44Z",
-    "end_utc": "2026-12-02T09:34:44Z"
+    "start_local": "2026-12-04T03:57:39.246985+08:00",
+    "end_local": "2026-12-05T03:57:39.246985+08:00",
+    "start_utc": "2026-12-03T19:57:39Z",
+    "end_utc": "2026-12-04T19:57:39Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395551,
-    "forks": 83061,
-    "open_issues": 9631,
-    "pushed_at": "2026-12-02T09:34:07Z"
+    "stars": 395643,
+    "forks": 83081,
+    "open_issues": 9852,
+    "pushed_at": "2026-12-04T19:57:32Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.12.1",
-      "published_at": "2026-12-02T05:55:13Z",
-      "name": "openclaw 2026.12.1",
+      "tag_name": "v2026.12.2",
+      "published_at": "2026-12-03T20:44:28Z",
+      "name": "openclaw 2026.12.2",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
     }
   ],
-  "commit_count": 452,
+  "commit_count": 458,
   "commit_headlines": [
-    "docs: use the selected agent's identity, workspace, and timeout in the SDK example (#210640)",
-    "refactor(test): trim unused session fixture options (#210647)",
-    "docs: qualify signed Mac Gateway upgrades on PostgreSQL (#210654)",
-    "fix(ui): wait for loaded PR chips in layout tests (#210655)",
-    "perf(ci): reject stale worker inputs before scanning outputs (#210650)",
-    "fix: show linked OpenClaw ID on tunnel profile pages (#198497)",
-    "chore: strengthen oversized chat attachment coverage",
-    "fix(ios): show sub-sessions under their parent in the sidebar and Sessions page (#210551)",
-    "docs: reminders commands are iOS only (#204061)",
-    "test(update): accept the 2026.12.1 updater's success status in the published-driver lane (#210588)",
-    "chore(ci): inventory shell setup worker lifecycles (#210638)",
-    "perf(sessions): shorten cleanup checks for archived chats (#210620)",
-    "fix(update): isolate managed Git build context (#210200)",
-    "fix: deliver attachments addressed to the current WebChat",
-    "improve(ci): use narrow workers for manifest fixtures (#210636)",
-    "refactor(test): trim unused config fixture inputs (#210628)",
-    "fix(openclaw-id): refuse inherited member account names (#204106)",
-    "fix: let a new chat message replace a pending manual question (#210525)",
-    "docs: connect OpenCode Browse to a paired Chrome profile",
-    "fix: keep Kilo models discoverable during catalog refresh (#210605)",
-    "fix(ci): use the configured tooling install for Crabbox setup (#210627)",
-    "fix: explain why a prompt image could not be loaded (#210568)",
-    "fix: finish replies after a model stalls on a tool call",
-    "improve(ci): narrow workers for runtime config checks (#210622)",
-    "test(gateway): align MCP sign-in callback copy (#210625)",
-    "fix(ios): open chats after a temporary history read failure (#210596)",
-    "refactor(test): remove the retired desktop RFB observer (#210615)",
-    "refactor(ui): reuse the Talk microphone fixture (#210608)",
-    "test(ui): restore automation editor and picker checks (#210613)",
-    "fix: show why bundled Gateway repair failed on Mac (#210567)",
-    "improve(ci): stop import lookup after the first match (#210597)",
-    "improve(test): reuse Gateway for model config patches (#210611)",
-    "docs: mark native local personal identity proposal not planned (#210612)",
-    "fix(ui): show known conversation names in the agent automation list (#207334)",
-    "fix(ios): stop showing delivered messages as not sent (#210549)",
-    "fix(gateway): admit projected plugin repairs at startup (#210543)",
-    "fix(ui): clear unused exports from the Agents tools module (#210595)",
-    "improve(ci): reuse source facts across manifest selection (#210584)",
-    "test(ui): remove unused annotation fixture inputs (#210559)",
-    "test(workboard): restore session title checks (#210570)",
-    "fix(ui): show known conversation names when editing automations (#207330)",
-    "improve: compile fewer workers for CI tooling tests (#210576)",
-    "chore(release): close out 2026.11.13 on main (#209725)",
-    "improve(ci): skip browser scans for native Swift changes (#210558)",
-    "perf(sessions): reuse immutable transcript snapshots (#210544)",
-    "perf(gateway): reduce main-thread workspace manifest comparison (#210554)",
-    "test(ui): trim unused tool and media fixtures (#210537)",
-    "improve(ui): align noVNC observer handoff (#195469)",
-    "improve(ui): align private and waiting portal pages (#195468)",
-    "improve(ui): align unavailable conversations with access status (#195466)"
+    "refactor: share the Gateway lease test fixtures",
+    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
+    "fix: remove unused items main carries (#212482)",
+    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
+    "fix(slack): keep replies to compact progress with the running task (#212195)",
+    "fix: give llama.cpp users a working custom server setup (#212323)",
+    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
+    "docs: ask PR authors what prompted the change (#212533)",
+    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
+    "fix: install Git plugins from relative checkout paths (#212455)",
+    "fix: stop once watchers from running twice after an interval edit (#212190)",
+    "fix: explain unexpected model lists during LM Studio setup (#211755)",
+    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
+    "fix: keep the vision login when pinning an image model (#212398)",
+    "improve: rename the web sidebar Inbox to Notifications (#212015)",
+    "fix(macos): send native chat replies linked to the original (#212350)",
+    "fix: show the matching text in long messages opened from chat search",
+    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
+    "fix: keep earlier chat search results openable after clearing (#212233)",
+    "fix: stop the committed mention check from hanging after delivery (#212513)",
+    "docs(doctor): say ownerless automations run as the seeded system agent (#212528)",
+    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
+    "fix: trim the agent CLI attribution error (#212516)",
+    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
+    "fix: keep cron scripts on the updated OpenClaw release",
+    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
+    "fix: tell Git update lookup failures apart from unsupported versions",
+    "fix: restore the macOS Swift formatting check (#212346)",
+    "fix: show why Antigravity sign-in stopped (#212366)",
+    "fix: check interrupted chat work after both runs finish",
+    "fix: keep desktop PR actions beside session Details",
+    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
+    "fix: show Find matches inside collapsed code blocks (#212370)",
+    "fix: keep session menu actions under the pointer (#212192)",
+    "fix: avoid spurious agent-selection warnings when a run has no owner (#212326)",
+    "fix: show Linux Quick Chat replies that finished while disconnected (#212155)",
+    "fix: keep side answers visible when changing thinking in TUI settings (#212230)",
+    "fix: keep Default in the chat model picker after switching to Codex (#212270)",
+    "fix: let proxy run capture guarded model requests (#208666)",
+    "chore(ui): refresh control ui locales (#212523)",
+    "fix(update): project retired heartbeat config for delegated owner checks (#204816) (#208178)",
+    "fix(llama-cpp): explain why managed models do not fit in memory (#211530)",
+    "fix(gateway): bind the request Gateway for tools.invoke tool calls (#212461)",
+    "refactor: share platform mocking across setup tests",
+    "fix(cli): keep input-validation remedies visible for guards outside the runtime wrapper",
+    "fix(agents): stop showing an unavailable route as a provider internal error (#212505)",
+    "improve: post GitHub comments without a separate approval (#212460)",
+    "fix: retain the failed chat visit in sidebar E2E CI",
+    "fix: exercise Moonshot tool choice with an available tool (#212439)",
+    "fix: keep removed background commands out of the process list after restart (#212443)"
   ],
   "feature_items": [
-    "feat(acpx): select Google Antigravity models in native chat (#210487)",
-    "feat: observe tool execution attempts and automatic exec reviews (#210409)",
-    "feat: attribute authenticated approval reviewers and bind verified node invoke call IDs (#210400)",
-    "feat: report worker-local model calls and HTTP attempts to Gateway observers (#210419)",
-    "feat(ui): show provider icons beside subagent models (#209861)",
-    "feat(macos): unify the onboarding AI picker and sign-in (#201296)",
-    "feat(minimax): add MiniMax Music 3.0 model support (#210117)",
-    "feat(clawrouter): consume qualified MiniMax H3 image offers (#209879)",
-    "feat(minimax): add native H3 image parity for size, output format, and validation (#210123)",
-    "feat(minimax): add native MiniMax H3 V2 video generation support (#210127)",
-    "feat: let read-all guests work in sessions they are invited to (#210195)",
-    "feat(clawrouter): consume qualified xAI web search offers (#191971)",
-    "feat(macos): sign in with my Tailscale account on a saved Serve Gateway (#210053)",
-    "feat(ios): sign in with my Tailscale account on a Serve Gateway (#163765)",
-    "feat: receive OpenClaw notifications in Telegram, with a clear reason when Telegram refuses (#209743)",
-    "feat: notify about agent replies only in sessions involving you, and never into the conversation they came from (#209039)",
-    "feat: let members link their own chat accounts with a code from their profile (#207812)"
+    "improve: ship less CSS for the New Session destination picker (#212345)",
+    "feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)",
+    "feat(usage): store report usage as SQLite rows created on first use (#211546)",
+    "feat(ios): open pull request links from chat and filter pull request pills (#211147)",
+    "feat: preview cross-thread messages with sender descriptions",
+    "feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)",
+    "feat(acpx): sign the agy CLI in from Installed agents (#210956)",
+    "feat(zai): use a profile for GLM 5.2 reasoning (#211774)",
+    "feat(acpx): run Google Antigravity through the agy CLI's own ACP server (#210897)",
+    "feat(models): apply prepared defaults to profile-owned catalog rows (#211742)",
+    "feat(minimax): source M3.1 Flash defaults from a profile (#211732)"
   ],
   "fix_items": [
-    "fix(ui): wait for loaded PR chips in layout tests (#210655)",
-    "perf(ci): reject stale worker inputs before scanning outputs (#210650)",
-    "fix: show linked OpenClaw ID on tunnel profile pages (#198497)",
-    "fix(ios): show sub-sessions under their parent in the sidebar and Sessions page (#210551)",
-    "perf(sessions): shorten cleanup checks for archived chats (#210620)",
-    "fix(update): isolate managed Git build context (#210200)",
-    "fix: deliver attachments addressed to the current WebChat",
-    "fix(openclaw-id): refuse inherited member account names (#204106)",
-    "fix: let a new chat message replace a pending manual question (#210525)",
-    "fix: keep Kilo models discoverable during catalog refresh (#210605)",
-    "fix(ci): use the configured tooling install for Crabbox setup (#210627)",
-    "fix: explain why a prompt image could not be loaded (#210568)",
-    "fix: finish replies after a model stalls on a tool call",
-    "fix(ios): open chats after a temporary history read failure (#210596)",
-    "fix: show why bundled Gateway repair failed on Mac (#210567)",
-    "fix(ui): show known conversation names in the agent automation list (#207334)",
-    "fix(ios): stop showing delivered messages as not sent (#210549)",
-    "fix(gateway): admit projected plugin repairs at startup (#210543)",
-    "fix(ui): clear unused exports from the Agents tools module (#210595)",
-    "fix(ui): show known conversation names when editing automations (#207330)",
-    "perf(sessions): reuse immutable transcript snapshots (#210544)",
-    "perf(gateway): reduce main-thread workspace manifest comparison (#210554)",
-    "fix(ci): avoid unrelated worker fixtures in Google Meet checks (#210529)",
-    "fix: hide Refresh when it cannot recover a chat reply (#208869)",
-    "fix(exec): a model timeout below the default returns a handle instead of killing (#210504)",
-    "fix(ci): let isolated workers use provisioned Git (#210517)",
-    "fix(workboard): show session names without extra board reads (#207325)",
-    "fix(knowledge): show known names in conversation access (#207302)",
-    "fix(ci): align session filter fixtures with title queries (#210516)",
-    "fix: keep explicitly chosen runtimes when resetting chats (#210480)"
+    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
+    "fix: remove unused items main carries (#212482)",
+    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
+    "fix(slack): keep replies to compact progress with the running task (#212195)",
+    "fix: give llama.cpp users a working custom server setup (#212323)",
+    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
+    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
+    "fix: install Git plugins from relative checkout paths (#212455)",
+    "fix: stop once watchers from running twice after an interval edit (#212190)",
+    "fix: explain unexpected model lists during LM Studio setup (#211755)",
+    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
+    "fix: keep the vision login when pinning an image model (#212398)",
+    "fix(macos): send native chat replies linked to the original (#212350)",
+    "fix: show the matching text in long messages opened from chat search",
+    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
+    "fix: keep earlier chat search results openable after clearing (#212233)",
+    "fix: stop the committed mention check from hanging after delivery (#212513)",
+    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
+    "fix: trim the agent CLI attribution error (#212516)",
+    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
+    "fix: keep cron scripts on the updated OpenClaw release",
+    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
+    "fix: tell Git update lookup failures apart from unsupported versions",
+    "fix: restore the macOS Swift formatting check (#212346)",
+    "fix: show why Antigravity sign-in stopped (#212366)",
+    "fix: check interrupted chat work after both runs finish",
+    "fix: keep desktop PR actions beside session Details",
+    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
+    "fix: show Find matches inside collapsed code blocks (#212370)",
+    "fix: keep session menu actions under the pointer (#212192)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 83
-    },
-    {
-      "scope": "ci",
-      "count": 62
-    },
-    {
-      "scope": "ui",
-      "count": 31
-    },
-    {
-      "scope": "ios",
-      "count": 26
-    },
-    {
-      "scope": "improve(ci)",
-      "count": 20
-    },
-    {
-      "scope": "gateway",
-      "count": 19
-    },
-    {
-      "scope": "tests",
-      "count": 14
-    },
-    {
-      "scope": "improve(ios)",
-      "count": 14
+      "count": 215
     },
     {
       "scope": "agents",
-      "count": 14
-    },
-    {
-      "scope": "sessions",
-      "count": 11
-    },
-    {
-      "scope": "test",
-      "count": 10
-    },
-    {
-      "scope": "update",
-      "count": 9
+      "count": 15
     },
     {
       "scope": "docs",
-      "count": 7
+      "count": 12
     },
     {
-      "scope": "macos",
-      "count": 7
+      "scope": "ui",
+      "count": 12
     },
     {
-      "scope": "feat",
-      "count": 7
+      "scope": "gateway",
+      "count": 11
+    },
+    {
+      "scope": "ci",
+      "count": 10
+    },
+    {
+      "scope": "release",
+      "count": 10
+    },
+    {
+      "scope": "refactor",
+      "count": 9
+    },
+    {
+      "scope": "improve",
+      "count": 9
+    },
+    {
+      "scope": "test",
+      "count": 9
+    },
+    {
+      "scope": "i18n",
+      "count": 6
+    },
+    {
+      "scope": "codex",
+      "count": 6
+    },
+    {
+      "scope": "browser",
+      "count": 5
+    },
+    {
+      "scope": "android",
+      "count": 5
+    },
+    {
+      "scope": "models",
+      "count": 5
     }
   ]
 }

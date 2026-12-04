@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-02T17:35:02+08:00
-- Requested window: 2026-12-01 to 2026-12-02
+- Generated at: 2026-12-05T03:57:56+08:00
+- Requested window: 2026-12-04 to 2026-12-05
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-01 to 2026-12-02
-- Generated at: 2026-12-02T17:34:44.522478+08:00
-- 窗口: 2026-12-01 至 2026-12-02
-- GitHub 增量: 452 commits / 1 releases
-- 最近 push: 2026-12-02
+- Window: 2026-12-04 to 2026-12-05
+- Generated at: 2026-12-05T03:57:39.246985+08:00
+- 窗口: 2026-12-04 至 2026-12-05
+- GitHub 增量: 458 commits / 1 releases
+- 最近 push: 2026-12-04
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(acpx): select Google Antigravity models in native chat (#210487)
-  - feat: observe tool execution attempts and automatic exec reviews (#210409)
-  - feat: attribute authenticated approval reviewers and bind verified node invoke call IDs (#210400)
-  - feat: report worker-local model calls and HTTP attempts to Gateway observers (#210419)
-  - feat(ui): show provider icons beside subagent models (#209861)
-  - feat(macos): unify the onboarding AI picker and sign-in (#201296)
-  - feat(minimax): add MiniMax Music 3.0 model support (#210117)
-  - feat(clawrouter): consume qualified MiniMax H3 image offers (#209879)
+  - improve: ship less CSS for the New Session destination picker (#212345)
+  - feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)
+  - feat(usage): store report usage as SQLite rows created on first use (#211546)
+  - feat(ios): open pull request links from chat and filter pull request pills (#211147)
+  - feat: preview cross-thread messages with sender descriptions
+  - feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)
+  - feat(acpx): sign the agy CLI in from Installed agents (#210956)
+  - feat(zai): use a profile for GLM 5.2 reasoning (#211774)
 - Fixes and constraints:
-  - fix(ui): wait for loaded PR chips in layout tests (#210655)
-  - perf(ci): reject stale worker inputs before scanning outputs (#210650)
-  - fix: show linked OpenClaw ID on tunnel profile pages (#198497)
-  - fix(ios): show sub-sessions under their parent in the sidebar and Sessions page (#210551)
-  - perf(sessions): shorten cleanup checks for archived chats (#210620)
-  - fix(update): isolate managed Git build context (#210200)
-  - fix: deliver attachments addressed to the current WebChat
-  - fix(openclaw-id): refuse inherited member account names (#204106)
+  - fix(ci): enforce hourly Control UI budgets in one pass (#212336)
+  - fix: remove unused items main carries (#212482)
+  - fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)
+  - fix(slack): keep replies to compact progress with the running task (#212195)
+  - fix: give llama.cpp users a working custom server setup (#212323)
+  - fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)
+  - fix: keep the failed recovery explanation when reopening a chat (#212506)
+  - fix: install Git plugins from relative checkout paths (#212455)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
