@@ -1,185 +1,201 @@
 {
-  "generated_at": "2026-12-05T03:57:39.246985+08:00",
+  "generated_at": "2026-12-06T03:36:41.176299+08:00",
   "window": {
-    "start_local": "2026-12-04T03:57:39.246985+08:00",
-    "end_local": "2026-12-05T03:57:39.246985+08:00",
-    "start_utc": "2026-12-03T19:57:39Z",
-    "end_utc": "2026-12-04T19:57:39Z"
+    "start_local": "2026-12-05T03:36:41.176299+08:00",
+    "end_local": "2026-12-06T03:36:41.176299+08:00",
+    "start_utc": "2026-12-04T19:36:41Z",
+    "end_utc": "2026-12-05T19:36:41Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395643,
-    "forks": 83081,
-    "open_issues": 9852,
-    "pushed_at": "2026-12-04T19:57:32Z"
+    "stars": 395684,
+    "forks": 83099,
+    "open_issues": 9810,
+    "pushed_at": "2026-12-05T19:36:07Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.12.2",
-      "published_at": "2026-12-03T20:44:28Z",
-      "name": "openclaw 2026.12.2",
+      "tag_name": "v2026.12.3",
+      "published_at": "2026-12-05T02:39:46Z",
+      "name": "openclaw 2026.12.3",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
+    },
+    {
+      "tag_name": "v2026.12.6-beta.1",
+      "published_at": "2026-12-05T03:15:52Z",
+      "name": "openclaw 2026.12.6-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1"
     }
   ],
-  "commit_count": 458,
+  "commit_count": 573,
   "commit_headlines": [
-    "refactor: share the Gateway lease test fixtures",
-    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
-    "fix: remove unused items main carries (#212482)",
-    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
-    "fix(slack): keep replies to compact progress with the running task (#212195)",
-    "fix: give llama.cpp users a working custom server setup (#212323)",
-    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
-    "docs: ask PR authors what prompted the change (#212533)",
-    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
-    "fix: install Git plugins from relative checkout paths (#212455)",
-    "fix: stop once watchers from running twice after an interval edit (#212190)",
-    "fix: explain unexpected model lists during LM Studio setup (#211755)",
-    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
-    "fix: keep the vision login when pinning an image model (#212398)",
-    "improve: rename the web sidebar Inbox to Notifications (#212015)",
-    "fix(macos): send native chat replies linked to the original (#212350)",
-    "fix: show the matching text in long messages opened from chat search",
-    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
-    "fix: keep earlier chat search results openable after clearing (#212233)",
-    "fix: stop the committed mention check from hanging after delivery (#212513)",
-    "docs(doctor): say ownerless automations run as the seeded system agent (#212528)",
-    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
-    "fix: trim the agent CLI attribution error (#212516)",
-    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
-    "fix: keep cron scripts on the updated OpenClaw release",
-    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
-    "fix: tell Git update lookup failures apart from unsupported versions",
-    "fix: restore the macOS Swift formatting check (#212346)",
-    "fix: show why Antigravity sign-in stopped (#212366)",
-    "fix: check interrupted chat work after both runs finish",
-    "fix: keep desktop PR actions beside session Details",
-    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
-    "fix: show Find matches inside collapsed code blocks (#212370)",
-    "fix: keep session menu actions under the pointer (#212192)",
-    "fix: avoid spurious agent-selection warnings when a run has no owner (#212326)",
-    "fix: show Linux Quick Chat replies that finished while disconnected (#212155)",
-    "fix: keep side answers visible when changing thinking in TUI settings (#212230)",
-    "fix: keep Default in the chat model picker after switching to Codex (#212270)",
-    "fix: let proxy run capture guarded model requests (#208666)",
-    "chore(ui): refresh control ui locales (#212523)",
-    "fix(update): project retired heartbeat config for delegated owner checks (#204816) (#208178)",
-    "fix(llama-cpp): explain why managed models do not fit in memory (#211530)",
-    "fix(gateway): bind the request Gateway for tools.invoke tool calls (#212461)",
-    "refactor: share platform mocking across setup tests",
-    "fix(cli): keep input-validation remedies visible for guards outside the runtime wrapper",
-    "fix(agents): stop showing an unavailable route as a provider internal error (#212505)",
-    "improve: post GitHub comments without a separate approval (#212460)",
-    "fix: retain the failed chat visit in sidebar E2E CI",
-    "fix: exercise Moonshot tool choice with an available tool (#212439)",
-    "fix: keep removed background commands out of the process list after restart (#212443)"
+    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
+    "fix: reject blank memory search queries (#209908)",
+    "refactor(codex): centralize native attempt input types (#213376)",
+    "fix(wear): let you send again after missing a silent reply (#213338)",
+    "chore(ui): refresh control ui locales (#213393)",
+    "fix: keep Unicode separators visible in approval details (#212996)",
+    "refactor: reuse strict request fixtures in session list tests",
+    "fix: report missing voice-call latency logs (#210748)",
+    "fix(memory): keep dreaming reports out of memory search by default (#213385)",
+    "fix: name the learned skill that blocks Skill Workshop (#210756)",
+    "fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)",
+    "fix: list model aliases and fallbacks without provider credentials (#209936)",
+    "feat(usage): record applied seq and session facts on usage sources (#213300)",
+    "fix: let Windows UI cache tests wait for the build result (#213367)",
+    "fix: show Custodian change History only to admins (#209292)",
+    "improve: load invitation text only when opening the mention dialog (#213368)",
+    "fix: enforce manual device pairing permissions in chat commands (#213129)",
+    "test: trace Clear filters input in Meetings phone failures (#213370)",
+    "fix(codex): handle /codex computer-use in the host-inspection command set (#213360)",
+    "feat(qa): compare update, onboarding, and Doctor with the last release (#213194)",
+    "fix: show loading when Meetings first connects (#210777)",
+    "test: show where the spawn broker stderr test stalls (#213356)",
+    "fix: make the Windows handoff test exercise missing commands correctly",
+    "refactor: share empty Workboard browser fixtures",
+    "fix: explain unavailable Workboard card links (#209914)",
+    "fix(android): preserve widget TLS verification (#213015)",
+    "fix(agents): renew OAuth credentials across multi-request turns and retry mid-turn 401 (#213333)",
+    "chore(i18n): refresh native locales (#213361)",
+    "chore(ui): refresh control ui locales (#213364)",
+    "fix: keep Back tappable in the mobile Move to group menu (#209113)",
+    "fix: keep selected-session removal visible in the Workboard editor (#208819)",
+    "fix: keep recorded chat tool labels readable on phones (#209121)",
+    "fix: reveal the caret when restoring a long chat draft (#209248)",
+    "fix: list skills while repairing unrelated configuration (#209896)",
+    "fix(cli): explain when setup cannot reach a custom model server (#209927)",
+    "fix: point config get to the managed config source (#209902)",
+    "docs: note the first narrowed turn waits for configured MCP servers (#213352)",
+    "test(sandbox): pin batched runtime-status read to the singular read (#213345)",
+    "fix: show how to find a valid channel ID for directory lookups (#209919)",
+    "fix: show the full network address in dashboard widget approvals (#208798)",
+    "fix(ui): stop showing an empty Projects list when the Gateway is offline (#209970)",
+    "fix: include internal Claude agent work in turn cost estimates (#213227)",
+    "fix: keep cloud machine capacity readable when starting a session (#208859)",
+    "feat(memory): let workspaces exclude generated files from search (#188294)",
+    "fix(mcp): show HTTP status when a server probe fails (#209940)",
+    "fix: keep long installed plugin names inside their sidebar rows (#209169)",
+    "improve: keep unchanged Current Work rows in place (#209060)",
+    "improve: avoid rereading agents while searching notification settings (#208938)",
+    "improve: avoid recopying sessions when the Knowledge panel updates (#208836)",
+    "fix: restore agent command checks for explicit skills (#213337)"
   ],
   "feature_items": [
-    "improve: ship less CSS for the New Session destination picker (#212345)",
-    "feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)",
-    "feat(usage): store report usage as SQLite rows created on first use (#211546)",
-    "feat(ios): open pull request links from chat and filter pull request pills (#211147)",
-    "feat: preview cross-thread messages with sender descriptions",
-    "feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)",
-    "feat(acpx): sign the agy CLI in from Installed agents (#210956)",
-    "feat(zai): use a profile for GLM 5.2 reasoning (#211774)",
-    "feat(acpx): run Google Antigravity through the agy CLI's own ACP server (#210897)",
-    "feat(models): apply prepared defaults to profile-owned catalog rows (#211742)",
-    "feat(minimax): source M3.1 Flash defaults from a profile (#211732)"
+    "**Model and media providers:** Add GLM-5.4 for Z.AI Coding Plan, native MiniMax H3 image and H3 V2 video generation, and MiniMax Music 3.0; Hugging Face can optionally expose Hub tools alongside inference (#204522, #210123, #210127, #210117, #197387). [v2026.12.6-beta.1]",
+    "**Install options:** Android offers smaller architecture-specific APKs; Linux desktop adds managed shortcut sessions (#154942, #158554). [v2026.12.6-beta.1]",
+    "feat(usage): record applied seq and session facts on usage sources (#213300)",
+    "feat(qa): compare update, onboarding, and Doctor with the last release (#213194)",
+    "feat(memory): let workspaces exclude generated files from search (#188294)",
+    "feat: attach a plugin's page context to the dock composer for the next message (#212865)",
+    "feat(knowledge): prioritize the eight most-used tools within the shared 8 KB budget",
+    "feat(plugins): let plugins keep marked tools loaded under Tool Search within a shared budget",
+    "feat(control-ui): reference a session by dropping it into a chat draft (#211981)",
+    "feat: find commands, failures, and file activity in session history",
+    "feat: continue the original chat after plugin sign-in (#212943)",
+    "feat: flag matching CI test failures across independent PRs (#212931)",
+    "feat: continue chat when a plugin installed from its card is ready (#212869)",
+    "feat(ios): pull past the end of a chat to open Sessions (#209905)",
+    "feat(ui): show update history, timing breakdown and a debug report (#212472)",
+    "feat: add llmman to the Models account picker (#201941)",
+    "feat(google): carry runtime rules as Gemini system instructions (#212304)",
+    "feat: invite someone new from the @ mention picker (#211674)",
+    "feat(ui): rename the Customize section to ClawHub (#212499)",
+    "feat: show unread automation results under the clock"
   ],
   "fix_items": [
-    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
-    "fix: remove unused items main carries (#212482)",
-    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
-    "fix(slack): keep replies to compact progress with the running task (#212195)",
-    "fix: give llama.cpp users a working custom server setup (#212323)",
-    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
-    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
-    "fix: install Git plugins from relative checkout paths (#212455)",
-    "fix: stop once watchers from running twice after an interval edit (#212190)",
-    "fix: explain unexpected model lists during LM Studio setup (#211755)",
-    "fix: let a forked Claude agent see a screenshot pasted in the first chat turn (#212239)",
-    "fix: keep the vision login when pinning an image model (#212398)",
-    "fix(macos): send native chat replies linked to the original (#212350)",
-    "fix: show the matching text in long messages opened from chat search",
-    "fix: let offline configuration save when PRoot hides PID namespace links (#212344)",
-    "fix: keep earlier chat search results openable after clearing (#212233)",
-    "fix: stop the committed mention check from hanging after delivery (#212513)",
-    "fix: reuse compiled macOS tests when the cache upload fits (#212337)",
-    "fix: trim the agent CLI attribution error (#212516)",
-    "fix(test): avoid repeated source loading in the PostgreSQL bootstrap check (#212364)",
-    "fix: keep cron scripts on the updated OpenClaw release",
-    "fix(slack): keep a canceled thread lookup from blocking other replies (#212369)",
-    "fix: tell Git update lookup failures apart from unsupported versions",
-    "fix: restore the macOS Swift formatting check (#212346)",
-    "fix: show why Antigravity sign-in stopped (#212366)",
-    "fix: check interrupted chat work after both runs finish",
-    "fix: keep desktop PR actions beside session Details",
-    "fix: open pinned Dashboards in their saved view in a new tab (#212135)",
-    "fix: show Find matches inside collapsed code blocks (#212370)",
-    "fix: keep session menu actions under the pointer (#212192)"
+    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
+    "fix: reject blank memory search queries (#209908)",
+    "fix(wear): let you send again after missing a silent reply (#213338)",
+    "fix: keep Unicode separators visible in approval details (#212996)",
+    "fix: report missing voice-call latency logs (#210748)",
+    "fix(memory): keep dreaming reports out of memory search by default (#213385)",
+    "fix: name the learned skill that blocks Skill Workshop (#210756)",
+    "fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)",
+    "fix: list model aliases and fallbacks without provider credentials (#209936)",
+    "fix: let Windows UI cache tests wait for the build result (#213367)",
+    "fix: show Custodian change History only to admins (#209292)",
+    "fix: enforce manual device pairing permissions in chat commands (#213129)",
+    "fix(codex): handle /codex computer-use in the host-inspection command set (#213360)",
+    "fix: show loading when Meetings first connects (#210777)",
+    "fix: make the Windows handoff test exercise missing commands correctly",
+    "fix: explain unavailable Workboard card links (#209914)",
+    "fix(android): preserve widget TLS verification (#213015)",
+    "fix(agents): renew OAuth credentials across multi-request turns and retry mid-turn 401 (#213333)",
+    "fix: keep Back tappable in the mobile Move to group menu (#209113)",
+    "fix: keep selected-session removal visible in the Workboard editor (#208819)",
+    "fix: keep recorded chat tool labels readable on phones (#209121)",
+    "fix: reveal the caret when restoring a long chat draft (#209248)",
+    "fix: list skills while repairing unrelated configuration (#209896)",
+    "fix(cli): explain when setup cannot reach a custom model server (#209927)",
+    "fix: point config get to the managed config source (#209902)",
+    "fix: show how to find a valid channel ID for directory lookups (#209919)",
+    "fix: show the full network address in dashboard widget approvals (#208798)",
+    "fix(ui): stop showing an empty Projects list when the Gateway is offline (#209970)",
+    "fix: include internal Claude agent work in turn cost estimates (#213227)",
+    "fix: keep cloud machine capacity readable when starting a session (#208859)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 215
-    },
-    {
-      "scope": "agents",
-      "count": 15
-    },
-    {
-      "scope": "docs",
-      "count": 12
+      "count": 300
     },
     {
       "scope": "ui",
-      "count": 12
-    },
-    {
-      "scope": "gateway",
-      "count": 11
-    },
-    {
-      "scope": "ci",
-      "count": 10
-    },
-    {
-      "scope": "release",
-      "count": 10
+      "count": 30
     },
     {
       "scope": "refactor",
-      "count": 9
+      "count": 22
+    },
+    {
+      "scope": "ios",
+      "count": 20
+    },
+    {
+      "scope": "agents",
+      "count": 18
+    },
+    {
+      "scope": "gateway",
+      "count": 12
+    },
+    {
+      "scope": "usage",
+      "count": 11
     },
     {
       "scope": "improve",
-      "count": 9
+      "count": 11
     },
     {
-      "scope": "test",
-      "count": 9
+      "scope": "feat",
+      "count": 8
     },
     {
-      "scope": "i18n",
+      "scope": "qa",
+      "count": 7
+    },
+    {
+      "scope": "docs",
+      "count": 7
+    },
+    {
+      "scope": "improve(ios)",
+      "count": 7
+    },
+    {
+      "scope": "memory",
       "count": 6
     },
     {
-      "scope": "codex",
+      "scope": "update",
       "count": 6
     },
     {
-      "scope": "browser",
-      "count": 5
-    },
-    {
-      "scope": "android",
-      "count": 5
-    },
-    {
-      "scope": "models",
-      "count": 5
+      "scope": "slack",
+      "count": 6
     }
   ]
 }

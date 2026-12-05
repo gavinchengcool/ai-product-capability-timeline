@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:57:56.862655+08:00",
+  "generatedAt": "2026-12-06T03:36:59.113274+08:00",
   "repo": "openclaw/openclaw",
   "timezone": "Asia/Shanghai",
   "metricKey": "merged_prs",
@@ -1505,6 +1505,10 @@
     {
       "date": "2026-12-04",
       "merged_prs": 420
+    },
+    {
+      "date": "2026-12-05",
+      "merged_prs": 592
     }
   ],
   "maxMergedPrs": 1006,

@@ -1,99 +1,106 @@
 window.OPENCLAW_LATEST_DELTA = {
-  "generatedAt": "2026-12-05T03:57:39.246985+08:00",
+  "generatedAt": "2026-12-06T03:36:41.176299+08:00",
   "window": {
-    "start_local": "2026-12-04T03:57:39.246985+08:00",
-    "end_local": "2026-12-05T03:57:39.246985+08:00",
-    "start_utc": "2026-12-03T19:57:39Z",
-    "end_utc": "2026-12-04T19:57:39Z"
+    "start_local": "2026-12-05T03:36:41.176299+08:00",
+    "end_local": "2026-12-06T03:36:41.176299+08:00",
+    "start_utc": "2026-12-04T19:36:41Z",
+    "end_utc": "2026-12-05T19:36:41Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395643,
-    "forks": 83081,
-    "open_issues": 9852,
-    "pushed_at": "2026-12-04T19:57:32Z"
+    "stars": 395684,
+    "forks": 83099,
+    "open_issues": 9810,
+    "pushed_at": "2026-12-05T19:36:07Z"
   },
   "summary": {
-    "commitCount": 458,
-    "releaseCount": 1,
+    "commitCount": 573,
+    "releaseCount": 2,
     "stableReleaseCount": 1,
-    "betaReleaseCount": 0,
-    "stars": 395643,
-    "forks": 83081,
-    "openIssues": 9852
+    "betaReleaseCount": 1,
+    "stars": 395684,
+    "forks": 83099,
+    "openIssues": 9810
   },
   "releases": [
     {
-      "tag_name": "v2026.12.2",
-      "published_at": "2026-12-03T20:44:28Z",
-      "name": "openclaw 2026.12.2",
+      "tag_name": "v2026.12.3",
+      "published_at": "2026-12-05T02:39:46Z",
+      "name": "openclaw 2026.12.3",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
+    },
+    {
+      "tag_name": "v2026.12.6-beta.1",
+      "published_at": "2026-12-05T03:15:52Z",
+      "name": "openclaw 2026.12.6-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1"
     }
   ],
   "featureItems": [
-    "improve: ship less CSS for the New Session destination picker (#212345)",
-    "feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)",
-    "feat(usage): store report usage as SQLite rows created on first use (#211546)",
-    "feat(ios): open pull request links from chat and filter pull request pills (#211147)",
-    "feat: preview cross-thread messages with sender descriptions",
-    "feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)",
-    "feat(acpx): sign the agy CLI in from Installed agents (#210956)",
-    "feat(zai): use a profile for GLM 5.2 reasoning (#211774)"
+    "**Model and media providers:** Add GLM-5.4 for Z.AI Coding Plan, native MiniMax H3 image and H3 V2 video generation, and MiniMax Music 3.0; Hugging Face can optionally expose Hub tools alongside inference (#204522, #210123, #210127, #210117, #197387). [v2026.12.6-beta.1]",
+    "**Install options:** Android offers smaller architecture-specific APKs; Linux desktop adds managed shortcut sessions (#154942, #158554). [v2026.12.6-beta.1]",
+    "feat(usage): record applied seq and session facts on usage sources (#213300)",
+    "feat(qa): compare update, onboarding, and Doctor with the last release (#213194)",
+    "feat(memory): let workspaces exclude generated files from search (#188294)",
+    "feat: attach a plugin's page context to the dock composer for the next message (#212865)",
+    "feat(knowledge): prioritize the eight most-used tools within the shared 8 KB budget",
+    "feat(plugins): let plugins keep marked tools loaded under Tool Search within a shared budget"
   ],
   "fixItems": [
-    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
-    "fix: remove unused items main carries (#212482)",
-    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
-    "fix(slack): keep replies to compact progress with the running task (#212195)",
-    "fix: give llama.cpp users a working custom server setup (#212323)",
-    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
-    "fix: keep the failed recovery explanation when reopening a chat (#212506)",
-    "fix: install Git plugins from relative checkout paths (#212455)"
+    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
+    "fix: reject blank memory search queries (#209908)",
+    "fix(wear): let you send again after missing a silent reply (#213338)",
+    "fix: keep Unicode separators visible in approval details (#212996)",
+    "fix: report missing voice-call latency logs (#210748)",
+    "fix(memory): keep dreaming reports out of memory search by default (#213385)",
+    "fix: name the learned skill that blocks Skill Workshop (#210756)",
+    "fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)"
   ],
   "topScopes": [
     {
       "scope": "fix",
-      "count": 215
-    },
-    {
-      "scope": "agents",
-      "count": 15
-    },
-    {
-      "scope": "docs",
-      "count": 12
+      "count": 300
     },
     {
       "scope": "ui",
-      "count": 12
-    },
-    {
-      "scope": "gateway",
-      "count": 11
-    },
-    {
-      "scope": "ci",
-      "count": 10
-    },
-    {
-      "scope": "release",
-      "count": 10
+      "count": 30
     },
     {
       "scope": "refactor",
-      "count": 9
+      "count": 22
+    },
+    {
+      "scope": "ios",
+      "count": 20
+    },
+    {
+      "scope": "agents",
+      "count": 18
+    },
+    {
+      "scope": "gateway",
+      "count": 12
+    },
+    {
+      "scope": "usage",
+      "count": 11
+    },
+    {
+      "scope": "improve",
+      "count": 11
     }
   ],
   "headlineCommits": [
-    "refactor: share the Gateway lease test fixtures",
-    "fix(ci): enforce hourly Control UI budgets in one pass (#212336)",
-    "fix: remove unused items main carries (#212482)",
-    "fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)",
-    "fix(slack): keep replies to compact progress with the running task (#212195)",
-    "fix: give llama.cpp users a working custom server setup (#212323)",
-    "fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)",
-    "docs: ask PR authors what prompted the change (#212533)"
+    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
+    "fix: reject blank memory search queries (#209908)",
+    "refactor(codex): centralize native attempt input types (#213376)",
+    "fix(wear): let you send again after missing a silent reply (#213338)",
+    "chore(ui): refresh control ui locales (#213393)",
+    "fix: keep Unicode separators visible in approval details (#212996)",
+    "refactor: reuse strict request fixtures in session list tests",
+    "fix: report missing voice-call latency logs (#210748)"
   ],
   "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
 };

@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-05T03:57:56+08:00
-- Requested window: 2026-12-04 to 2026-12-05
+- Generated at: 2026-12-06T03:36:59+08:00
+- Requested window: 2026-12-05 to 2026-12-06
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-04 to 2026-12-05
-- Generated at: 2026-12-05T03:57:39.246985+08:00
-- 窗口: 2026-12-04 至 2026-12-05
-- GitHub 增量: 458 commits / 1 releases
-- 最近 push: 2026-12-04
+- Window: 2026-12-05 to 2026-12-06
+- Generated at: 2026-12-06T03:36:41.176299+08:00
+- 窗口: 2026-12-05 至 2026-12-06
+- GitHub 增量: 573 commits / 2 releases
+- 最近 push: 2026-12-05
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - improve: ship less CSS for the New Session destination picker (#212345)
-  - feat: finish Google AI Ultra sign-in from the phone apps without a paste (#210556)
-  - feat(usage): store report usage as SQLite rows created on first use (#211546)
-  - feat(ios): open pull request links from chat and filter pull request pills (#211147)
-  - feat: preview cross-thread messages with sender descriptions
-  - feat(qwen): use a profile for Qwen 3.8 Flash reasoning (#211792)
-  - feat(acpx): sign the agy CLI in from Installed agents (#210956)
-  - feat(zai): use a profile for GLM 5.2 reasoning (#211774)
+  - **Model and media providers:** Add GLM-5.4 for Z.AI Coding Plan, native MiniMax H3 image and H3 V2 video generation, and MiniMax Music 3.0; Hugging Face can optionally expose Hub tools alongside inference (#204522, #210123, #210127, #210117, #197387). [v2026.12.6-beta.1]
+  - **Install options:** Android offers smaller architecture-specific APKs; Linux desktop adds managed shortcut sessions (#154942, #158554). [v2026.12.6-beta.1]
+  - feat(usage): record applied seq and session facts on usage sources (#213300)
+  - feat(qa): compare update, onboarding, and Doctor with the last release (#213194)
+  - feat(memory): let workspaces exclude generated files from search (#188294)
+  - feat: attach a plugin's page context to the dock composer for the next message (#212865)
+  - feat(knowledge): prioritize the eight most-used tools within the shared 8 KB budget
+  - feat(plugins): let plugins keep marked tools loaded under Tool Search within a shared budget
 - Fixes and constraints:
-  - fix(ci): enforce hourly Control UI budgets in one pass (#212336)
-  - fix: remove unused items main carries (#212482)
-  - fix(gateway): hosted web search on worker inference follows the turn's allowance (#212464)
-  - fix(slack): keep replies to compact progress with the running task (#212195)
-  - fix: give llama.cpp users a working custom server setup (#212323)
-  - fix: keep paired IPv6 nodes connected when the host is entered without brackets (#212349)
-  - fix: keep the failed recovery explanation when reopening a chat (#212506)
-  - fix: install Git plugins from relative checkout paths (#212455)
+  - fix: restore compaction and rewind coverage for bounded chat history (#213390)
+  - fix: reject blank memory search queries (#209908)
+  - fix(wear): let you send again after missing a silent reply (#213338)
+  - fix: keep Unicode separators visible in approval details (#212996)
+  - fix: report missing voice-call latency logs (#210748)
+  - fix(memory): keep dreaming reports out of memory search by default (#213385)
+  - fix: name the learned skill that blocks Skill Workshop (#210756)
+  - fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
