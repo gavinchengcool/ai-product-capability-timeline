@@ -1,100 +1,99 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-06T03:36:41.176299+08:00
+生成时间：2026-12-07T03:33:26.416599+08:00
 
 ## Window
 
-- Start: 2026-12-05T03:36:41.176299+08:00
-- End: 2026-12-06T03:36:41.176299+08:00
+- Start: 2026-12-06T03:33:26.416599+08:00
+- End: 2026-12-07T03:33:26.416599+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 573
-- Releases in window: 2
+- Commits in window: 483
+- Releases in window: 1
 - Stable releases in window: 1
-- Beta releases in window: 1
-- Repo stars at scan time: 395684
-- Repo forks at scan time: 83099
+- Beta releases in window: 0
+- Repo stars at scan time: 395737
+- Repo forks at scan time: 83097
 
 ## New Capability Signals
 
-- **Model and media providers:** Add GLM-5.4 for Z.AI Coding Plan, native MiniMax H3 image and H3 V2 video generation, and MiniMax Music 3.0; Hugging Face can optionally expose Hub tools alongside inference (#204522, #210123, #210127, #210117, #197387). [v2026.12.6-beta.1]
-- **Install options:** Android offers smaller architecture-specific APKs; Linux desktop adds managed shortcut sessions (#154942, #158554). [v2026.12.6-beta.1]
-- feat(usage): record applied seq and session facts on usage sources (#213300)
-- feat(qa): compare update, onboarding, and Doctor with the last release (#213194)
-- feat(memory): let workspaces exclude generated files from search (#188294)
-- feat: attach a plugin's page context to the dock composer for the next message (#212865)
-- feat(knowledge): prioritize the eight most-used tools within the shared 8 KB budget
-- feat(plugins): let plugins keep marked tools loaded under Tool Search within a shared budget
-- feat(control-ui): reference a session by dropping it into a chat draft (#211981)
-- feat: find commands, failures, and file activity in session history
-- feat: continue the original chat after plugin sign-in (#212943)
-- feat: flag matching CI test failures across independent PRs (#212931)
-- feat: continue chat when a plugin installed from its card is ready (#212869)
-- feat(ios): pull past the end of a chat to open Sessions (#209905)
-- feat(ui): show update history, timing breakdown and a debug report (#212472)
+- feat(ui): show backups in Settings instead of Systems (#200274)
+- feat: attribute outbound HTTP bodies in Gateway diagnostics (#214134)
+- improve: avoid rechecking every row when opening New worktree (#213392)
+- feat(context-engine): measured budget, runtime context and compaction requests in tool-loop assembly (#213850)
+- feat(usage): compute the report p95 at read time from sampled transcript turns (#213718)
+- feat: verify whether an archived app’s connector can be reinstalled (#213866)
+- feat(ui): add Talk status chimes (#204355)
+- feat(portals): show a permanent portal's config icon on its rail pin
+- feat(deepseek): source V4 Flash defaults from a profile (#213634)
+- feat: expand portals beside the rail, pin them to it, and keep permanent apps open across restarts (#213324)
+- feat: support profile-based Qwen4 Max thinking defaults (#213614)
+- feat(cron): offer to run qualifying recurring automations as scripts (#212538)
+- feat: use the sender’s local time for reminders in shared chats (#212451)
+- feat(ui): render LaTeX in Control UI markdown (#144324)
+- feat(qwen): use a profile for Qwen 3.8 Max reasoning (#211825)
 
 ## Important Fixes And Hardening
 
-- fix: restore compaction and rewind coverage for bounded chat history (#213390)
-- fix: reject blank memory search queries (#209908)
-- fix(wear): let you send again after missing a silent reply (#213338)
-- fix: keep Unicode separators visible in approval details (#212996)
-- fix: report missing voice-call latency logs (#210748)
-- fix(memory): keep dreaming reports out of memory search by default (#213385)
-- fix: name the learned skill that blocks Skill Workshop (#210756)
-- fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)
-- fix: list model aliases and fallbacks without provider credentials (#209936)
-- fix: let Windows UI cache tests wait for the build result (#213367)
-- fix: show Custodian change History only to admins (#209292)
-- fix: enforce manual device pairing permissions in chat commands (#213129)
-- fix(codex): handle /codex computer-use in the host-inspection command set (#213360)
-- fix: show loading when Meetings first connects (#210777)
-- fix: make the Windows handoff test exercise missing commands correctly
+- Security hardening for agent progress narration. Thanks @obviyus. [v2026.10.35]
+- fix: return to the selected message after retrying earlier history (#213958)
+- fix: link missing coding apps to setup instructions (#203709)
+- fix: mask known MCP credentials without changing unrelated diagnostics (#213651)
+- fix: let readers scroll wide inline math in chat (#213903)
+- fix: show answers to /btw questions in Android chat (#214068)
+- fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)
+- perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)
+- fix(ui): sidebar loads older sessions when a session list is collapsed (#197587)
+- fix: open Saved accounts from the chat model picker (#208723)
+- fix: distinguish command palette inventory failures from no matches (#213969)
+- fix(gateway): keep WebChat requests responsive while session projections rebuild (#213820)
+- fix: keep fractions intact when copying selected chat text (#214025)
+- fix(workers): admit attested turns without provider inspection (#214181)
+- fix: allow safe recovery of CrabBox staging after the wrapper is killed (#214129)
 
 ## Releases This Week
 
-- `v2026.12.3` | stable | 2026-12-05T02:39:46Z | openclaw 2026.12.3
-- `v2026.12.6-beta.1` | beta | 2026-12-05T03:15:52Z | openclaw 2026.12.6-beta.1
+- `v2026.10.35` | stable | 2026-12-06T00:11:19Z | openclaw 2026.10.35
 
 ## Most Active Change Scopes
 
-- `fix`: 300
-- `ui`: 30
-- `refactor`: 22
-- `ios`: 20
-- `agents`: 18
-- `gateway`: 12
-- `usage`: 11
-- `improve`: 11
-- `feat`: 8
-- `qa`: 7
-- `docs`: 7
-- `improve(ios)`: 7
+- `fix`: 248
+- `ui`: 32
+- `workers`: 16
+- `gateway`: 14
+- `improve`: 14
+- `agents`: 14
+- `docs`: 8
+- `refactor`: 8
+- `codex`: 8
+- `android`: 7
+- `sessions`: 7
+- `ci`: 6
 
 ## Recent Commit Headlines
 
-- 2026-12-05T19:35:51Z | fix: restore compaction and rewind coverage for bounded chat history (#213390)
-- 2026-12-05T19:34:10Z | fix: reject blank memory search queries (#209908)
-- 2026-12-05T19:32:50Z | refactor(codex): centralize native attempt input types (#213376)
-- 2026-12-05T19:32:42Z | fix(wear): let you send again after missing a silent reply (#213338)
-- 2026-12-05T19:30:31Z | chore(ui): refresh control ui locales (#213393)
-- 2026-12-05T19:29:57Z | fix: keep Unicode separators visible in approval details (#212996)
-- 2026-12-05T19:28:03Z | refactor: reuse strict request fixtures in session list tests
-- 2026-12-05T19:27:35Z | fix: report missing voice-call latency logs (#210748)
-- 2026-12-05T19:25:09Z | fix(memory): keep dreaming reports out of memory search by default (#213385)
-- 2026-12-05T19:20:48Z | fix: name the learned skill that blocks Skill Workshop (#210756)
-- 2026-12-05T19:20:11Z | fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)
-- 2026-12-05T19:15:17Z | fix: list model aliases and fallbacks without provider credentials (#209936)
-- 2026-12-05T19:10:16Z | feat(usage): record applied seq and session facts on usage sources (#213300)
-- 2026-12-05T19:09:54Z | fix: let Windows UI cache tests wait for the build result (#213367)
-- 2026-12-05T19:07:20Z | fix: show Custodian change History only to admins (#209292)
-- 2026-12-05T19:06:54Z | improve: load invitation text only when opening the mention dialog (#213368)
-- 2026-12-05T19:05:11Z | fix: enforce manual device pairing permissions in chat commands (#213129)
-- 2026-12-05T19:05:02Z | test: trace Clear filters input in Meetings phone failures (#213370)
-- 2026-12-05T19:02:07Z | fix(codex): handle /codex computer-use in the host-inspection command set (#213360)
-- 2026-12-05T19:01:11Z | feat(qa): compare update, onboarding, and Doctor with the last release (#213194)
+- 2026-12-06T19:32:47Z | fix: return to the selected message after retrying earlier history (#213958)
+- 2026-12-06T19:31:47Z | fix: link missing coding apps to setup instructions (#203709)
+- 2026-12-06T19:31:37Z | fix: mask known MCP credentials without changing unrelated diagnostics (#213651)
+- 2026-12-06T19:30:03Z | feat(ui): show backups in Settings instead of Systems (#200274)
+- 2026-12-06T19:29:55Z | fix: let readers scroll wide inline math in chat (#213903)
+- 2026-12-06T19:28:18Z | fix: show answers to /btw questions in Android chat (#214068)
+- 2026-12-06T19:19:31Z | fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)
+- 2026-12-06T19:18:28Z | perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)
+- 2026-12-06T19:14:36Z | fix(ui): sidebar loads older sessions when a session list is collapsed (#197587)
+- 2026-12-06T19:10:38Z | fix: open Saved accounts from the chat model picker (#208723)
+- 2026-12-06T19:08:54Z | fix: distinguish command palette inventory failures from no matches (#213969)
+- 2026-12-06T19:07:35Z | fix(gateway): keep WebChat requests responsive while session projections rebuild (#213820)
+- 2026-12-06T19:05:54Z | fix: keep fractions intact when copying selected chat text (#214025)
+- 2026-12-06T19:04:33Z | fix(workers): admit attested turns without provider inspection (#214181)
+- 2026-12-06T19:03:58Z | fix: allow safe recovery of CrabBox staging after the wrapper is killed (#214129)
+- 2026-12-06T19:02:14Z | fix(acp): show tools that ran while the editor was disconnected (#214149)
+- 2026-12-06T19:01:00Z | fix: keep background handoffs out of chat reply errors (#203303)
+- 2026-12-06T18:55:14Z | fix: keep MCP event automations receiving new optional fields after renewal (#214030)
+- 2026-12-06T18:53:21Z | fix(whatsapp): explain failed media replies without logging private errors (#212725)
+- 2026-12-06T18:49:30Z | fix: explain how to retry a foreground Gateway update (#214110)
 
 ## Sources
 

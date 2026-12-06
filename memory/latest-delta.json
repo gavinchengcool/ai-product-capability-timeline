@@ -1,106 +1,99 @@
 {
-  "generatedAt": "2026-12-06T03:36:41.176299+08:00",
+  "generatedAt": "2026-12-07T03:33:26.416599+08:00",
   "window": {
-    "start_local": "2026-12-05T03:36:41.176299+08:00",
-    "end_local": "2026-12-06T03:36:41.176299+08:00",
-    "start_utc": "2026-12-04T19:36:41Z",
-    "end_utc": "2026-12-05T19:36:41Z"
+    "start_local": "2026-12-06T03:33:26.416599+08:00",
+    "end_local": "2026-12-07T03:33:26.416599+08:00",
+    "start_utc": "2026-12-05T19:33:26Z",
+    "end_utc": "2026-12-06T19:33:26Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395684,
-    "forks": 83099,
-    "open_issues": 9810,
-    "pushed_at": "2026-12-05T19:36:07Z"
+    "stars": 395737,
+    "forks": 83097,
+    "open_issues": 9543,
+    "pushed_at": "2026-12-06T19:32:51Z"
   },
   "summary": {
-    "commitCount": 573,
-    "releaseCount": 2,
+    "commitCount": 483,
+    "releaseCount": 1,
     "stableReleaseCount": 1,
-    "betaReleaseCount": 1,
-    "stars": 395684,
-    "forks": 83099,
-    "openIssues": 9810
+    "betaReleaseCount": 0,
+    "stars": 395737,
+    "forks": 83097,
+    "openIssues": 9543
   },
   "releases": [
     {
-      "tag_name": "v2026.12.3",
-      "published_at": "2026-12-05T02:39:46Z",
-      "name": "openclaw 2026.12.3",
+      "tag_name": "v2026.10.35",
+      "published_at": "2026-12-06T00:11:19Z",
+      "name": "openclaw 2026.10.35",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
-    },
-    {
-      "tag_name": "v2026.12.6-beta.1",
-      "published_at": "2026-12-05T03:15:52Z",
-      "name": "openclaw 2026.12.6-beta.1",
-      "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35"
     }
   ],
   "featureItems": [
-    "**Model and media providers:** Add GLM-5.4 for Z.AI Coding Plan, native MiniMax H3 image and H3 V2 video generation, and MiniMax Music 3.0; Hugging Face can optionally expose Hub tools alongside inference (#204522, #210123, #210127, #210117, #197387). [v2026.12.6-beta.1]",
-    "**Install options:** Android offers smaller architecture-specific APKs; Linux desktop adds managed shortcut sessions (#154942, #158554). [v2026.12.6-beta.1]",
-    "feat(usage): record applied seq and session facts on usage sources (#213300)",
-    "feat(qa): compare update, onboarding, and Doctor with the last release (#213194)",
-    "feat(memory): let workspaces exclude generated files from search (#188294)",
-    "feat: attach a plugin's page context to the dock composer for the next message (#212865)",
-    "feat(knowledge): prioritize the eight most-used tools within the shared 8 KB budget",
-    "feat(plugins): let plugins keep marked tools loaded under Tool Search within a shared budget"
+    "feat(ui): show backups in Settings instead of Systems (#200274)",
+    "feat: attribute outbound HTTP bodies in Gateway diagnostics (#214134)",
+    "improve: avoid rechecking every row when opening New worktree (#213392)",
+    "feat(context-engine): measured budget, runtime context and compaction requests in tool-loop assembly (#213850)",
+    "feat(usage): compute the report p95 at read time from sampled transcript turns (#213718)",
+    "feat: verify whether an archived app’s connector can be reinstalled (#213866)",
+    "feat(ui): add Talk status chimes (#204355)",
+    "feat(portals): show a permanent portal's config icon on its rail pin"
   ],
   "fixItems": [
-    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
-    "fix: reject blank memory search queries (#209908)",
-    "fix(wear): let you send again after missing a silent reply (#213338)",
-    "fix: keep Unicode separators visible in approval details (#212996)",
-    "fix: report missing voice-call latency logs (#210748)",
-    "fix(memory): keep dreaming reports out of memory search by default (#213385)",
-    "fix: name the learned skill that blocks Skill Workshop (#210756)",
-    "fix(agents): preserve messageThreadId in CLI command tool authority for topic steering (#213371)"
+    "Security hardening for agent progress narration. Thanks @obviyus. [v2026.10.35]",
+    "fix: return to the selected message after retrying earlier history (#213958)",
+    "fix: link missing coding apps to setup instructions (#203709)",
+    "fix: mask known MCP credentials without changing unrelated diagnostics (#213651)",
+    "fix: let readers scroll wide inline math in chat (#213903)",
+    "fix: show answers to /btw questions in Android chat (#214068)",
+    "fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)",
+    "perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)"
   ],
   "topScopes": [
     {
       "scope": "fix",
-      "count": 300
+      "count": 248
     },
     {
       "scope": "ui",
-      "count": 30
+      "count": 32
     },
     {
-      "scope": "refactor",
-      "count": 22
-    },
-    {
-      "scope": "ios",
-      "count": 20
-    },
-    {
-      "scope": "agents",
-      "count": 18
+      "scope": "workers",
+      "count": 16
     },
     {
       "scope": "gateway",
-      "count": 12
-    },
-    {
-      "scope": "usage",
-      "count": 11
+      "count": 14
     },
     {
       "scope": "improve",
-      "count": 11
+      "count": 14
+    },
+    {
+      "scope": "agents",
+      "count": 14
+    },
+    {
+      "scope": "docs",
+      "count": 8
+    },
+    {
+      "scope": "refactor",
+      "count": 8
     }
   ],
   "headlineCommits": [
-    "fix: restore compaction and rewind coverage for bounded chat history (#213390)",
-    "fix: reject blank memory search queries (#209908)",
-    "refactor(codex): centralize native attempt input types (#213376)",
-    "fix(wear): let you send again after missing a silent reply (#213338)",
-    "chore(ui): refresh control ui locales (#213393)",
-    "fix: keep Unicode separators visible in approval details (#212996)",
-    "refactor: reuse strict request fixtures in session list tests",
-    "fix: report missing voice-call latency logs (#210748)"
+    "fix: return to the selected message after retrying earlier history (#213958)",
+    "fix: link missing coding apps to setup instructions (#203709)",
+    "fix: mask known MCP credentials without changing unrelated diagnostics (#213651)",
+    "feat(ui): show backups in Settings instead of Systems (#200274)",
+    "fix: let readers scroll wide inline math in chat (#213903)",
+    "fix: show answers to /btw questions in Android chat (#214068)",
+    "fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)",
+    "perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)"
   ],
   "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
 }

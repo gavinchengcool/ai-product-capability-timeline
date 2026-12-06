@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-07T03:33:26.416599+08:00",
+  "window": {
+    "start_local": "2026-12-06T03:33:26.416599+08:00",
+    "end_local": "2026-12-07T03:33:26.416599+08:00",
+    "start_utc": "2026-12-05T19:33:26Z",
+    "end_utc": "2026-12-06T19:33:26Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 395737,
+    "forks": 83097,
+    "open_issues": 9543,
+    "pushed_at": "2026-12-06T19:32:51Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.10.35",
+      "published_at": "2026-12-06T00:11:19Z",
+      "name": "openclaw 2026.10.35",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35"
+    }
+  ],
+  "commit_count": 483,
+  "commit_headlines": [
+    "fix: return to the selected message after retrying earlier history (#213958)",
+    "fix: link missing coding apps to setup instructions (#203709)",
+    "fix: mask known MCP credentials without changing unrelated diagnostics (#213651)",
+    "feat(ui): show backups in Settings instead of Systems (#200274)",
+    "fix: let readers scroll wide inline math in chat (#213903)",
+    "fix: show answers to /btw questions in Android chat (#214068)",
+    "fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)",
+    "perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)",
+    "fix(ui): sidebar loads older sessions when a session list is collapsed (#197587)",
+    "fix: open Saved accounts from the chat model picker (#208723)",
+    "fix: distinguish command palette inventory failures from no matches (#213969)",
+    "fix(gateway): keep WebChat requests responsive while session projections rebuild (#213820)",
+    "fix: keep fractions intact when copying selected chat text (#214025)",
+    "fix(workers): admit attested turns without provider inspection (#214181)",
+    "fix: allow safe recovery of CrabBox staging after the wrapper is killed (#214129)",
+    "fix(acp): show tools that ran while the editor was disconnected (#214149)",
+    "fix: keep background handoffs out of chat reply errors (#203303)",
+    "fix: keep MCP event automations receiving new optional fields after renewal (#214030)",
+    "fix(whatsapp): explain failed media replies without logging private errors (#212725)",
+    "fix: explain how to retry a foreground Gateway update (#214110)",
+    "chore(ui): refresh control ui locales (#214139)",
+    "fix: keep Google Live Talk open when the model speaks again after a finished response (#214000)",
+    "fix(node): warn when MSIX computer control targets an isolated desktop (#198416)",
+    "fix(cli): report written TTS metadata and correct the voice-note example (#212703)",
+    "improve: avoid rescanning open portals in the Pages menu (#214151)",
+    "fix: keep nested subagents closer to their parent (#213353)",
+    "fix(agents): recover from superseded prepared model runtime publication mid-turn (#213770)",
+    "fix(agents): preserve fast-mode tier and boundary cache key on settled forks (#214015)",
+    "fix: keep installed ClawHub skills marked when opened from chat (#214014)",
+    "fix: run Convex channel QA on Pond with protected credentials (#214116)",
+    "fix(ui): open standalone ask/approve push targets in a new tab (#210406) (#210416)",
+    "fix: keep loaded Workboard cards visible after starting agents (#214131)",
+    "fix: keep SOUL.md inline on template detail pages (#212447)",
+    "fix(usage): keep deleted spend in every usage report and sum restricted views in SQL (#214020)",
+    "fix: stop warning that Fast is unavailable when it was served (#201828)",
+    "fix: clarify how to reset an empty Sessions search (#213941)",
+    "fix(ui): recover focused Gateway desktops when Host Desktop is off (#188791)",
+    "fix: start the macOS Gateway after moving an nvm install with a pinned Node (#213792)",
+    "fix(failover): classify HTTP 401 wrapping upstream 5xx/overload as transient (#214148)",
+    "fix(talk): stop promising follow-up when a voice consult has no answer (#212736)",
+    "fix: run agent_end hooks for external ACP harness turns (#214009)",
+    "improve: skip hidden filter counts when selecting Workboard cards (#213386)",
+    "fix(ui): wait for resumed background sessions to finish (#213821)",
+    "fix(agents): keep a split turn's tool progress last after mid-turn compaction (#214145)",
+    "fix(auto-reply): record follow-up admission when steering fails before handoff (#213120)",
+    "chore(i18n): refresh native locales (#214153)",
+    "fix(android): keep the forked prompt when switching chats (#214114)",
+    "ci: skip the unused full build in the OpenShell E2E job (#213817)",
+    "fix(gateway): defer user-turn persistence until before_agent_run passes",
+    "feat: attribute outbound HTTP bodies in Gateway diagnostics (#214134)"
+  ],
+  "feature_items": [
+    "feat(ui): show backups in Settings instead of Systems (#200274)",
+    "feat: attribute outbound HTTP bodies in Gateway diagnostics (#214134)",
+    "improve: avoid rechecking every row when opening New worktree (#213392)",
+    "feat(context-engine): measured budget, runtime context and compaction requests in tool-loop assembly (#213850)",
+    "feat(usage): compute the report p95 at read time from sampled transcript turns (#213718)",
+    "feat: verify whether an archived app’s connector can be reinstalled (#213866)",
+    "feat(ui): add Talk status chimes (#204355)",
+    "feat(portals): show a permanent portal's config icon on its rail pin",
+    "feat(deepseek): source V4 Flash defaults from a profile (#213634)",
+    "feat: expand portals beside the rail, pin them to it, and keep permanent apps open across restarts (#213324)",
+    "feat: support profile-based Qwen4 Max thinking defaults (#213614)",
+    "feat(cron): offer to run qualifying recurring automations as scripts (#212538)",
+    "feat: use the sender’s local time for reminders in shared chats (#212451)",
+    "feat(ui): render LaTeX in Control UI markdown (#144324)",
+    "feat(qwen): use a profile for Qwen 3.8 Max reasoning (#211825)",
+    "feat(agents): support native-owned thinking settings (#213508)",
+    "feat: open plugin checkpoint details from chat receipts",
+    "feat(usage): count each turn's usage when it is committed (SQLite) (#213468)"
+  ],
+  "fix_items": [
+    "Security hardening for agent progress narration. Thanks @obviyus. [v2026.10.35]",
+    "fix: return to the selected message after retrying earlier history (#213958)",
+    "fix: link missing coding apps to setup instructions (#203709)",
+    "fix: mask known MCP credentials without changing unrelated diagnostics (#213651)",
+    "fix: let readers scroll wide inline math in chat (#213903)",
+    "fix: show answers to /btw questions in Android chat (#214068)",
+    "fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)",
+    "perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)",
+    "fix(ui): sidebar loads older sessions when a session list is collapsed (#197587)",
+    "fix: open Saved accounts from the chat model picker (#208723)",
+    "fix: distinguish command palette inventory failures from no matches (#213969)",
+    "fix(gateway): keep WebChat requests responsive while session projections rebuild (#213820)",
+    "fix: keep fractions intact when copying selected chat text (#214025)",
+    "fix(workers): admit attested turns without provider inspection (#214181)",
+    "fix: allow safe recovery of CrabBox staging after the wrapper is killed (#214129)",
+    "fix(acp): show tools that ran while the editor was disconnected (#214149)",
+    "fix: keep background handoffs out of chat reply errors (#203303)",
+    "fix: keep MCP event automations receiving new optional fields after renewal (#214030)",
+    "fix(whatsapp): explain failed media replies without logging private errors (#212725)",
+    "fix: explain how to retry a foreground Gateway update (#214110)",
+    "fix: keep Google Live Talk open when the model speaks again after a finished response (#214000)",
+    "fix(node): warn when MSIX computer control targets an isolated desktop (#198416)",
+    "fix(cli): report written TTS metadata and correct the voice-note example (#212703)",
+    "fix: keep nested subagents closer to their parent (#213353)",
+    "fix(agents): recover from superseded prepared model runtime publication mid-turn (#213770)",
+    "fix(agents): preserve fast-mode tier and boundary cache key on settled forks (#214015)",
+    "fix: keep installed ClawHub skills marked when opened from chat (#214014)",
+    "fix: run Convex channel QA on Pond with protected credentials (#214116)",
+    "fix(ui): open standalone ask/approve push targets in a new tab (#210406) (#210416)",
+    "fix: keep loaded Workboard cards visible after starting agents (#214131)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 248
+    },
+    {
+      "scope": "ui",
+      "count": 32
+    },
+    {
+      "scope": "workers",
+      "count": 16
+    },
+    {
+      "scope": "gateway",
+      "count": 14
+    },
+    {
+      "scope": "improve",
+      "count": 14
+    },
+    {
+      "scope": "agents",
+      "count": 14
+    },
+    {
+      "scope": "docs",
+      "count": 8
+    },
+    {
+      "scope": "refactor",
+      "count": 8
+    },
+    {
+      "scope": "codex",
+      "count": 8
+    },
+    {
+      "scope": "android",
+      "count": 7
+    },
+    {
+      "scope": "sessions",
+      "count": 7
+    },
+    {
+      "scope": "ci",
+      "count": 6
+    },
+    {
+      "scope": "feat",
+      "count": 6
+    },
+    {
+      "scope": "usage",
+      "count": 5
+    },
+    {
+      "scope": "slack",
+      "count": 5
+    }
+  ]
+}
