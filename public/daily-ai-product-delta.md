@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-07T03:33:45+08:00
-- Requested window: 2026-12-06 to 2026-12-07
+- Generated at: 2026-12-08T08:52:49+08:00
+- Requested window: 2026-12-07 to 2026-12-08
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-06 to 2026-12-07
-- Generated at: 2026-12-07T03:33:26.416599+08:00
-- 窗口: 2026-12-06 至 2026-12-07
-- GitHub 增量: 483 commits / 1 releases
-- 最近 push: 2026-12-06
+- Window: 2026-12-07 to 2026-12-08
+- Generated at: 2026-12-08T08:52:28.915439+08:00
+- 窗口: 2026-12-07 至 2026-12-08
+- GitHub 增量: 393 commits / 0 releases
+- 最近 push: 2026-12-08
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(ui): show backups in Settings instead of Systems (#200274)
-  - feat: attribute outbound HTTP bodies in Gateway diagnostics (#214134)
-  - improve: avoid rechecking every row when opening New worktree (#213392)
-  - feat(context-engine): measured budget, runtime context and compaction requests in tool-loop assembly (#213850)
-  - feat(usage): compute the report p95 at read time from sampled transcript turns (#213718)
-  - feat: verify whether an archived app’s connector can be reinstalled (#213866)
-  - feat(ui): add Talk status chimes (#204355)
-  - feat(portals): show a permanent portal's config icon on its rail pin
+  - feat(worker): interactive approvals, cancellation, and parameter rewrites for placement tool admission (#214631)
+  - feat(worker): admit placement tool calls through Gateway before_tool_call hooks (#210947)
+  - feat(agents): opt-in idle compaction on return from a warm keep-warm summary (agents.defaults.compaction.idle, default off) (#214604)
+  - feat(context-engine): admit the assembled view, project the active turn and measure the tool-loop budget (#214743)
+  - feat(ios): dictate into the composer field with a waveform footer (#214238)
+  - improve: avoid repeated catalog scans in new session project search (#214156)
+  - feat: show what made the chat's context grow (#214375)
+  - feat(ui): render inline widgets during generation (#183395)
 - Fixes and constraints:
-  - Security hardening for agent progress narration. Thanks @obviyus. [v2026.10.35]
-  - fix: return to the selected message after retrying earlier history (#213958)
-  - fix: link missing coding apps to setup instructions (#203709)
-  - fix: mask known MCP credentials without changing unrelated diagnostics (#213651)
-  - fix: let readers scroll wide inline math in chat (#213903)
-  - fix: show answers to /btw questions in Android chat (#214068)
-  - fix(gateway): preserve cloud dispatch during first-turn initialization (#214186)
-  - perf(gateway): avoid repeat source lookups for ready cloud sessions (#214185)
+  - fix: extract text from legacy Office downloads (#215152)
+  - fix: explain unavailable model discovery without blaming the server (#212836)
+  - fix: keep Macs paired with their Gateway after a reboot (#215149)
+  - fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)
+  - fix: keep fractions intact when copying chat with the keyboard (#215166)
+  - perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)
+  - perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)
+  - fix: list ElevenLabs voices in large workspaces (#215124)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

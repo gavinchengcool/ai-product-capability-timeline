@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-08T08:52:28.915439+08:00",
+  "window": {
+    "start_local": "2026-12-07T08:52:28.915439+08:00",
+    "end_local": "2026-12-08T08:52:28.915439+08:00",
+    "start_utc": "2026-12-07T00:52:28Z",
+    "end_utc": "2026-12-08T00:52:28Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 395814,
+    "forks": 83118,
+    "open_issues": 9782,
+    "pushed_at": "2026-12-08T00:52:08Z"
+  },
+  "releases_in_window": [],
+  "commit_count": 393,
+  "commit_headlines": [
+    "fix: extract text from legacy Office downloads (#215152)",
+    "fix: explain unavailable model discovery without blaming the server (#212836)",
+    "fix: keep Macs paired with their Gateway after a reboot (#215149)",
+    "fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)",
+    "fix: keep fractions intact when copying chat with the keyboard (#215166)",
+    "perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)",
+    "perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)",
+    "docs: correct the PR count in the 2026.12.4 patch release notes (#215239)",
+    "fix: list ElevenLabs voices in large workspaces (#215124)",
+    "improve: let agents search the web without a discovery call",
+    "fix(ci): retain native stacks for Telegram worker compiler crashes (#215044)",
+    "improve(codex): reduce allocations when retaining request context (#215237)",
+    "fix: keep ClawRouter siblings usable after a model policy denial (#215142)",
+    "fix: observe batched exec completions in process E2E tests (#215241)",
+    "fix(update): let the next update replace a trial no Gateway has started (#215150)",
+    "fix: isolate XDG config in Doctor platform-note tests (#215238)",
+    "fix(gateway): exclude browser UI pairings from silent-prune clustering (#205500)",
+    "perf(workers): connect sooner without blocking hello on turn imports (#215208)",
+    "fix: restore global Search in the mobile drawer (#215223)",
+    "fix: align effort slider keys and fill in right-to-left layouts (#215136)",
+    "fix: keep accepted peer reports when a session yields (#215111)",
+    "fix: keep large chats from blocking Knowledge learning",
+    "fix(browser): release the mouse after a failed drag (#215112)",
+    "fix: make npm-installed skill tools available (#215121)",
+    "fix(telegram): keep photos visible in batched replies (#215108)",
+    "chore(i18n): refresh native locales (#215206)",
+    "fix(cli): exit agent --local after a completion wake reopens MCP clients (#215175)",
+    "improve(codex): skip unchanged rollout history between turns (#215204)",
+    "chore(release): update appcast for 2026.12.4 (#214439)",
+    "perf(workers): warm custody anchor compile cache before launch (#215199)",
+    "fix(update): keep unchanged ClawHub bundles without fresh consent and show one line per plugin (#215015)",
+    "docs(security): align two audit-checks rows with real audit behavior (#214641)",
+    "feat(worker): interactive approvals, cancellation, and parameter rewrites for placement tool admission (#214631)",
+    "perf(sqlite): skip unchanged admission snapshots during worker operations (#215176)",
+    "feat(worker): admit placement tool calls through Gateway before_tool_call hooks (#210947)",
+    "fix: allow Git-to-stable previews beside another npm install (#215057)",
+    "chore(ui): refresh control ui locales (#215170)",
+    "improve: reduce the cost of session search (#215155)",
+    "fix(update): restore the previous package when a system service does not start (#215144)",
+    "fix: keep Talk ready when an inactive voice provider has an unresolved secret (#215019)",
+    "perf(gateway): read session row facts in 512-row batches (#215141)",
+    "fix: keep Gateway HTTP features working behind proxy login (#215071)",
+    "fix: deliver waiting reminders after replacing active hours (#215079)",
+    "fix: let named connection checks test the configured account (#215070)",
+    "fix(discord): keep replies when an attachment is too large (#215075)",
+    "fix: keep lean shared-worker-host alive when slow SQLite reads delay sibling stop (#213182)",
+    "fix: remove the fixed answer language from Side chat (#214423)",
+    "fix: keep earlier screenshots in forked ACP chats (#215059)",
+    "fix: keep Code Mode calls working after restart (#215052)",
+    "fix: warn when voice-call webhook signatures are disabled (#215039)"
+  ],
+  "feature_items": [
+    "feat(worker): interactive approvals, cancellation, and parameter rewrites for placement tool admission (#214631)",
+    "feat(worker): admit placement tool calls through Gateway before_tool_call hooks (#210947)",
+    "feat(agents): opt-in idle compaction on return from a warm keep-warm summary (agents.defaults.compaction.idle, default off) (#214604)",
+    "feat(context-engine): admit the assembled view, project the active turn and measure the tool-loop budget (#214743)",
+    "feat(ios): dictate into the composer field with a waveform footer (#214238)",
+    "improve: avoid repeated catalog scans in new session project search (#214156)",
+    "feat: show what made the chat's context grow (#214375)",
+    "feat(ui): render inline widgets during generation (#183395)",
+    "feat(ios): comment on the open image in chat (#214199)"
+  ],
+  "fix_items": [
+    "fix: extract text from legacy Office downloads (#215152)",
+    "fix: explain unavailable model discovery without blaming the server (#212836)",
+    "fix: keep Macs paired with their Gateway after a reboot (#215149)",
+    "fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)",
+    "fix: keep fractions intact when copying chat with the keyboard (#215166)",
+    "perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)",
+    "perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)",
+    "fix: list ElevenLabs voices in large workspaces (#215124)",
+    "fix(ci): retain native stacks for Telegram worker compiler crashes (#215044)",
+    "fix: keep ClawRouter siblings usable after a model policy denial (#215142)",
+    "fix: observe batched exec completions in process E2E tests (#215241)",
+    "fix(update): let the next update replace a trial no Gateway has started (#215150)",
+    "fix: isolate XDG config in Doctor platform-note tests (#215238)",
+    "fix(gateway): exclude browser UI pairings from silent-prune clustering (#205500)",
+    "perf(workers): connect sooner without blocking hello on turn imports (#215208)",
+    "fix: restore global Search in the mobile drawer (#215223)",
+    "fix: align effort slider keys and fill in right-to-left layouts (#215136)",
+    "fix: keep accepted peer reports when a session yields (#215111)",
+    "fix: keep large chats from blocking Knowledge learning",
+    "fix(browser): release the mouse after a failed drag (#215112)",
+    "fix: make npm-installed skill tools available (#215121)",
+    "fix(telegram): keep photos visible in batched replies (#215108)",
+    "fix(cli): exit agent --local after a completion wake reopens MCP clients (#215175)",
+    "perf(workers): warm custody anchor compile cache before launch (#215199)",
+    "fix(update): keep unchanged ClawHub bundles without fresh consent and show one line per plugin (#215015)",
+    "perf(sqlite): skip unchanged admission snapshots during worker operations (#215176)",
+    "fix: allow Git-to-stable previews beside another npm install (#215057)",
+    "fix(update): restore the previous package when a system service does not start (#215144)",
+    "fix: keep Talk ready when an inactive voice provider has an unresolved secret (#215019)",
+    "perf(gateway): read session row facts in 512-row batches (#215141)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 194
+    },
+    {
+      "scope": "workers",
+      "count": 31
+    },
+    {
+      "scope": "ui",
+      "count": 25
+    },
+    {
+      "scope": "agents",
+      "count": 14
+    },
+    {
+      "scope": "update",
+      "count": 13
+    },
+    {
+      "scope": "gateway",
+      "count": 13
+    },
+    {
+      "scope": "improve",
+      "count": 9
+    },
+    {
+      "scope": "ios",
+      "count": 8
+    },
+    {
+      "scope": "docs",
+      "count": 5
+    },
+    {
+      "scope": "sessions",
+      "count": 5
+    },
+    {
+      "scope": "ci",
+      "count": 4
+    },
+    {
+      "scope": "cli",
+      "count": 4
+    },
+    {
+      "scope": "usage",
+      "count": 4
+    },
+    {
+      "scope": "slack",
+      "count": 4
+    },
+    {
+      "scope": "doctor",
+      "count": 3
+    }
+  ]
+}
