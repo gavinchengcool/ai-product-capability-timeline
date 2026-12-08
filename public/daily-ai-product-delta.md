@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-08T08:52:49+08:00
-- Requested window: 2026-12-07 to 2026-12-08
+- Generated at: 2026-12-09T06:41:28+08:00
+- Requested window: 2026-12-08 to 2026-12-09
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-07 to 2026-12-08
-- Generated at: 2026-12-08T08:52:28.915439+08:00
-- 窗口: 2026-12-07 至 2026-12-08
-- GitHub 增量: 393 commits / 0 releases
+- Window: 2026-12-08 to 2026-12-09
+- Generated at: 2026-12-09T06:41:09.516660+08:00
+- 窗口: 2026-12-08 至 2026-12-09
+- GitHub 增量: 425 commits / 3 releases
 - 最近 push: 2026-12-08
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(worker): interactive approvals, cancellation, and parameter rewrites for placement tool admission (#214631)
-  - feat(worker): admit placement tool calls through Gateway before_tool_call hooks (#210947)
-  - feat(agents): opt-in idle compaction on return from a warm keep-warm summary (agents.defaults.compaction.idle, default off) (#214604)
-  - feat(context-engine): admit the assembled view, project the active turn and measure the tool-loop budget (#214743)
-  - feat(ios): dictate into the composer field with a waveform footer (#214238)
-  - improve: avoid repeated catalog scans in new session project search (#214156)
-  - feat: show what made the chat's context grow (#214375)
-  - feat(ui): render inline widgets during generation (#183395)
+  - **Local model setup:** Use a separate Ollama vision server with a text-only chat model; discover vLLM and SGLang models using configured headers while preserving reasoning support (#212099, #212388, #212420; related #212088, #212378, #212407) Thanks @daniel-lxs, @anmol0b, @VACInc, and @vyctorbrzezowski. [v2026.12.6-beta.2]
+  - feat(knowledge): search supplied conversation files when no saved record matches (#215415)
+  - feat(ui): redesign the Sessions list with bulk archive and group/person filters (#214452)
+  - feat: start live Talk from New Session
+  - feat(ui): preview browser tab and Home Screen icons
+  - feat: show response time in custom usage footers (#211802)
+  - feat: let OpenClaw ID claws select among configured relays (#215581)
+  - feat(release): notify security after extended-stable publication (#215420)
 - Fixes and constraints:
-  - fix: extract text from legacy Office downloads (#215152)
-  - fix: explain unavailable model discovery without blaming the server (#212836)
-  - fix: keep Macs paired with their Gateway after a reboot (#215149)
-  - fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)
-  - fix: keep fractions intact when copying chat with the keyboard (#215166)
-  - perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)
-  - perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)
-  - fix: list ElevenLabs voices in large workspaces (#215124)
+  - fix(knowledge): keep searches focused on saved records (#216262)
+  - fix: deliver deferred notices before quiet intervals reopen (#216360)
+  - fix: reduce memory use in large Forget and Recent operations (#216342)
+  - fix: recover after oMLX prefill memory pressure
+  - fix: launch Agent Plugins tools from their configured working directory
+  - fix: keep large session stores readable during plugin cleanup (#216341)
+  - fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)
+  - fix: use the new channel’s account for automation failure alerts
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

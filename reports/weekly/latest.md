@@ -1,93 +1,95 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-08T08:52:28.915439+08:00
+生成时间：2026-12-09T06:41:09.516660+08:00
 
 ## Window
 
-- Start: 2026-12-07T08:52:28.915439+08:00
-- End: 2026-12-08T08:52:28.915439+08:00
+- Start: 2026-12-08T06:41:09.516660+08:00
+- End: 2026-12-09T06:41:09.516660+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 393
-- Releases in window: 0
-- Stable releases in window: 0
-- Beta releases in window: 0
-- Repo stars at scan time: 395814
-- Repo forks at scan time: 83118
+- Commits in window: 425
+- Releases in window: 3
+- Stable releases in window: 1
+- Beta releases in window: 2
+- Repo stars at scan time: 395867
+- Repo forks at scan time: 83126
 
 ## New Capability Signals
 
-- feat(worker): interactive approvals, cancellation, and parameter rewrites for placement tool admission (#214631)
-- feat(worker): admit placement tool calls through Gateway before_tool_call hooks (#210947)
-- feat(agents): opt-in idle compaction on return from a warm keep-warm summary (agents.defaults.compaction.idle, default off) (#214604)
-- feat(context-engine): admit the assembled view, project the active turn and measure the tool-loop budget (#214743)
-- feat(ios): dictate into the composer field with a waveform footer (#214238)
-- improve: avoid repeated catalog scans in new session project search (#214156)
-- feat: show what made the chat's context grow (#214375)
-- feat(ui): render inline widgets during generation (#183395)
-- feat(ios): comment on the open image in chat (#214199)
+- **Local model setup:** Use a separate Ollama vision server with a text-only chat model; discover vLLM and SGLang models using configured headers while preserving reasoning support (#212099, #212388, #212420; related #212088, #212378, #212407) Thanks @daniel-lxs, @anmol0b, @VACInc, and @vyctorbrzezowski. [v2026.12.6-beta.2]
+- feat(knowledge): search supplied conversation files when no saved record matches (#215415)
+- feat(ui): redesign the Sessions list with bulk archive and group/person filters (#214452)
+- feat: start live Talk from New Session
+- feat(ui): preview browser tab and Home Screen icons
+- feat: show response time in custom usage footers (#211802)
+- feat: let OpenClaw ID claws select among configured relays (#215581)
+- feat(release): notify security after extended-stable publication (#215420)
+- feat: let agents participate selectively in group conversations (#159478)
 
 ## Important Fixes And Hardening
 
-- fix: extract text from legacy Office downloads (#215152)
-- fix: explain unavailable model discovery without blaming the server (#212836)
-- fix: keep Macs paired with their Gateway after a reboot (#215149)
-- fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)
-- fix: keep fractions intact when copying chat with the keyboard (#215166)
-- perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)
-- perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)
-- fix: list ElevenLabs voices in large workspaces (#215124)
-- fix(ci): retain native stacks for Telegram worker compiler crashes (#215044)
-- fix: keep ClawRouter siblings usable after a model policy denial (#215142)
-- fix: observe batched exec completions in process E2E tests (#215241)
-- fix(update): let the next update replace a trial no Gateway has started (#215150)
-- fix: isolate XDG config in Doctor platform-note tests (#215238)
-- fix(gateway): exclude browser UI pairings from silent-prune clustering (#205500)
-- perf(workers): connect sooner without blocking hello on turn imports (#215208)
+- fix(knowledge): keep searches focused on saved records (#216262)
+- fix: deliver deferred notices before quiet intervals reopen (#216360)
+- fix: reduce memory use in large Forget and Recent operations (#216342)
+- fix: recover after oMLX prefill memory pressure
+- fix: launch Agent Plugins tools from their configured working directory
+- fix: keep large session stores readable during plugin cleanup (#216341)
+- fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)
+- fix: use the new channel’s account for automation failure alerts
+- fix: recover Quick Chat side answers after reconnecting
+- fix: accept bundled AI in systemd release checks (#216351)
+- fix: stop Control UI tabs freezing by upgrading to stable Solid 2.0.5 (#215200)
+- fix: keep linked-number WhatsApp group edits current (#216336)
+- fix(ui): route click-time chunk imports through stale-chunk recovery (#216301)
+- fix(ui): clarify Skills browser errors and status (#216252)
+- fix: honor the thinking level on the first agent turn (#215210)
 
 ## Releases This Week
 
-- No GitHub releases were published in this window.
+- `v2026.12.6-beta.3` | beta | 2026-12-08T07:59:03Z | openclaw 2026.12.6-beta.3
+- `v2026.12.5` | stable | 2026-12-08T10:31:27Z | openclaw 2026.12.5
+- `v2026.12.6-beta.2` | beta | 2026-12-08T05:37:21Z | openclaw 2026.12.6-beta.2
 
 ## Most Active Change Scopes
 
-- `fix`: 194
-- `workers`: 31
-- `ui`: 25
-- `agents`: 14
-- `update`: 13
-- `gateway`: 13
-- `improve`: 9
-- `ios`: 8
-- `docs`: 5
-- `sessions`: 5
-- `ci`: 4
-- `cli`: 4
+- `fix`: 242
+- `ui`: 27
+- `improve`: 17
+- `docs`: 12
+- `release`: 11
+- `gateway`: 9
+- `ios`: 9
+- `ci`: 8
+- `agents`: 8
+- `workers`: 6
+- `knowledge`: 5
+- `whatsapp`: 5
 
 ## Recent Commit Headlines
 
-- 2026-12-08T00:51:00Z | fix: extract text from legacy Office downloads (#215152)
-- 2026-12-08T00:50:11Z | fix: explain unavailable model discovery without blaming the server (#212836)
-- 2026-12-08T00:48:30Z | fix: keep Macs paired with their Gateway after a reboot (#215149)
-- 2026-12-08T00:44:31Z | fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)
-- 2026-12-08T00:27:15Z | fix: keep fractions intact when copying chat with the keyboard (#215166)
-- 2026-12-08T00:13:11Z | perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)
-- 2026-12-08T00:10:23Z | perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)
-- 2026-12-07T23:55:59Z | docs: correct the PR count in the 2026.12.4 patch release notes (#215239)
-- 2026-12-07T23:40:07Z | fix: list ElevenLabs voices in large workspaces (#215124)
-- 2026-12-07T23:38:40Z | improve: let agents search the web without a discovery call
-- 2026-12-07T23:37:52Z | fix(ci): retain native stacks for Telegram worker compiler crashes (#215044)
-- 2026-12-07T23:36:33Z | improve(codex): reduce allocations when retaining request context (#215237)
-- 2026-12-07T23:34:46Z | fix: keep ClawRouter siblings usable after a model policy denial (#215142)
-- 2026-12-07T23:34:02Z | fix: observe batched exec completions in process E2E tests (#215241)
-- 2026-12-07T23:30:56Z | fix(update): let the next update replace a trial no Gateway has started (#215150)
-- 2026-12-07T23:27:09Z | fix: isolate XDG config in Doctor platform-note tests (#215238)
-- 2026-12-07T23:17:29Z | fix(gateway): exclude browser UI pairings from silent-prune clustering (#205500)
-- 2026-12-07T23:06:22Z | perf(workers): connect sooner without blocking hello on turn imports (#215208)
-- 2026-12-07T23:02:34Z | fix: restore global Search in the mobile drawer (#215223)
-- 2026-12-07T22:57:33Z | fix: align effort slider keys and fill in right-to-left layouts (#215136)
+- 2026-12-08T22:40:51Z | fix(knowledge): keep searches focused on saved records (#216262)
+- 2026-12-08T22:23:36Z | fix: deliver deferred notices before quiet intervals reopen (#216360)
+- 2026-12-08T22:22:22Z | fix: reduce memory use in large Forget and Recent operations (#216342)
+- 2026-12-08T22:21:44Z | fix: recover after oMLX prefill memory pressure
+- 2026-12-08T22:21:39Z | fix: launch Agent Plugins tools from their configured working directory
+- 2026-12-08T22:17:39Z | fix: keep large session stores readable during plugin cleanup (#216341)
+- 2026-12-08T22:17:18Z | fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)
+- 2026-12-08T22:13:10Z | fix: use the new channel’s account for automation failure alerts
+- 2026-12-08T22:08:56Z | chore(ui): refresh control ui locales (#216365)
+- 2026-12-08T22:02:43Z | fix: recover Quick Chat side answers after reconnecting
+- 2026-12-08T22:00:36Z | fix: accept bundled AI in systemd release checks (#216351)
+- 2026-12-08T21:50:49Z | fix: stop Control UI tabs freezing by upgrading to stable Solid 2.0.5 (#215200)
+- 2026-12-08T21:47:41Z | fix: keep linked-number WhatsApp group edits current (#216336)
+- 2026-12-08T21:38:05Z | fix(ui): route click-time chunk imports through stale-chunk recovery (#216301)
+- 2026-12-08T21:36:20Z | chore(ui): refresh control ui locales (#216337)
+- 2026-12-08T21:35:31Z | fix(ui): clarify Skills browser errors and status (#216252)
+- 2026-12-08T21:34:58Z | fix: honor the thinking level on the first agent turn (#215210)
+- 2026-12-08T21:33:04Z | fix(ci): stop release checks filling shared cache with branch-local downloads (#215638)
+- 2026-12-08T21:27:03Z | fix: let speech personas use their configured model fallback (#216309)
+- 2026-12-08T21:24:14Z | fix: keep screenshots when a Claude CLI plugin fork retries (#216240)
 
 ## Sources
 
