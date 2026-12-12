@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T06:41:28+08:00",
+  "generatedAt": "2026-12-12T12:38:24+08:00",
   "timezone": "Asia/Shanghai",
   "requestedWindow": {
-    "start_local": "2026-12-08T06:41:28+08:00",
-    "end_local": "2026-12-09T06:41:28+08:00"
+    "start_local": "2026-12-11T12:38:24+08:00",
+    "end_local": "2026-12-12T12:38:24+08:00"
   },
   "note": "OpenClaw is currently the only true daily 24-hour feed. The other five products still expose the latest official dated update window until their collectors are automated.",
   "summary": {
@@ -22,25 +22,25 @@
         "is_live_24h": true,
         "note": "True rolling 24-hour delta refreshed daily at 20:00 Asia/Shanghai."
       },
-      "generatedAt": "2026-12-09T06:41:09.516660+08:00",
+      "generatedAt": "2026-12-12T12:38:06.197388+08:00",
       "window": {
-        "start_local": "2026-12-08T06:41:09.516660+08:00",
-        "end_local": "2026-12-09T06:41:09.516660+08:00",
-        "start_utc": "2026-12-07T22:41:09Z",
-        "end_utc": "2026-12-08T22:41:09Z"
+        "start_local": "2026-12-11T12:38:06.197388+08:00",
+        "end_local": "2026-12-12T12:38:06.197388+08:00",
+        "start_utc": "2026-12-11T04:38:06Z",
+        "end_utc": "2026-12-12T04:38:06Z"
       },
       "meta": [
         {
           "label": "窗口",
-          "value": "2026-12-08 至 2026-12-09"
+          "value": "2026-12-11 至 2026-12-12"
         },
         {
           "label": "GitHub 增量",
-          "value": "425 commits / 3 releases"
+          "value": "316 commits / 4 releases"
         },
         {
           "label": "最近 push",
-          "value": "2026-12-08"
+          "value": "2026-12-12"
         },
         {
           "label": "来源",
@@ -52,80 +52,87 @@
         }
       ],
       "featureItems": [
-        "**Local model setup:** Use a separate Ollama vision server with a text-only chat model; discover vLLM and SGLang models using configured headers while preserving reasoning support (#212099, #212388, #212420; related #212088, #212378, #212407) Thanks @daniel-lxs, @anmol0b, @VACInc, and @vyctorbrzezowski. [v2026.12.6-beta.2]",
-        "feat(knowledge): search supplied conversation files when no saved record matches (#215415)",
-        "feat(ui): redesign the Sessions list with bulk archive and group/person filters (#214452)",
-        "feat: start live Talk from New Session",
-        "feat(ui): preview browser tab and Home Screen icons",
-        "feat: show response time in custom usage footers (#211802)",
-        "feat: let OpenClaw ID claws select among configured relays (#215581)",
-        "feat(release): notify security after extended-stable publication (#215420)"
+        "**Persistent reasoning:** Add a Persistent reasoning level for GPT-6.3 Astra in Codex and on the direct OpenAI Responses API, including worker environments. Fixed-effort routes keep their existing levels, and Astra follows GPT-6.2's context limits when the account lists only the model ID (#218602, #218613) Thanks @VACInc, @RomneyDa, and @vyctorbrzezowski. [v2026.12.10]",
+        "Chat: Send selected passages from a conversation to Home as comments, start a live Talk conversation from New Session, and see when the prompt cache expires from the composer or /usage (#216705, #215745, #217351; related #216677, #215743) Thanks @vyctorbrzezowski, @jacobtomlinson, and @obviyus. [v2026.12.12-beta.1]",
+        "Workers: Apply Gateway tool hooks to placement calls, including interactive approvals, cancellation, and trusted parameter changes (#210947, #214631) Thanks @freeqaz. [v2026.12.12-beta.1]",
+        "Models: add Anthropic Sonnet 5.5 and Haiku 5.5 profiles, and let model profiles supply Tool Search defaults. (#211591, #211593, #210863) Thanks @vincentkoc. [v2026.12.9-beta.1]",
+        "feat(ci): allow routine dependency updates by Maintain authors (#218817)",
+        "feat: take a heap snapshot of one Gateway worker (#218442)",
+        "feat: support Astra Persistent reasoning across OpenClaw runtimes (#218671)",
+        "feat: switch chat dictation when installing a voice plugin that requests it (#218652)"
       ],
       "fixItems": [
-        "fix(knowledge): keep searches focused on saved records (#216262)",
-        "fix: deliver deferred notices before quiet intervals reopen (#216360)",
-        "fix: reduce memory use in large Forget and Recent operations (#216342)",
-        "fix: recover after oMLX prefill memory pressure",
-        "fix: launch Agent Plugins tools from their configured working directory",
-        "fix: keep large session stores readable during plugin cleanup (#216341)",
-        "fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)",
-        "fix: use the new channel’s account for automation failure alerts"
+        "Performance: Reuse the cached OpenAI prompt prefix across new sessions and retain less prompt memory after chat turns (#217746, #217684) Authored by @steipete. Thanks @obviyus. [v2026.12.12-beta.1]",
+        "fix: keep the saved thinking level in New Chat when providers share a model ID",
+        "fix: keep automations within their requester’s access (#215545)",
+        "fix: account for managed media in the Feishu delivery test",
+        "fix: warm dependencies after source-only sandbox starts (#218848)",
+        "fix: show saved replies when a slow chat reconnects (#217655)",
+        "fix(ui): recover from WebSocket errors while opening (#218104)",
+        "perf(gateway): send compact tool progress to clients that opt in (#218257)"
       ],
       "releases": [
         {
-          "tag_name": "v2026.12.6-beta.3",
-          "published_at": "2026-12-08T07:59:03Z",
-          "name": "openclaw 2026.12.6-beta.3",
-          "prerelease": true,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3"
-        },
-        {
-          "tag_name": "v2026.12.5",
-          "published_at": "2026-12-08T10:31:27Z",
-          "name": "openclaw 2026.12.5",
+          "tag_name": "v2026.12.10",
+          "published_at": "2026-12-12T03:48:37Z",
+          "name": "openclaw 2026.12.10",
           "prerelease": false,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5"
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
         },
         {
-          "tag_name": "v2026.12.6-beta.2",
-          "published_at": "2026-12-08T05:37:21Z",
-          "name": "openclaw 2026.12.6-beta.2",
+          "tag_name": "v2026.12.12-beta.1",
+          "published_at": "2026-12-12T02:44:01Z",
+          "name": "openclaw 2026.12.12-beta.1",
           "prerelease": true,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2"
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1"
+        },
+        {
+          "tag_name": "v2026.12.9",
+          "published_at": "2026-12-11T21:59:42Z",
+          "name": "openclaw 2026.12.9",
+          "prerelease": false,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9"
+        },
+        {
+          "tag_name": "v2026.12.9-beta.1",
+          "published_at": "2026-12-11T05:14:12Z",
+          "name": "openclaw 2026.12.9-beta.1",
+          "prerelease": true,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1"
         }
       ],
       "topScopes": [
         {
           "scope": "fix",
-          "count": 242
+          "count": 126
         },
         {
           "scope": "ui",
-          "count": 27
-        },
-        {
-          "scope": "improve",
-          "count": 17
-        },
-        {
-          "scope": "docs",
-          "count": 12
-        },
-        {
-          "scope": "release",
-          "count": 11
+          "count": 20
         },
         {
           "scope": "gateway",
+          "count": 14
+        },
+        {
+          "scope": "agents",
+          "count": 14
+        },
+        {
+          "scope": "feat",
           "count": 9
         },
         {
-          "scope": "ios",
-          "count": 9
-        },
-        {
-          "scope": "ci",
+          "scope": "improve",
           "count": 8
+        },
+        {
+          "scope": "acpx",
+          "count": 8
+        },
+        {
+          "scope": "docs",
+          "count": 7
         }
       ],
       "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"

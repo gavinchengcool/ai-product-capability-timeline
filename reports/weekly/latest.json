@@ -1,184 +1,199 @@
 {
-  "generated_at": "2026-12-09T06:41:09.516660+08:00",
+  "generated_at": "2026-12-12T12:38:06.197388+08:00",
   "window": {
-    "start_local": "2026-12-08T06:41:09.516660+08:00",
-    "end_local": "2026-12-09T06:41:09.516660+08:00",
-    "start_utc": "2026-12-07T22:41:09Z",
-    "end_utc": "2026-12-08T22:41:09Z"
+    "start_local": "2026-12-11T12:38:06.197388+08:00",
+    "end_local": "2026-12-12T12:38:06.197388+08:00",
+    "start_utc": "2026-12-11T04:38:06Z",
+    "end_utc": "2026-12-12T04:38:06Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 395867,
-    "forks": 83126,
-    "open_issues": 10142,
-    "pushed_at": "2026-12-08T22:40:55Z"
+    "stars": 396026,
+    "forks": 83162,
+    "open_issues": 10369,
+    "pushed_at": "2026-12-12T04:37:33Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.12.6-beta.3",
-      "published_at": "2026-12-08T07:59:03Z",
-      "name": "openclaw 2026.12.6-beta.3",
-      "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3"
-    },
-    {
-      "tag_name": "v2026.12.5",
-      "published_at": "2026-12-08T10:31:27Z",
-      "name": "openclaw 2026.12.5",
+      "tag_name": "v2026.12.10",
+      "published_at": "2026-12-12T03:48:37Z",
+      "name": "openclaw 2026.12.10",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
     },
     {
-      "tag_name": "v2026.12.6-beta.2",
-      "published_at": "2026-12-08T05:37:21Z",
-      "name": "openclaw 2026.12.6-beta.2",
+      "tag_name": "v2026.12.12-beta.1",
+      "published_at": "2026-12-12T02:44:01Z",
+      "name": "openclaw 2026.12.12-beta.1",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1"
+    },
+    {
+      "tag_name": "v2026.12.9",
+      "published_at": "2026-12-11T21:59:42Z",
+      "name": "openclaw 2026.12.9",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9"
+    },
+    {
+      "tag_name": "v2026.12.9-beta.1",
+      "published_at": "2026-12-11T05:14:12Z",
+      "name": "openclaw 2026.12.9-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1"
     }
   ],
-  "commit_count": 425,
+  "commit_count": 316,
   "commit_headlines": [
-    "fix(knowledge): keep searches focused on saved records (#216262)",
-    "fix: deliver deferred notices before quiet intervals reopen (#216360)",
-    "fix: reduce memory use in large Forget and Recent operations (#216342)",
-    "fix: recover after oMLX prefill memory pressure",
-    "fix: launch Agent Plugins tools from their configured working directory",
-    "fix: keep large session stores readable during plugin cleanup (#216341)",
-    "fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)",
-    "fix: use the new channel’s account for automation failure alerts",
-    "chore(ui): refresh control ui locales (#216365)",
-    "fix: recover Quick Chat side answers after reconnecting",
-    "fix: accept bundled AI in systemd release checks (#216351)",
-    "fix: stop Control UI tabs freezing by upgrading to stable Solid 2.0.5 (#215200)",
-    "fix: keep linked-number WhatsApp group edits current (#216336)",
-    "fix(ui): route click-time chunk imports through stale-chunk recovery (#216301)",
-    "chore(ui): refresh control ui locales (#216337)",
-    "fix(ui): clarify Skills browser errors and status (#216252)",
-    "fix: honor the thinking level on the first agent turn (#215210)",
-    "fix(ci): stop release checks filling shared cache with branch-local downloads (#215638)",
-    "fix: let speech personas use their configured model fallback (#216309)",
-    "fix: keep screenshots when a Claude CLI plugin fork retries (#216240)",
-    "fix(database): PostgreSQL ports skip inactive transcript bodies (#216327)",
-    "fix(ui): show notification settings action failures in toasts (#216289)",
-    "fix(qa): stop rejecting accurate model-switch summaries (#216207)",
-    "fix(ui): clarify terminal failure messages (#216288)",
-    "UI: clearer chat error and recovery messages (#216244)",
-    "fix: show only your own sessions while your profile loads (#213599)",
-    "improve: reduce session update fanout allocation (#216298)",
-    "fix(ui): clarify Portals error messages (#212655)",
-    "fix: apply channel requester limits to saved scripts (#216243)",
-    "fix: restore speech capability registration in CI (#216045)",
-    "fix: generate OpenAI images with a bare API base URL (#216241)",
-    "fix: recover a stopped macOS Bun Gateway after its SQLite library moves (#216143)",
-    "fix: preserve committed Codex data in backups (#216213)",
-    "fix: restore missing dependencies when updating a pinned ClawHub plugin (#216236)",
-    "chore: check beta installs and upgrades in QA Lab (#216100)",
-    "fix: restore inline MCP Apps after transcript rows move (#215727)",
-    "fix: preserve disabled Windows Gateway tasks on reinstall (#215380)",
-    "fix: keep activity logs open when loading earlier messages (#216174)",
-    "improve: reduce agent turn overhead with large tool catalogs (#216231)",
-    "fix: let first-hop update checks recover their test packages (#216106)",
-    "fix: use the speech model fallback when a pinned model fails (#216226)",
-    "fix: show stopped Quick Chat replies after an offline stop command (#216171)",
-    "fix: finish the turn on the built-in engine after a transcript cursor rejection (#215830)",
-    "fix: wait for the current failure in reload checks (#216224)",
-    "fix(ui): find chat messages by displayed session-link titles (#216223)",
-    "fix: restore the subagents header browser check (#216190)",
-    "fix(acpx): keep Antigravity sign-in compatible with beta validation",
-    "fix: keep ambiguous Telegram recoveries out of chat history (#215681)",
-    "fix(release): avoid unnecessary full-history checkouts (#216204)",
-    "fix: retain CLI script requester permissions (#216180)"
+    "fix: keep the saved thinking level in New Chat when providers share a model ID",
+    "fix: keep automations within their requester’s access (#215545)",
+    "fix: account for managed media in the Feishu delivery test",
+    "fix: warm dependencies after source-only sandbox starts (#218848)",
+    "fix: show saved replies when a slow chat reconnects (#217655)",
+    "fix(ui): recover from WebSocket errors while opening (#218104)",
+    "perf(gateway): send compact tool progress to clients that opt in (#218257)",
+    "chore(ci): check the payloads sent to ClawSweeper",
+    "fix(tts): use the configured fallback when a reply's speech model fails (#218800)",
+    "fix(knowledge): retain recall catalogs across idle periods (#218834)",
+    "fix(ios): avoid a Tools warning when opening a new chat (#218752)",
+    "feat(ci): allow routine dependency updates by Maintain authors (#218817)",
+    "fix(qa): stop requiring duplicate goal-completion replies (#218596)",
+    "fix(reply): tie queued follow-up typing to its reply operation lifecycle (#217321)",
+    "fix(gateway): release session row JSON after event fanout (#218814)",
+    "fix: deliver ClickClack replies to a message inside a thread (#217909)",
+    "chore: check which run the Gateway saves between automation attempts",
+    "fix: deliver an ACP child's completion to a busy parent after a progress burst (#217900)",
+    "docs: add 2026.12.10 patch release notes and changelog (#218833)",
+    "fix: clear stale exports from the main dependency check (#218341)",
+    "fix: deliver completed Persistent tool results after context compaction (#218799)",
+    "fix: restore the Persistent deadline when reopening a compacted conversation (#218793)",
+    "fix(plugins): stop the Gateway before updating drifted plugins (#218092)",
+    "fix: use the Git content policy for sandbox template input checks (#218816)",
+    "fix: keep session lists responsive after worktree cleanup fails (#218813)",
+    "refactor(goals): replace operation receipts with compare-and-set goal writes (#218553)",
+    "fix: keep sandbox exec audit warnings for main sessions (#217042)",
+    "fix: stop warning about isolated hook session defaults (#217331)",
+    "docs: show how to review persisted sessions during incident response (#215909)",
+    "docs: correct the installed plugin allowlist audit entry (#215881)",
+    "fix: keep CLI previews and refusals out of file logs (#218734)",
+    "refactor(whatsapp): use SDK helpers for interactive replies and action flags (#218721)",
+    "fix(control-ui): load plugin UI for session-scoped operators (#218544)",
+    "fix: keep the Control UI connected through a short network stall (#217642)",
+    "perf(ui): keep unrelated chat tool rows idle (#218811)",
+    "fix: reconnect Control UI chat when Gateway requests stop getting answers (#217651)",
+    "fix: distinguish unknown host readiness in the Codex catalog test (#218476)",
+    "perf: overlap chat history and prompt preparation (#218806)",
+    "chore(ui): verify pinned children recover after a late lookup fails (#218383)",
+    "fix: pause Agent Files draft actions during refresh (#218380)",
+    "fix: keep automation drafts when opening run links (#218378)",
+    "test(update): load cohort custody fixture natively (#218073)",
+    "fix(plugin-sdk): let ES2022 plugins type-check the packed SDK (#217914)",
+    "test(ui): use real Gateway time for replacement Usage (#217894)",
+    "test(gateway): join the detached onboarding run (#217893)",
+    "test(ui): wait for the lazy Mermaid lightbox (#217892)",
+    "test(knowledge): control recall authority deadlines (#217891)",
+    "fix: keep sandbox chat startup from waiting for dependency templates (#218803)",
+    "improve: catch dropped model fallbacks and early ACP starts in command tests",
+    "improve: recommend GPT-6.3 Astra in place of GPT-6.2 Astra"
   ],
   "feature_items": [
-    "**Local model setup:** Use a separate Ollama vision server with a text-only chat model; discover vLLM and SGLang models using configured headers while preserving reasoning support (#212099, #212388, #212420; related #212088, #212378, #212407) Thanks @daniel-lxs, @anmol0b, @VACInc, and @vyctorbrzezowski. [v2026.12.6-beta.2]",
-    "feat(knowledge): search supplied conversation files when no saved record matches (#215415)",
-    "feat(ui): redesign the Sessions list with bulk archive and group/person filters (#214452)",
-    "feat: start live Talk from New Session",
-    "feat(ui): preview browser tab and Home Screen icons",
-    "feat: show response time in custom usage footers (#211802)",
-    "feat: let OpenClaw ID claws select among configured relays (#215581)",
-    "feat(release): notify security after extended-stable publication (#215420)",
-    "feat: let agents participate selectively in group conversations (#159478)"
+    "**Persistent reasoning:** Add a Persistent reasoning level for GPT-6.3 Astra in Codex and on the direct OpenAI Responses API, including worker environments. Fixed-effort routes keep their existing levels, and Astra follows GPT-6.2's context limits when the account lists only the model ID (#218602, #218613) Thanks @VACInc, @RomneyDa, and @vyctorbrzezowski. [v2026.12.10]",
+    "Chat: Send selected passages from a conversation to Home as comments, start a live Talk conversation from New Session, and see when the prompt cache expires from the composer or /usage (#216705, #215745, #217351; related #216677, #215743) Thanks @vyctorbrzezowski, @jacobtomlinson, and @obviyus. [v2026.12.12-beta.1]",
+    "Workers: Apply Gateway tool hooks to placement calls, including interactive approvals, cancellation, and trusted parameter changes (#210947, #214631) Thanks @freeqaz. [v2026.12.12-beta.1]",
+    "Models: add Anthropic Sonnet 5.5 and Haiku 5.5 profiles, and let model profiles supply Tool Search defaults. (#211591, #211593, #210863) Thanks @vincentkoc. [v2026.12.9-beta.1]",
+    "feat(ci): allow routine dependency updates by Maintain authors (#218817)",
+    "feat: take a heap snapshot of one Gateway worker (#218442)",
+    "feat: support Astra Persistent reasoning across OpenClaw runtimes (#218671)",
+    "feat: switch chat dictation when installing a voice plugin that requests it (#218652)",
+    "feat(plugin-sdk): expose international phone number formatting (#218679)",
+    "feat: let plugins use the host’s utility model for completions (#218600)",
+    "feat: retry at usage reset only in the active chat (#215085)",
+    "feat(qa): compare Knowledge corrections across builds (#218507)",
+    "feat: archive completed trajectories before retention trims them (#218329)",
+    "feat(state): add the session inbox table for owed session deliveries (#218362)",
+    "feat: link to plugin categories and shelves on the Plugins page (#218219)",
+    "feat(sessions): detach opted-in archived cold sessions (#218304)",
+    "feat(sessions): let administrators permanently purge an exact session (#218292)",
+    "feat(config): make trajectory retention byte budget configurable (#218295)",
+    "feat: give Knowledge importers a recoverable bulk claim writer (#217885)",
+    "feat(release): announce verified OpenClaw releases in Discord (#215685)",
+    "feat: speed up qualified local models with draft companions"
   ],
   "fix_items": [
-    "fix(knowledge): keep searches focused on saved records (#216262)",
-    "fix: deliver deferred notices before quiet intervals reopen (#216360)",
-    "fix: reduce memory use in large Forget and Recent operations (#216342)",
-    "fix: recover after oMLX prefill memory pressure",
-    "fix: launch Agent Plugins tools from their configured working directory",
-    "fix: keep large session stores readable during plugin cleanup (#216341)",
-    "fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)",
-    "fix: use the new channel’s account for automation failure alerts",
-    "fix: recover Quick Chat side answers after reconnecting",
-    "fix: accept bundled AI in systemd release checks (#216351)",
-    "fix: stop Control UI tabs freezing by upgrading to stable Solid 2.0.5 (#215200)",
-    "fix: keep linked-number WhatsApp group edits current (#216336)",
-    "fix(ui): route click-time chunk imports through stale-chunk recovery (#216301)",
-    "fix(ui): clarify Skills browser errors and status (#216252)",
-    "fix: honor the thinking level on the first agent turn (#215210)",
-    "fix(ci): stop release checks filling shared cache with branch-local downloads (#215638)",
-    "fix: let speech personas use their configured model fallback (#216309)",
-    "fix: keep screenshots when a Claude CLI plugin fork retries (#216240)",
-    "fix(database): PostgreSQL ports skip inactive transcript bodies (#216327)",
-    "fix(ui): show notification settings action failures in toasts (#216289)",
-    "fix(qa): stop rejecting accurate model-switch summaries (#216207)",
-    "fix(ui): clarify terminal failure messages (#216288)",
-    "fix: show only your own sessions while your profile loads (#213599)",
-    "fix(ui): clarify Portals error messages (#212655)",
-    "fix: apply channel requester limits to saved scripts (#216243)",
-    "fix: restore speech capability registration in CI (#216045)",
-    "fix: generate OpenAI images with a bare API base URL (#216241)",
-    "fix: recover a stopped macOS Bun Gateway after its SQLite library moves (#216143)",
-    "fix: preserve committed Codex data in backups (#216213)",
-    "fix: restore missing dependencies when updating a pinned ClawHub plugin (#216236)"
+    "Performance: Reuse the cached OpenAI prompt prefix across new sessions and retain less prompt memory after chat turns (#217746, #217684) Authored by @steipete. Thanks @obviyus. [v2026.12.12-beta.1]",
+    "fix: keep the saved thinking level in New Chat when providers share a model ID",
+    "fix: keep automations within their requester’s access (#215545)",
+    "fix: account for managed media in the Feishu delivery test",
+    "fix: warm dependencies after source-only sandbox starts (#218848)",
+    "fix: show saved replies when a slow chat reconnects (#217655)",
+    "fix(ui): recover from WebSocket errors while opening (#218104)",
+    "perf(gateway): send compact tool progress to clients that opt in (#218257)",
+    "fix(tts): use the configured fallback when a reply's speech model fails (#218800)",
+    "fix(knowledge): retain recall catalogs across idle periods (#218834)",
+    "fix(ios): avoid a Tools warning when opening a new chat (#218752)",
+    "fix(qa): stop requiring duplicate goal-completion replies (#218596)",
+    "fix(reply): tie queued follow-up typing to its reply operation lifecycle (#217321)",
+    "fix(gateway): release session row JSON after event fanout (#218814)",
+    "fix: deliver ClickClack replies to a message inside a thread (#217909)",
+    "fix: deliver an ACP child's completion to a busy parent after a progress burst (#217900)",
+    "fix: clear stale exports from the main dependency check (#218341)",
+    "fix: deliver completed Persistent tool results after context compaction (#218799)",
+    "fix: restore the Persistent deadline when reopening a compacted conversation (#218793)",
+    "fix(plugins): stop the Gateway before updating drifted plugins (#218092)",
+    "fix: use the Git content policy for sandbox template input checks (#218816)",
+    "fix: keep session lists responsive after worktree cleanup fails (#218813)",
+    "fix: keep sandbox exec audit warnings for main sessions (#217042)",
+    "fix: stop warning about isolated hook session defaults (#217331)",
+    "fix: keep CLI previews and refusals out of file logs (#218734)",
+    "fix(control-ui): load plugin UI for session-scoped operators (#218544)",
+    "fix: keep the Control UI connected through a short network stall (#217642)",
+    "perf(ui): keep unrelated chat tool rows idle (#218811)",
+    "fix: reconnect Control UI chat when Gateway requests stop getting answers (#217651)",
+    "fix: distinguish unknown host readiness in the Codex catalog test (#218476)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 242
+      "count": 126
     },
     {
       "scope": "ui",
-      "count": 27
-    },
-    {
-      "scope": "improve",
-      "count": 17
-    },
-    {
-      "scope": "docs",
-      "count": 12
-    },
-    {
-      "scope": "release",
-      "count": 11
+      "count": 20
     },
     {
       "scope": "gateway",
-      "count": 9
-    },
-    {
-      "scope": "ios",
-      "count": 9
-    },
-    {
-      "scope": "ci",
-      "count": 8
+      "count": 14
     },
     {
       "scope": "agents",
+      "count": 14
+    },
+    {
+      "scope": "feat",
+      "count": 9
+    },
+    {
+      "scope": "improve",
       "count": 8
     },
     {
-      "scope": "workers",
+      "scope": "acpx",
+      "count": 8
+    },
+    {
+      "scope": "docs",
+      "count": 7
+    },
+    {
+      "scope": "release",
       "count": 6
     },
     {
-      "scope": "knowledge",
+      "scope": "ci",
       "count": 5
     },
     {
-      "scope": "whatsapp",
+      "scope": "ios",
       "count": 5
     },
     {
@@ -186,12 +201,16 @@
       "count": 5
     },
     {
-      "scope": "wear",
-      "count": 4
+      "scope": "knowledge",
+      "count": 3
     },
     {
-      "scope": "feat",
-      "count": 4
+      "scope": "goals",
+      "count": 3
+    },
+    {
+      "scope": "whatsapp",
+      "count": 3
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-09T06:41:28+08:00
-- Requested window: 2026-12-08 to 2026-12-09
+- Generated at: 2026-12-12T12:38:24+08:00
+- Requested window: 2026-12-11 to 2026-12-12
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-08 to 2026-12-09
-- Generated at: 2026-12-09T06:41:09.516660+08:00
-- 窗口: 2026-12-08 至 2026-12-09
-- GitHub 增量: 425 commits / 3 releases
-- 最近 push: 2026-12-08
+- Window: 2026-12-11 to 2026-12-12
+- Generated at: 2026-12-12T12:38:06.197388+08:00
+- 窗口: 2026-12-11 至 2026-12-12
+- GitHub 增量: 316 commits / 4 releases
+- 最近 push: 2026-12-12
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - **Local model setup:** Use a separate Ollama vision server with a text-only chat model; discover vLLM and SGLang models using configured headers while preserving reasoning support (#212099, #212388, #212420; related #212088, #212378, #212407) Thanks @daniel-lxs, @anmol0b, @VACInc, and @vyctorbrzezowski. [v2026.12.6-beta.2]
-  - feat(knowledge): search supplied conversation files when no saved record matches (#215415)
-  - feat(ui): redesign the Sessions list with bulk archive and group/person filters (#214452)
-  - feat: start live Talk from New Session
-  - feat(ui): preview browser tab and Home Screen icons
-  - feat: show response time in custom usage footers (#211802)
-  - feat: let OpenClaw ID claws select among configured relays (#215581)
-  - feat(release): notify security after extended-stable publication (#215420)
+  - **Persistent reasoning:** Add a Persistent reasoning level for GPT-6.3 Astra in Codex and on the direct OpenAI Responses API, including worker environments. Fixed-effort routes keep their existing levels, and Astra follows GPT-6.2's context limits when the account lists only the model ID (#218602, #218613) Thanks @VACInc, @RomneyDa, and @vyctorbrzezowski. [v2026.12.10]
+  - Chat: Send selected passages from a conversation to Home as comments, start a live Talk conversation from New Session, and see when the prompt cache expires from the composer or /usage (#216705, #215745, #217351; related #216677, #215743) Thanks @vyctorbrzezowski, @jacobtomlinson, and @obviyus. [v2026.12.12-beta.1]
+  - Workers: Apply Gateway tool hooks to placement calls, including interactive approvals, cancellation, and trusted parameter changes (#210947, #214631) Thanks @freeqaz. [v2026.12.12-beta.1]
+  - Models: add Anthropic Sonnet 5.5 and Haiku 5.5 profiles, and let model profiles supply Tool Search defaults. (#211591, #211593, #210863) Thanks @vincentkoc. [v2026.12.9-beta.1]
+  - feat(ci): allow routine dependency updates by Maintain authors (#218817)
+  - feat: take a heap snapshot of one Gateway worker (#218442)
+  - feat: support Astra Persistent reasoning across OpenClaw runtimes (#218671)
+  - feat: switch chat dictation when installing a voice plugin that requests it (#218652)
 - Fixes and constraints:
-  - fix(knowledge): keep searches focused on saved records (#216262)
-  - fix: deliver deferred notices before quiet intervals reopen (#216360)
-  - fix: reduce memory use in large Forget and Recent operations (#216342)
-  - fix: recover after oMLX prefill memory pressure
-  - fix: launch Agent Plugins tools from their configured working directory
-  - fix: keep large session stores readable during plugin cleanup (#216341)
-  - fix: stop a delayed TUI launch message from landing in Home after its chat is deleted (#216334)
-  - fix: use the new channel’s account for automation failure alerts
+  - Performance: Reuse the cached OpenAI prompt prefix across new sessions and retain less prompt memory after chat turns (#217746, #217684) Authored by @steipete. Thanks @obviyus. [v2026.12.12-beta.1]
+  - fix: keep the saved thinking level in New Chat when providers share a model ID
+  - fix: keep automations within their requester’s access (#215545)
+  - fix: account for managed media in the Feishu delivery test
+  - fix: warm dependencies after source-only sandbox starts (#218848)
+  - fix: show saved replies when a slow chat reconnects (#217655)
+  - fix(ui): recover from WebSocket errors while opening (#218104)
+  - perf(gateway): send compact tool progress to clients that opt in (#218257)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
