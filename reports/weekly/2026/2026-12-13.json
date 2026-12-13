@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-13T11:23:35.274424+08:00",
+  "window": {
+    "start_local": "2026-12-12T11:23:35.274424+08:00",
+    "end_local": "2026-12-13T11:23:35.274424+08:00",
+    "start_utc": "2026-12-12T03:23:35Z",
+    "end_utc": "2026-12-13T03:23:35Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396079,
+    "forks": 83865,
+    "open_issues": 10634,
+    "pushed_at": "2026-12-13T03:22:44Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.12-beta.2",
+      "published_at": "2026-12-12T21:04:23Z",
+      "name": "openclaw 2026.12.12-beta.2",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2"
+    },
+    {
+      "tag_name": "v2026.12.10",
+      "published_at": "2026-12-12T03:48:37Z",
+      "name": "openclaw 2026.12.10",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
+    }
+  ],
+  "commit_count": 523,
+  "commit_headlines": [
+    "feat(ios): open the sidebar by swiping across Usage (#219832)",
+    "perf(ios): read incoming reply text once per update (#218950)",
+    "perf(ios): skip grouping when a chat has no work to fold (#219331)",
+    "perf(ios): skip unused paragraph measurements while scrolling a long reply (#219159)",
+    "test(cli): share Gateway readiness callbacks and failure capture (#219918)",
+    "test(telegram): simplify message processor setup and isolated replays (#219919)",
+    "fix(standalone): build the same executable inside and outside the checkout (#219889)",
+    "fix: restore cron, plugin, and Control UI CI checks (#219905)",
+    "refactor: simplify music generation tool test fixtures (#219916)",
+    "refactor(doctor): use real catalog discovery in the stale Codex repair test (#219915)",
+    "fix: keep file-only child turns working on older paired nodes (#219849)",
+    "refactor(cli): simplify template and skill command tests (#219911)",
+    "fix: keep commands running when an agent yields to a helper (#219508)",
+    "refactor: simplify the disabled channel inventory test fixture (#219907)",
+    "fix: stop busy Telegram groups from pausing every chat on the bot (#219896)",
+    "fix: keep browser push responsive during event bursts (#219902)",
+    "chore: retire the obsolete minizlib patch (#217162)",
+    "fix: report missed gateway and storage credentials in secrets audit (#218113)",
+    "fix(android): back off when the Gateway closes right after connecting (#193285)",
+    "fix(gateway): identify work holding up shutdown (#219729)",
+    "docs: clarify source comments in contributor tooling (#219707)",
+    "refactor: simplify onboarding reset provider fixtures (#219891)",
+    "fix: stop interrupting chats with unconfirmed reply warnings (#219464)",
+    "fix: keep chat recipients when cancelling a goal edit after reload (#219503)",
+    "refactor(feishu): share the reply preview cleanup test fixture (#219886)",
+    "fix: keep idle chats' prompt caches warm when several come due together (#219813)",
+    "refactor: simplify subagent requester wake test setup (#219884)",
+    "refactor(agents): share setup across simple completion tests (#219882)",
+    "perf(ios): reduce the work of following a reply in a long chat (#219059)",
+    "refactor(qa-lab): simplify CLI test fixtures for suite results (#219878)",
+    "fix(ios): hold the current reply in place when older messages load (#219044)",
+    "refactor(tests): reuse Talk handlers for browser session defaults (#219876)",
+    "fix: recover chats with a gap in their history index (#218983)",
+    "refactor: simplify ACP reply tests with real media classification (#219875)",
+    "perf(ios): calculate spacing only for requested chat rows (#219032)",
+    "perf(ios): finish direct replies without regrouping earlier messages (#219014)",
+    "fix(agents): CLI backend runs never report the serving model while they work (#207090)",
+    "fix(talk): run realtime voice consults under a fresh root admission (#202979)",
+    "fix: clear stale Git worktree entries when collecting old releases (#213115)",
+    "fix: let Archive wait for a final save after run retirement (#219855)",
+    "refactor: simplify update routing and repair refusal tests (#219818)",
+    "fix(sessions): report the channel-mapped model as the session's selected model (#210339)",
+    "perf(ios): skip routing work for unchanged chat settings (#219481)",
+    "refactor(cli): simplify status test setup for Git probes and cold startup (#219852)",
+    "perf(ios): avoid a temporary SQLite copy when saving chat attachments (#219487)",
+    "refactor(cli): consolidate fast-route tests outside subcommand registration (#219848)",
+    "perf(ios): find the Main chat badge faster in long conversation lists (#218878)",
+    "fix: stop channels remove from deleting the default account for an invalid ID (#219441)",
+    "refactor(cli): simplify legacy startup test mocks (#219846)",
+    "fix(spawn-broker): report the configured temp directory when the /tmp socket fallback fails (#217398)"
+  ],
+  "feature_items": [
+    "feat(ios): open the sidebar by swiping across Usage (#219832)",
+    "feat: pull a local model from Settings > Models with llmman or Ollama (#212713)",
+    "feat(ios): show site icons beside links in chat replies (#219531)",
+    "feat: label announced cron results with the job that produced them (#211616)",
+    "feat(android): add Talk status chimes (#205623)",
+    "feat(gateway): publish fallback-named sessions to a readable branch (#218870)",
+    "feat(agents): let selected workers keep tools outside their requester's allowlist (#218452)",
+    "feat: open plugin pages directly from Inbox notifications (#218747)",
+    "feat: show Google plan monthly allowance (#218836)",
+    "feat(ci): allow routine dependency updates by Maintain authors (#218817)"
+  ],
+  "fix_items": [
+    "Security checks: Report configured suppressions and current post-repair findings; improve plugin audit collection and warnings for model tool access, HTTP tools, Gateway auth limits, inline sandbox credentials, and public Funnel exposure (#186838, #216450, #217866, #217298, #217039, #216952, #217388, #217075; related #186836, #216428, #217276, #217019, #216932, #217359, #217066) Thanks @seriouslysean, @jesse-merhi, @anmol0b, @obviyus, and @etzelm. [v2026.12.12-beta.2]",
+    "perf(ios): read incoming reply text once per update (#218950)",
+    "perf(ios): skip grouping when a chat has no work to fold (#219331)",
+    "perf(ios): skip unused paragraph measurements while scrolling a long reply (#219159)",
+    "fix(standalone): build the same executable inside and outside the checkout (#219889)",
+    "fix: restore cron, plugin, and Control UI CI checks (#219905)",
+    "fix: keep file-only child turns working on older paired nodes (#219849)",
+    "fix: keep commands running when an agent yields to a helper (#219508)",
+    "fix: stop busy Telegram groups from pausing every chat on the bot (#219896)",
+    "fix: keep browser push responsive during event bursts (#219902)",
+    "fix: report missed gateway and storage credentials in secrets audit (#218113)",
+    "fix(android): back off when the Gateway closes right after connecting (#193285)",
+    "fix(gateway): identify work holding up shutdown (#219729)",
+    "fix: stop interrupting chats with unconfirmed reply warnings (#219464)",
+    "fix: keep chat recipients when cancelling a goal edit after reload (#219503)",
+    "fix: keep idle chats' prompt caches warm when several come due together (#219813)",
+    "perf(ios): reduce the work of following a reply in a long chat (#219059)",
+    "fix(ios): hold the current reply in place when older messages load (#219044)",
+    "fix: recover chats with a gap in their history index (#218983)",
+    "perf(ios): calculate spacing only for requested chat rows (#219032)",
+    "perf(ios): finish direct replies without regrouping earlier messages (#219014)",
+    "fix(agents): CLI backend runs never report the serving model while they work (#207090)",
+    "fix(talk): run realtime voice consults under a fresh root admission (#202979)",
+    "fix: clear stale Git worktree entries when collecting old releases (#213115)",
+    "fix: let Archive wait for a final save after run retirement (#219855)",
+    "fix(sessions): report the channel-mapped model as the session's selected model (#210339)",
+    "perf(ios): skip routing work for unchanged chat settings (#219481)",
+    "perf(ios): avoid a temporary SQLite copy when saving chat attachments (#219487)",
+    "perf(ios): find the Main chat badge faster in long conversation lists (#218878)",
+    "fix: stop channels remove from deleting the default account for an invalid ID (#219441)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 123
+    },
+    {
+      "scope": "ui",
+      "count": 45
+    },
+    {
+      "scope": "gateway",
+      "count": 35
+    },
+    {
+      "scope": "refactor",
+      "count": 34
+    },
+    {
+      "scope": "ios",
+      "count": 29
+    },
+    {
+      "scope": "docs",
+      "count": 16
+    },
+    {
+      "scope": "cli",
+      "count": 15
+    },
+    {
+      "scope": "perf",
+      "count": 14
+    },
+    {
+      "scope": "cron",
+      "count": 14
+    },
+    {
+      "scope": "agents",
+      "count": 13
+    },
+    {
+      "scope": "test",
+      "count": 12
+    },
+    {
+      "scope": "ci",
+      "count": 10
+    },
+    {
+      "scope": "update",
+      "count": 9
+    },
+    {
+      "scope": "chore",
+      "count": 8
+    },
+    {
+      "scope": "android",
+      "count": 7
+    }
+  ]
+}

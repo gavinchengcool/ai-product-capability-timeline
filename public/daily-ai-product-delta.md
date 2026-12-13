@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-12T12:38:24+08:00
-- Requested window: 2026-12-11 to 2026-12-12
+- Generated at: 2026-12-13T11:23:52+08:00
+- Requested window: 2026-12-12 to 2026-12-13
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-11 to 2026-12-12
-- Generated at: 2026-12-12T12:38:06.197388+08:00
-- 窗口: 2026-12-11 至 2026-12-12
-- GitHub 增量: 316 commits / 4 releases
-- 最近 push: 2026-12-12
+- Window: 2026-12-12 to 2026-12-13
+- Generated at: 2026-12-13T11:23:35.274424+08:00
+- 窗口: 2026-12-12 至 2026-12-13
+- GitHub 增量: 523 commits / 2 releases
+- 最近 push: 2026-12-13
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - **Persistent reasoning:** Add a Persistent reasoning level for GPT-6.3 Astra in Codex and on the direct OpenAI Responses API, including worker environments. Fixed-effort routes keep their existing levels, and Astra follows GPT-6.2's context limits when the account lists only the model ID (#218602, #218613) Thanks @VACInc, @RomneyDa, and @vyctorbrzezowski. [v2026.12.10]
-  - Chat: Send selected passages from a conversation to Home as comments, start a live Talk conversation from New Session, and see when the prompt cache expires from the composer or /usage (#216705, #215745, #217351; related #216677, #215743) Thanks @vyctorbrzezowski, @jacobtomlinson, and @obviyus. [v2026.12.12-beta.1]
-  - Workers: Apply Gateway tool hooks to placement calls, including interactive approvals, cancellation, and trusted parameter changes (#210947, #214631) Thanks @freeqaz. [v2026.12.12-beta.1]
-  - Models: add Anthropic Sonnet 5.5 and Haiku 5.5 profiles, and let model profiles supply Tool Search defaults. (#211591, #211593, #210863) Thanks @vincentkoc. [v2026.12.9-beta.1]
-  - feat(ci): allow routine dependency updates by Maintain authors (#218817)
-  - feat: take a heap snapshot of one Gateway worker (#218442)
-  - feat: support Astra Persistent reasoning across OpenClaw runtimes (#218671)
-  - feat: switch chat dictation when installing a voice plugin that requests it (#218652)
+  - feat(ios): open the sidebar by swiping across Usage (#219832)
+  - feat: pull a local model from Settings > Models with llmman or Ollama (#212713)
+  - feat(ios): show site icons beside links in chat replies (#219531)
+  - feat: label announced cron results with the job that produced them (#211616)
+  - feat(android): add Talk status chimes (#205623)
+  - feat(gateway): publish fallback-named sessions to a readable branch (#218870)
+  - feat(agents): let selected workers keep tools outside their requester's allowlist (#218452)
+  - feat: open plugin pages directly from Inbox notifications (#218747)
 - Fixes and constraints:
-  - Performance: Reuse the cached OpenAI prompt prefix across new sessions and retain less prompt memory after chat turns (#217746, #217684) Authored by @steipete. Thanks @obviyus. [v2026.12.12-beta.1]
-  - fix: keep the saved thinking level in New Chat when providers share a model ID
-  - fix: keep automations within their requester’s access (#215545)
-  - fix: account for managed media in the Feishu delivery test
-  - fix: warm dependencies after source-only sandbox starts (#218848)
-  - fix: show saved replies when a slow chat reconnects (#217655)
-  - fix(ui): recover from WebSocket errors while opening (#218104)
-  - perf(gateway): send compact tool progress to clients that opt in (#218257)
+  - Security checks: Report configured suppressions and current post-repair findings; improve plugin audit collection and warnings for model tool access, HTTP tools, Gateway auth limits, inline sandbox credentials, and public Funnel exposure (#186838, #216450, #217866, #217298, #217039, #216952, #217388, #217075; related #186836, #216428, #217276, #217019, #216932, #217359, #217066) Thanks @seriouslysean, @jesse-merhi, @anmol0b, @obviyus, and @etzelm. [v2026.12.12-beta.2]
+  - perf(ios): read incoming reply text once per update (#218950)
+  - perf(ios): skip grouping when a chat has no work to fold (#219331)
+  - perf(ios): skip unused paragraph measurements while scrolling a long reply (#219159)
+  - fix(standalone): build the same executable inside and outside the checkout (#219889)
+  - fix: restore cron, plugin, and Control UI CI checks (#219905)
+  - fix: keep file-only child turns working on older paired nodes (#219849)
+  - fix: keep commands running when an agent yields to a helper (#219508)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
