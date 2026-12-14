@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-13T11:23:52+08:00
-- Requested window: 2026-12-12 to 2026-12-13
+- Generated at: 2026-12-14T10:44:26+08:00
+- Requested window: 2026-12-13 to 2026-12-14
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,30 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-12 to 2026-12-13
-- Generated at: 2026-12-13T11:23:35.274424+08:00
-- 窗口: 2026-12-12 至 2026-12-13
-- GitHub 增量: 523 commits / 2 releases
-- 最近 push: 2026-12-13
+- Window: 2026-12-13 to 2026-12-14
+- Generated at: 2026-12-14T10:44:02.032530+08:00
+- 窗口: 2026-12-13 至 2026-12-14
+- GitHub 增量: 1695 commits / 0 releases
+- 最近 push: 2026-12-14
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
+  - feat(ios): notify the iPhone that started a chat when the agent finishes (#219536)
+  - feat: show Home activity pills above the Home dock composer (#219685)
+  - feat(ios): add a native Notifications page to Settings (#219873)
+  - feat: name Linux Gateway worker threads by role (#221124)
+  - feat(control-ui): edit allowed hosts without re-entering a protected secret (#219357)
+  - feat(gateway): measure turn object retention (#219996)
   - feat(ios): open the sidebar by swiping across Usage (#219832)
-  - feat: pull a local model from Settings > Models with llmman or Ollama (#212713)
-  - feat(ios): show site icons beside links in chat replies (#219531)
-  - feat: label announced cron results with the job that produced them (#211616)
-  - feat(android): add Talk status chimes (#205623)
-  - feat(gateway): publish fallback-named sessions to a readable branch (#218870)
-  - feat(agents): let selected workers keep tools outside their requester's allowlist (#218452)
-  - feat: open plugin pages directly from Inbox notifications (#218747)
 - Fixes and constraints:
-  - Security checks: Report configured suppressions and current post-repair findings; improve plugin audit collection and warnings for model tool access, HTTP tools, Gateway auth limits, inline sandbox credentials, and public Funnel exposure (#186838, #216450, #217866, #217298, #217039, #216952, #217388, #217075; related #186836, #216428, #217276, #217019, #216932, #217359, #217066) Thanks @seriouslysean, @jesse-merhi, @anmol0b, @obviyus, and @etzelm. [v2026.12.12-beta.2]
-  - perf(ios): read incoming reply text once per update (#218950)
-  - perf(ios): skip grouping when a chat has no work to fold (#219331)
-  - perf(ios): skip unused paragraph measurements while scrolling a long reply (#219159)
-  - fix(standalone): build the same executable inside and outside the checkout (#219889)
-  - fix: restore cron, plugin, and Control UI CI checks (#219905)
-  - fix: keep file-only child turns working on older paired nodes (#219849)
-  - fix: keep commands running when an agent yields to a helper (#219508)
+  - perf(ui): load the microphone meter only on voice activity (#220949)
+  - fix: deliver deferred webhooks at the next paced check (#219244)
+  - fix: explain why SQLite page reclamation cannot run (#218087)
+  - fix: keep stalled lease renewals from blocking other SQLite writes indefinitely (#221906)
+  - fix: stop early retries when a server wait exceeds the retry limit
+  - fix: let Fedora Atomic users install the bundled runtime from the Linux app (#211036)
+  - fix(state): update rolls back on PostgreSQL when agent schemas declare memory.vector (#217611)
+  - fix(sessions): reject unrepresentable --agent ids instead of falling back to main (#221761)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

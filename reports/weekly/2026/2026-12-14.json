@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-14T10:44:02.032530+08:00",
+  "window": {
+    "start_local": "2026-12-13T10:44:02.032530+08:00",
+    "end_local": "2026-12-14T10:44:02.032530+08:00",
+    "start_utc": "2026-12-13T02:44:02Z",
+    "end_utc": "2026-12-14T02:44:02Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396129,
+    "forks": 83233,
+    "open_issues": 10732,
+    "pushed_at": "2026-12-14T02:43:56Z"
+  },
+  "releases_in_window": [],
+  "commit_count": 1695,
+  "commit_headlines": [
+    "improve: reduce work when dismissing multiple Inbox mentions (#221213)",
+    "improve: reduce work when choosing agents for notifications (#220897)",
+    "refactor: simplify how OpenClaw checks model access and reuses saved logins (#222051)",
+    "perf(ui): load the microphone meter only on voice activity (#220949)",
+    "improve: reduce work when sessions reorder in Activity (#221234)",
+    "improve: reduce repeated work when switching bulk label modes in Workboard (#221515)",
+    "chore: drop explanatory source comments from recent fixes (#222021)",
+    "fix: deliver deferred webhooks at the next paced check (#219244)",
+    "refactor: streamline embedded reply delivery and recovery (#221613)",
+    "fix: explain why SQLite page reclamation cannot run (#218087)",
+    "fix: keep stalled lease renewals from blocking other SQLite writes indefinitely (#221906)",
+    "fix: stop early retries when a server wait exceeds the retry limit",
+    "fix: let Fedora Atomic users install the bundled runtime from the Linux app (#211036)",
+    "fix(state): update rolls back on PostgreSQL when agent schemas declare memory.vector (#217611)",
+    "fix(sessions): reject unrepresentable --agent ids instead of falling back to main (#221761)",
+    "fix(acp): let discard-close proceed past owner-repair verdicts (#152131)",
+    "fix(ios): keep earlier side answers visible in Apple Watch Chat (#219404)",
+    "chore: drop explanatory source comments per comment policy (#221996)",
+    "chore(i18n): refresh native locales (#222024)",
+    "fix: check the full Sessions transcript search scope in browser tests (#222011)",
+    "fix: preserve native exits when test cleanup fails (#222013)",
+    "fix: keep sandbox sessions working when a file is too large (#218455)",
+    "fix: clear finished restart recovery when a waiting send is canceled (#221898)",
+    "fix: skip copying chat history when Knowledge recall has expired (#221895)",
+    "fix(codex): reduce processing overhead during streamed replies (#221913)",
+    "fix: hide Fast for Standard-only models in pinned Codex catalogs (#221926)",
+    "perf(pr): batch baseline index updates (#221995)",
+    "docs: document MCP add and configure options (#218105)",
+    "fix: speed up chat search indexing for single messages (#221900)",
+    "fix: finish progress updates with the corrected text before the answer arrives (#220633)",
+    "fix(telegram): keep long button replies from blocking the chat (#221415)",
+    "fix: run update finalization tests against their temporary installation (#222004)",
+    "refactor: simplify how OpenClaw prepares and delivers replies (#220145)",
+    "fix(ios): keep earlier questions with their answers in offline chat history (#219815)",
+    "fix: stop test batches when the runner cannot start (#221991)",
+    "perf(ios): reuse finished turns when sending the next question (#221603)",
+    "fix: let Stop cancel chats waiting for the session store (#219539)",
+    "fix: release settled replies from reused provider connections (#221923)",
+    "perf(ios): reuse decoded SQLite messages when returning to a chat (#220036)",
+    "fix(worktrees): stop rebuilding Git packs after unchanged inputs were rejected (#221957)",
+    "fix: recover Telegram commands interrupted before dispatch (#221911)",
+    "fix: retry an unsent private reply when a fallback model answers (#220053)",
+    "perf(ios): check reply visibility without assembling rendered text (#220038)",
+    "fix(ios): preserve newer edits when a skill finishes enabling (#219468)",
+    "fix(ios): release chat history when the reader closes (#221680)",
+    "fix: include provider gateway headers in secrets audit (#217387)",
+    "perf(ios): show chat replies sooner after bursts of tool activity (#221682)",
+    "perf(ios): show the ready history page once when scrolling settles (#220197)",
+    "fix(ios): cancel a pending switch when returning to the open chat (#221503)",
+    "perf(ios): reuse chat attachments when moving drafts to the queue (#221667)"
+  ],
+  "feature_items": [
+    "feat(ios): notify the iPhone that started a chat when the agent finishes (#219536)",
+    "feat: show Home activity pills above the Home dock composer (#219685)",
+    "feat(ios): add a native Notifications page to Settings (#219873)",
+    "feat: name Linux Gateway worker threads by role (#221124)",
+    "feat(control-ui): edit allowed hosts without re-entering a protected secret (#219357)",
+    "feat(gateway): measure turn object retention (#219996)",
+    "feat(ios): open the sidebar by swiping across Usage (#219832)"
+  ],
+  "fix_items": [
+    "perf(ui): load the microphone meter only on voice activity (#220949)",
+    "fix: deliver deferred webhooks at the next paced check (#219244)",
+    "fix: explain why SQLite page reclamation cannot run (#218087)",
+    "fix: keep stalled lease renewals from blocking other SQLite writes indefinitely (#221906)",
+    "fix: stop early retries when a server wait exceeds the retry limit",
+    "fix: let Fedora Atomic users install the bundled runtime from the Linux app (#211036)",
+    "fix(state): update rolls back on PostgreSQL when agent schemas declare memory.vector (#217611)",
+    "fix(sessions): reject unrepresentable --agent ids instead of falling back to main (#221761)",
+    "fix(acp): let discard-close proceed past owner-repair verdicts (#152131)",
+    "fix(ios): keep earlier side answers visible in Apple Watch Chat (#219404)",
+    "fix: check the full Sessions transcript search scope in browser tests (#222011)",
+    "fix: preserve native exits when test cleanup fails (#222013)",
+    "fix: keep sandbox sessions working when a file is too large (#218455)",
+    "fix: clear finished restart recovery when a waiting send is canceled (#221898)",
+    "fix: skip copying chat history when Knowledge recall has expired (#221895)",
+    "fix(codex): reduce processing overhead during streamed replies (#221913)",
+    "fix: hide Fast for Standard-only models in pinned Codex catalogs (#221926)",
+    "perf(pr): batch baseline index updates (#221995)",
+    "fix: speed up chat search indexing for single messages (#221900)",
+    "fix: finish progress updates with the corrected text before the answer arrives (#220633)",
+    "fix(telegram): keep long button replies from blocking the chat (#221415)",
+    "fix: run update finalization tests against their temporary installation (#222004)",
+    "fix(ios): keep earlier questions with their answers in offline chat history (#219815)",
+    "fix: stop test batches when the runner cannot start (#221991)",
+    "perf(ios): reuse finished turns when sending the next question (#221603)",
+    "fix: let Stop cancel chats waiting for the session store (#219539)",
+    "fix: release settled replies from reused provider connections (#221923)",
+    "perf(ios): reuse decoded SQLite messages when returning to a chat (#220036)",
+    "fix(worktrees): stop rebuilding Git packs after unchanged inputs were rejected (#221957)",
+    "fix: recover Telegram commands interrupted before dispatch (#221911)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "ui",
+      "count": 168
+    },
+    {
+      "scope": "gateway",
+      "count": 154
+    },
+    {
+      "scope": "fix",
+      "count": 139
+    },
+    {
+      "scope": "agents",
+      "count": 127
+    },
+    {
+      "scope": "ios",
+      "count": 124
+    },
+    {
+      "scope": "scripts",
+      "count": 66
+    },
+    {
+      "scope": "infra",
+      "count": 52
+    },
+    {
+      "scope": "sessions",
+      "count": 50
+    },
+    {
+      "scope": "plugins",
+      "count": 42
+    },
+    {
+      "scope": "perf",
+      "count": 41
+    },
+    {
+      "scope": "test",
+      "count": 39
+    },
+    {
+      "scope": "commands",
+      "count": 35
+    },
+    {
+      "scope": "cli",
+      "count": 34
+    },
+    {
+      "scope": "state",
+      "count": 28
+    },
+    {
+      "scope": "auto-reply",
+      "count": 25
+    }
+  ]
+}
