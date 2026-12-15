@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-12-15T16:59:32.343226+08:00",
+  "window": {
+    "start_local": "2026-12-14T16:59:32.343226+08:00",
+    "end_local": "2026-12-15T16:59:32.343226+08:00",
+    "start_utc": "2026-12-14T08:59:32Z",
+    "end_utc": "2026-12-15T08:59:32Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396194,
+    "forks": 83197,
+    "open_issues": 10550,
+    "pushed_at": "2026-12-15T08:58:08Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.11",
+      "published_at": "2026-12-14T10:47:42Z",
+      "name": "openclaw 2026.12.11",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11"
+    }
+  ],
+  "commit_count": 585,
+  "commit_headlines": [
+    "fix(ui): distinguish expired tokens from account access in Models (#222959)",
+    "fix(update): clarify update outcomes and link to Updates in chat (#222789)",
+    "fix(workboard): let agents claim their own running cards at capacity (#223036)",
+    "fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)",
+    "fix(profile): distinguish pending sign-in from failure (#222973)",
+    "perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)",
+    "fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)",
+    "fix: let the Gateway restart with sessions-as-user enabled (#222611)",
+    "fix: keep follow-ups working after switching a chat to Persistent (#222975)",
+    "fix(codex): bound thread binding ownership reads (#222743)",
+    "fix: keep chat responsive while /usage cost counts older records (#218051)",
+    "fix(ui): point workspace conflict summaries to the affected paths (#222942)",
+    "fix(ui): show compression errors on the failed video (#222881)",
+    "fix(ui): clarify how to dismiss a rejected People search (#222910)",
+    "perf(audit): cache retention bounds per connection for execution facts and contexts (#222943)",
+    "fix: remove the duplicate active fallback notice above the chat composer (#222007)",
+    "fix(ui): show invalid worktree names beside the Name field (#222882)",
+    "fix(ui): point Systems notices to Refresh devices (#222927)",
+    "fix(ui): explain the New Session Full access requirement (#222941)",
+    "fix: let a new Google AI Ultra plan sign-in start a fresh seven days (#222950)",
+    "fix: serve the requested Git revision after reinstalling a running macOS Gateway (#221880)",
+    "fix(ui): clarify dashboard widget action notices (#222936)",
+    "fix(ci): admit required runtime files in the published-driver package budget (#222940)",
+    "chore: stop the ACP compaction test from depending on a real 5 s attempt deadline (#222937)",
+    "fix: parse only the requested Usage overview page and show new sessions on the fallback path (#222909)",
+    "feat: let operators disable permanent command approvals (#216487)",
+    "fix(ui): show device setup instructions only when available (#222928)",
+    "fix: enforce configured access for portal targets (#215725)",
+    "perf(sessions): scope maintenance statistics ANALYZE to session tables (#222933)",
+    "fix(ui): clarify desktop access setup retry (#222915)",
+    "fix(progress-card): accept plans with several running steps (#222920)",
+    "refactor(tests): share CLI, Doctor and TUI fixtures (#220596)",
+    "perf(sessions): filter cold node protection in SQL and batch selection snapshots (#222924)",
+    "test(agents): pin guest refusals for listed file mutation tools (#222930)",
+    "fix(security): remove conversation transcript from exec review and stop 3rd-denial escalation (#217119)",
+    "fix(doctor): offer cleanup for Clawdbot Gateways installed under openclaw paths (#222286)",
+    "fix(gateway): skip question alerts that are no longer pending (#222846)",
+    "fix: stop resumed Codex chats from piling up copies of an unchanged policy (#217960)",
+    "fix(ui): clarify Systems desktop and reconnect notices (#222901)",
+    "fix(ui): keep GitHub status messages clear of the account button (#222896)",
+    "fix(ui): clarify Custodian validation and session notices (#222889)",
+    "fix(apple): keep discovery stopped after leaving Nearby Gateways (#222708)",
+    "fix(agents): show which deny-list entry blocks a tool (#216090)",
+    "chore: stop the ACP steer replay test from failing on slow test machines (#222916)",
+    "fix: let setup-code device pairing finish when another process updates the state schema (#206020)",
+    "fix: restore Activity recaps and dashboard titles on eligible Codex profiles (#218158)",
+    "test(ui): synchronize usage, sidebar and chat fixtures (#222722)",
+    "fix(openai): classify unsupported service tiers as request rejections (#222903)",
+    "fix(ui): describe the saved voice picker mismatch (#222869)",
+    "chore(i18n): refresh native locales (#222917)"
+  ],
+  "feature_items": [
+    "feat: let operators disable permanent command approvals (#216487)",
+    "feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)",
+    "feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)",
+    "feat(agents): prefer plain language and on-screen actions in full prompts (#222766)",
+    "feat: send a mid-turn message into a running ACP agent turn (#218270)",
+    "feat(ios): ask side questions about a chat without interrupting the agent (#220405)",
+    "feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)",
+    "feat: let invited people see the session tools and get explainable refusals (#218337)",
+    "improve: shorten the wait for a first reply in a new chat (#222309)",
+    "feat(ios): stop a session on its device from the chat info page (#220423)",
+    "feat(chat): explain failed replies and offer recovery actions (#219674)",
+    "feat: let plugins handle background work without posting internal messages in chat (#221842)",
+    "feat(ios): support AirPods press-to-mute in Live Voice (#218308)",
+    "feat(ios): show ClawHub plugin recommendations in chat (#220225)",
+    "feat(ios): review the checkout's changed files and diffs from the chat info page (#220388)",
+    "feat(ios): show cited sources as one row that opens a sources sheet (#220164)",
+    "feat(ios): show each agent's avatar in the new chat agent picker (#220399)",
+    "feat(ios): show what fills the context, by category, from the chat info page (#220366)",
+    "feat(ios): show embedded images where the answer places them (#220174)",
+    "feat: flag untested file changes before an unattended agent run ends (#222542)",
+    "feat(ios): show the app context sent with a message above its bubble (#220291)",
+    "feat(ios): show See all on the agent profile when it has more automations (#220415)",
+    "feat(ios): show long code blocks collapsed with a hidden line count (#220161)",
+    "feat(ios): replace the composer when a chat is archived or its workspace is removed (#220591)",
+    "feat: let one trusted agent start top-level worker chats as you (#218777)",
+    "improve(ios): round Add sheet photo tiles like the rows below them (#220421)",
+    "feat(ui): show a context handoff divider when a switch sends bounded history (#222415)",
+    "feat(agents): ask once to remember native permissions for auto-enabled runtimes (#222375)",
+    "feat(cron): let scheduled agent jobs retry once after a Gateway restart (#217118)"
+  ],
+  "fix_items": [
+    "fix(ui): distinguish expired tokens from account access in Models (#222959)",
+    "fix(update): clarify update outcomes and link to Updates in chat (#222789)",
+    "fix(workboard): let agents claim their own running cards at capacity (#223036)",
+    "fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)",
+    "fix(profile): distinguish pending sign-in from failure (#222973)",
+    "perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)",
+    "fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)",
+    "fix: let the Gateway restart with sessions-as-user enabled (#222611)",
+    "fix: keep follow-ups working after switching a chat to Persistent (#222975)",
+    "fix(codex): bound thread binding ownership reads (#222743)",
+    "fix: keep chat responsive while /usage cost counts older records (#218051)",
+    "fix(ui): point workspace conflict summaries to the affected paths (#222942)",
+    "fix(ui): show compression errors on the failed video (#222881)",
+    "fix(ui): clarify how to dismiss a rejected People search (#222910)",
+    "perf(audit): cache retention bounds per connection for execution facts and contexts (#222943)",
+    "fix: remove the duplicate active fallback notice above the chat composer (#222007)",
+    "fix(ui): show invalid worktree names beside the Name field (#222882)",
+    "fix(ui): point Systems notices to Refresh devices (#222927)",
+    "fix(ui): explain the New Session Full access requirement (#222941)",
+    "fix: let a new Google AI Ultra plan sign-in start a fresh seven days (#222950)",
+    "fix: serve the requested Git revision after reinstalling a running macOS Gateway (#221880)",
+    "fix(ui): clarify dashboard widget action notices (#222936)",
+    "fix(ci): admit required runtime files in the published-driver package budget (#222940)",
+    "fix: parse only the requested Usage overview page and show new sessions on the fallback path (#222909)",
+    "fix(ui): show device setup instructions only when available (#222928)",
+    "fix: enforce configured access for portal targets (#215725)",
+    "perf(sessions): scope maintenance statistics ANALYZE to session tables (#222933)",
+    "fix(ui): clarify desktop access setup retry (#222915)",
+    "fix(progress-card): accept plans with several running steps (#222920)",
+    "perf(sessions): filter cold node protection in SQL and batch selection snapshots (#222924)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 143
+    },
+    {
+      "scope": "test",
+      "count": 53
+    },
+    {
+      "scope": "ui",
+      "count": 44
+    },
+    {
+      "scope": "improve(ios)",
+      "count": 30
+    },
+    {
+      "scope": "gateway",
+      "count": 27
+    },
+    {
+      "scope": "ios",
+      "count": 27
+    },
+    {
+      "scope": "agents",
+      "count": 25
+    },
+    {
+      "scope": "ci",
+      "count": 22
+    },
+    {
+      "scope": "sessions",
+      "count": 13
+    },
+    {
+      "scope": "infra",
+      "count": 11
+    },
+    {
+      "scope": "codex",
+      "count": 10
+    },
+    {
+      "scope": "docs",
+      "count": 9
+    },
+    {
+      "scope": "improve",
+      "count": 9
+    },
+    {
+      "scope": "feat",
+      "count": 7
+    },
+    {
+      "scope": "update",
+      "count": 6
+    }
+  ]
+}

@@ -1,90 +1,99 @@
 window.OPENCLAW_LATEST_DELTA = {
-  "generatedAt": "2026-12-14T10:44:02.032530+08:00",
+  "generatedAt": "2026-12-15T16:59:32.343226+08:00",
   "window": {
-    "start_local": "2026-12-13T10:44:02.032530+08:00",
-    "end_local": "2026-12-14T10:44:02.032530+08:00",
-    "start_utc": "2026-12-13T02:44:02Z",
-    "end_utc": "2026-12-14T02:44:02Z"
+    "start_local": "2026-12-14T16:59:32.343226+08:00",
+    "end_local": "2026-12-15T16:59:32.343226+08:00",
+    "start_utc": "2026-12-14T08:59:32Z",
+    "end_utc": "2026-12-15T08:59:32Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 396129,
-    "forks": 83233,
-    "open_issues": 10732,
-    "pushed_at": "2026-12-14T02:43:56Z"
+    "stars": 396194,
+    "forks": 83197,
+    "open_issues": 10550,
+    "pushed_at": "2026-12-15T08:58:08Z"
   },
   "summary": {
-    "commitCount": 1695,
-    "releaseCount": 0,
-    "stableReleaseCount": 0,
+    "commitCount": 585,
+    "releaseCount": 1,
+    "stableReleaseCount": 1,
     "betaReleaseCount": 0,
-    "stars": 396129,
-    "forks": 83233,
-    "openIssues": 10732
+    "stars": 396194,
+    "forks": 83197,
+    "openIssues": 10550
   },
-  "releases": [],
+  "releases": [
+    {
+      "tag_name": "v2026.12.11",
+      "published_at": "2026-12-14T10:47:42Z",
+      "name": "openclaw 2026.12.11",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11"
+    }
+  ],
   "featureItems": [
-    "feat(ios): notify the iPhone that started a chat when the agent finishes (#219536)",
-    "feat: show Home activity pills above the Home dock composer (#219685)",
-    "feat(ios): add a native Notifications page to Settings (#219873)",
-    "feat: name Linux Gateway worker threads by role (#221124)",
-    "feat(control-ui): edit allowed hosts without re-entering a protected secret (#219357)",
-    "feat(gateway): measure turn object retention (#219996)",
-    "feat(ios): open the sidebar by swiping across Usage (#219832)"
+    "feat: let operators disable permanent command approvals (#216487)",
+    "feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)",
+    "feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)",
+    "feat(agents): prefer plain language and on-screen actions in full prompts (#222766)",
+    "feat: send a mid-turn message into a running ACP agent turn (#218270)",
+    "feat(ios): ask side questions about a chat without interrupting the agent (#220405)",
+    "feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)",
+    "feat: let invited people see the session tools and get explainable refusals (#218337)"
   ],
   "fixItems": [
-    "perf(ui): load the microphone meter only on voice activity (#220949)",
-    "fix: deliver deferred webhooks at the next paced check (#219244)",
-    "fix: explain why SQLite page reclamation cannot run (#218087)",
-    "fix: keep stalled lease renewals from blocking other SQLite writes indefinitely (#221906)",
-    "fix: stop early retries when a server wait exceeds the retry limit",
-    "fix: let Fedora Atomic users install the bundled runtime from the Linux app (#211036)",
-    "fix(state): update rolls back on PostgreSQL when agent schemas declare memory.vector (#217611)",
-    "fix(sessions): reject unrepresentable --agent ids instead of falling back to main (#221761)"
+    "fix(ui): distinguish expired tokens from account access in Models (#222959)",
+    "fix(update): clarify update outcomes and link to Updates in chat (#222789)",
+    "fix(workboard): let agents claim their own running cards at capacity (#223036)",
+    "fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)",
+    "fix(profile): distinguish pending sign-in from failure (#222973)",
+    "perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)",
+    "fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)",
+    "fix: let the Gateway restart with sessions-as-user enabled (#222611)"
   ],
   "topScopes": [
     {
+      "scope": "fix",
+      "count": 143
+    },
+    {
+      "scope": "test",
+      "count": 53
+    },
+    {
       "scope": "ui",
-      "count": 168
+      "count": 44
+    },
+    {
+      "scope": "improve(ios)",
+      "count": 30
     },
     {
       "scope": "gateway",
-      "count": 154
-    },
-    {
-      "scope": "fix",
-      "count": 139
-    },
-    {
-      "scope": "agents",
-      "count": 127
+      "count": 27
     },
     {
       "scope": "ios",
-      "count": 124
+      "count": 27
     },
     {
-      "scope": "scripts",
-      "count": 66
+      "scope": "agents",
+      "count": 25
     },
     {
-      "scope": "infra",
-      "count": 52
-    },
-    {
-      "scope": "sessions",
-      "count": 50
+      "scope": "ci",
+      "count": 22
     }
   ],
   "headlineCommits": [
-    "improve: reduce work when dismissing multiple Inbox mentions (#221213)",
-    "improve: reduce work when choosing agents for notifications (#220897)",
-    "refactor: simplify how OpenClaw checks model access and reuses saved logins (#222051)",
-    "perf(ui): load the microphone meter only on voice activity (#220949)",
-    "improve: reduce work when sessions reorder in Activity (#221234)",
-    "improve: reduce repeated work when switching bulk label modes in Workboard (#221515)",
-    "chore: drop explanatory source comments from recent fixes (#222021)",
-    "fix: deliver deferred webhooks at the next paced check (#219244)"
+    "fix(ui): distinguish expired tokens from account access in Models (#222959)",
+    "fix(update): clarify update outcomes and link to Updates in chat (#222789)",
+    "fix(workboard): let agents claim their own running cards at capacity (#223036)",
+    "fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)",
+    "fix(profile): distinguish pending sign-in from failure (#222973)",
+    "perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)",
+    "fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)",
+    "fix: let the Gateway restart with sessions-as-user enabled (#222611)"
   ],
   "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
 };

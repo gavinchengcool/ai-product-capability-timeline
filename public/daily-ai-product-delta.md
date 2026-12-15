@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-14T10:44:26+08:00
-- Requested window: 2026-12-13 to 2026-12-14
+- Generated at: 2026-12-15T16:59:50+08:00
+- Requested window: 2026-12-14 to 2026-12-15
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,30 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-13 to 2026-12-14
-- Generated at: 2026-12-14T10:44:02.032530+08:00
-- 窗口: 2026-12-13 至 2026-12-14
-- GitHub 增量: 1695 commits / 0 releases
-- 最近 push: 2026-12-14
+- Window: 2026-12-14 to 2026-12-15
+- Generated at: 2026-12-15T16:59:32.343226+08:00
+- 窗口: 2026-12-14 至 2026-12-15
+- GitHub 增量: 585 commits / 1 releases
+- 最近 push: 2026-12-15
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(ios): notify the iPhone that started a chat when the agent finishes (#219536)
-  - feat: show Home activity pills above the Home dock composer (#219685)
-  - feat(ios): add a native Notifications page to Settings (#219873)
-  - feat: name Linux Gateway worker threads by role (#221124)
-  - feat(control-ui): edit allowed hosts without re-entering a protected secret (#219357)
-  - feat(gateway): measure turn object retention (#219996)
-  - feat(ios): open the sidebar by swiping across Usage (#219832)
+  - feat: let operators disable permanent command approvals (#216487)
+  - feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)
+  - feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)
+  - feat(agents): prefer plain language and on-screen actions in full prompts (#222766)
+  - feat: send a mid-turn message into a running ACP agent turn (#218270)
+  - feat(ios): ask side questions about a chat without interrupting the agent (#220405)
+  - feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)
+  - feat: let invited people see the session tools and get explainable refusals (#218337)
 - Fixes and constraints:
-  - perf(ui): load the microphone meter only on voice activity (#220949)
-  - fix: deliver deferred webhooks at the next paced check (#219244)
-  - fix: explain why SQLite page reclamation cannot run (#218087)
-  - fix: keep stalled lease renewals from blocking other SQLite writes indefinitely (#221906)
-  - fix: stop early retries when a server wait exceeds the retry limit
-  - fix: let Fedora Atomic users install the bundled runtime from the Linux app (#211036)
-  - fix(state): update rolls back on PostgreSQL when agent schemas declare memory.vector (#217611)
-  - fix(sessions): reject unrepresentable --agent ids instead of falling back to main (#221761)
+  - fix(ui): distinguish expired tokens from account access in Models (#222959)
+  - fix(update): clarify update outcomes and link to Updates in chat (#222789)
+  - fix(workboard): let agents claim their own running cards at capacity (#223036)
+  - fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)
+  - fix(profile): distinguish pending sign-in from failure (#222973)
+  - perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)
+  - fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)
+  - fix: let the Gateway restart with sessions-as-user enabled (#222611)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
