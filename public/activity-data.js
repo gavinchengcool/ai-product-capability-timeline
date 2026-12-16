@@ -1,5 +1,5 @@
 window.OPENCLAW_ACTIVITY = {
-  "generatedAt": "2026-12-16T13:17:47.643004+08:00",
+  "generatedAt": "2026-12-17T04:29:12.259752+08:00",
   "repo": "openclaw/openclaw",
   "timezone": "Asia/Shanghai",
   "metricKey": "merged_prs",
@@ -1549,6 +1549,10 @@ window.OPENCLAW_ACTIVITY = {
     {
       "date": "2026-12-15",
       "merged_prs": 567
+    },
+    {
+      "date": "2026-12-16",
+      "merged_prs": 1121
     }
   ],
   "maxMergedPrs": 1628,
@@ -1556,6 +1560,10 @@ window.OPENCLAW_ACTIVITY = {
     {
       "date": "2026-12-13",
       "merged_prs": 1628
+    },
+    {
+      "date": "2026-12-16",
+      "merged_prs": 1121
     },
     {
       "date": "2026-10-17",
@@ -1580,10 +1588,6 @@ window.OPENCLAW_ACTIVITY = {
     {
       "date": "2026-10-26",
       "merged_prs": 832
-    },
-    {
-      "date": "2026-11-30",
-      "merged_prs": 809
     }
   ]
 };

@@ -1,100 +1,100 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-16T13:17:27.618494+08:00
+生成时间：2026-12-17T04:28:52.594849+08:00
 
 ## Window
 
-- Start: 2026-12-15T13:17:27.618494+08:00
-- End: 2026-12-16T13:17:27.618494+08:00
+- Start: 2026-12-16T04:28:52.594849+08:00
+- End: 2026-12-17T04:28:52.594849+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 785
+- Commits in window: 1119
 - Releases in window: 2
 - Stable releases in window: 1
 - Beta releases in window: 1
-- Repo stars at scan time: 396269
-- Repo forks at scan time: 83215
+- Repo stars at scan time: 396310
+- Repo forks at scan time: 83226
 
 ## New Capability Signals
 
-- Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]
-- Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]
-- feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
-- feat(beam): share a reviewed PDF alongside a screenshot (#224129)
-- feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)
-- feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)
-- feat(minimax): bind the adaptive M3 reasoning profile (#223551)
-- feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)
-- feat(google): source the batch transcription prompt from a profile (#223936)
-- feat(openai): source the Astra transcription instruction from a profile (#223938)
-- feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5 (#223590)
-- feat(qwen): use the Token Plan profile for Qwen4 Max (#223625)
-- feat(profiles): bind the native Muse Wonder reasoning default (#223693)
-- feat(qwen): carry Token Plan thinking-only defaults through profiles (#223594)
-- feat(profiles): project bounded speech speed and provider classes (#223849)
+- feat: show pending agent run cleanup and registry counts in Prometheus (#225212)
+- feat: keep an agent’s original instructions and scripts in Create template (#218762)
+- feat: suggest scripts or better instructions for automations from their runs (#224876)
+- feat: let session participants use Code Mode under the QuickJS executor (#218453)
+- feat(plugins): discover static recipes from enabled manifests (#218718)
+- feat(lmstudio): read total parameter estimates during discovery (#225110)
+- feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile (#224986)
+- feat(agents): report the admitted model profile and inherited defaults (#224699)
+- feat(xai): bind Grok 4.3 chat reasoning to its catalog profile (#224829)
+- feat(kimi): bind the coding models to an enabled thinking profile (#224843)
+- feat(xiaomi): bind MiMo UltraSpeed reasoning on the direct route (#224835)
+- feat(mistral): include the Large latest catalog route in the Large 4 profile (#224832)
+- feat(zai): apply GLM 5.3 profile to exact Flash variants (#224819)
+- feat(baseten): source GLM 5.2 thinking from a shared profile (#224815)
+- feat(moonshot): bind Kimi K2.7 Code chat reasoning (#224803)
 
 ## Important Fixes And Hardening
 
-- Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]
-- fix(acpx): resolve npx harness launches outside the session workspace (#224156)
-- fix(state): release idle pool slots when database cleanup fails (#157693)
-- fix: keep goal edits when canceling dictation (#224169)
-- fix(agents): explain how to continue after a project move (#223750)
-- fix(gateway): scope force startup probe to the requested bind (#224112)
-- fix(channels): send join introductions without reply media (#224180)
-- fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
-- fix(agents): keep escaped control text on native permission cards (#224109)
-- fix(gateway): name OpenClaw in access refusals (#223852)
-- fix: make the local models option provider-neutral in Mac setup (#224083)
-- fix(macos): clarify test notification failures (#223671)
-- fix: refuse message controls that loosen exec settings for the tapper (#224134)
-- fix(geolocation): load the database reader on demand (#224164)
-- fix(profiles): validate provider support for authored reasoning defaults (#224133)
+- fix(ci): renew the remaining native Bun qualifications (#225253)
+- fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)
+- fix(sdk): clarify when legacy session cleanup can roll back (#225193)
+- fix(skills): stop bundled skills citing repository docs paths (#224390)
+- fix(ci): renew native Bun qualifications after comment cleanup (#225240)
+- fix: preserve assistant prose in trajectory exports (#225237)
+- fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)
+- fix(doctor): distinguish plugin advisories from pending repairs (#225223)
+- fix(apply_patch): reject missing blank-line hunks instead of silently inserting (#224014)
+- fix(usage): preserve zero-total agents in empty ranges (#225232)
+- fix: stop openclaw update hanging after a rolled-back trial (#222018)
+- fix(agents): report the published system prompt after hooks and session pins (#225205)
+- fix(agents): preserve admitted model size on the selected route (#225218)
+- fix(macos): prevent a crash when Desktop leaves fullscreen during reconnect (#225201)
+- fix(plugins): register deprecated placement reads (#225192)
 
 ## Releases This Week
 
-- `v2026.12.15-beta.1` | beta | 2026-12-15T13:53:21Z | openclaw 2026.12.15-beta.1
-- `v2026.12.12` | stable | 2026-12-15T13:08:53Z | openclaw 2026.12.12
+- `v2026.12.15-beta.2` | beta | 2026-12-16T05:30:18Z | openclaw 2026.12.15-beta.2
+- `v2026.12.13` | stable | 2026-12-16T09:43:38Z | openclaw 2026.12.13
 
 ## Most Active Change Scopes
 
-- `fix`: 120
-- `ui`: 109
-- `ci`: 66
-- `ios`: 39
-- `test`: 35
-- `improve(ci)`: 32
-- `agents`: 25
-- `gateway`: 25
-- `profiles`: 21
-- `refactor`: 19
-- `process`: 16
-- `sessions`: 12
+- `ui`: 135
+- `fix`: 129
+- `ci`: 65
+- `agents`: 56
+- `ios`: 51
+- `test`: 49
+- `gateway`: 48
+- `profiles`: 25
+- `improve(ci)`: 25
+- `tests`: 18
+- `perf`: 17
+- `doctor`: 16
 
 ## Recent Commit Headlines
 
-- 2026-12-16T05:16:14Z | refactor(openai): resolve realtime transcription and interruption from the conversation profile (#224152)
-- 2026-12-16T05:15:29Z | chore(i18n): refresh native locales (#224205)
-- 2026-12-16T05:14:42Z | fix(acpx): resolve npx harness launches outside the session workspace (#224156)
-- 2026-12-16T05:12:49Z | fix(state): release idle pool slots when database cleanup fails (#157693)
-- 2026-12-16T05:10:25Z | refactor(xai): source conversation transcription from the realtime profile (#224106)
-- 2026-12-16T05:10:04Z | test(ui): table-drive stale approval and agent route canonicalization cases (#224191)
-- 2026-12-16T05:07:54Z | test(cron): consolidate duplicate delivery preview coverage (#224187)
-- 2026-12-16T05:07:23Z | refactor(ui): consolidate task detail style scopes (#224176)
-- 2026-12-16T05:07:18Z | refactor(ui): consolidate sidebar control styles (#224178)
-- 2026-12-16T05:07:12Z | refactor(ui): consolidate person reference styles (#224177)
-- 2026-12-16T05:07:08Z | refactor(azure-speech): read the SSML language from the speech profile (#224150)
-- 2026-12-16T05:05:53Z | fix: keep goal edits when canceling dictation (#224169)
-- 2026-12-16T05:00:16Z | refactor(policy): share Doctor test fixtures and partial finding checks (#224175)
-- 2026-12-16T04:59:42Z | fix(agents): explain how to continue after a project move (#223750)
-- 2026-12-16T04:59:39Z | feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
-- 2026-12-16T04:58:05Z | fix(gateway): scope force startup probe to the requested bind (#224112)
-- 2026-12-16T04:57:43Z | fix(channels): send join introductions without reply media (#224180)
-- 2026-12-16T04:55:24Z | fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
-- 2026-12-16T04:54:30Z | feat(beam): share a reviewed PDF alongside a screenshot (#224129)
-- 2026-12-16T04:54:15Z | fix(agents): keep escaped control text on native permission cards (#224109)
+- 2026-12-16T20:25:23Z | test(gateway): flatten constant fixture variants (#225254)
+- 2026-12-16T20:24:31Z | fix(ci): renew the remaining native Bun qualifications (#225253)
+- 2026-12-16T20:23:13Z | fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)
+- 2026-12-16T20:22:54Z | fix(sdk): clarify when legacy session cleanup can roll back (#225193)
+- 2026-12-16T20:20:13Z | test(gateway): simplify unused fixture branches (#225248)
+- 2026-12-16T20:16:28Z | test(agents): verify cache keys and retention across model switches (#225242)
+- 2026-12-16T20:14:34Z | docs(sdk): correct support dates for synchronous worker APIs (#225134)
+- 2026-12-16T20:11:54Z | fix(skills): stop bundled skills citing repository docs paths (#224390)
+- 2026-12-16T20:10:15Z | test(profiles): verify catalog and alias parity after repeated preparation (#225231)
+- 2026-12-16T20:06:31Z | test(agents): cover compatible DeepSeek V4 thinking requests (#225230)
+- 2026-12-16T20:06:03Z | fix(ci): renew native Bun qualifications after comment cleanup (#225240)
+- 2026-12-16T20:04:53Z | test(profiles): verify Vertex and Qwen aliases on reused routes (#225227)
+- 2026-12-16T20:03:14Z | fix: preserve assistant prose in trajectory exports (#225237)
+- 2026-12-16T20:02:33Z | fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)
+- 2026-12-16T20:01:37Z | refactor(ollama): own Cloud thinking defaults in an embedded profile (#225226)
+- 2026-12-16T20:01:17Z | fix(doctor): distinguish plugin advisories from pending repairs (#225223)
+- 2026-12-16T20:00:08Z | fix(apply_patch): reject missing blank-line hunks instead of silently inserting (#224014)
+- 2026-12-16T19:59:54Z | fix(usage): preserve zero-total agents in empty ranges (#225232)
+- 2026-12-16T19:59:43Z | feat: show pending agent run cleanup and registry counts in Prometheus (#225212)
+- 2026-12-16T19:57:10Z | fix: stop openclaw update hanging after a rolled-back trial (#222018)
 
 ## Sources
 

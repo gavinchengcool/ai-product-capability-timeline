@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-17T04:28:52.594849+08:00",
+  "window": {
+    "start_local": "2026-12-16T04:28:52.594849+08:00",
+    "end_local": "2026-12-17T04:28:52.594849+08:00",
+    "start_utc": "2026-12-15T20:28:52Z",
+    "end_utc": "2026-12-16T20:28:52Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396310,
+    "forks": 83226,
+    "open_issues": 10715,
+    "pushed_at": "2026-12-16T20:25:26Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.15-beta.2",
+      "published_at": "2026-12-16T05:30:18Z",
+      "name": "openclaw 2026.12.15-beta.2",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2"
+    },
+    {
+      "tag_name": "v2026.12.13",
+      "published_at": "2026-12-16T09:43:38Z",
+      "name": "openclaw 2026.12.13",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13"
+    }
+  ],
+  "commit_count": 1119,
+  "commit_headlines": [
+    "test(gateway): flatten constant fixture variants (#225254)",
+    "fix(ci): renew the remaining native Bun qualifications (#225253)",
+    "fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)",
+    "fix(sdk): clarify when legacy session cleanup can roll back (#225193)",
+    "test(gateway): simplify unused fixture branches (#225248)",
+    "test(agents): verify cache keys and retention across model switches (#225242)",
+    "docs(sdk): correct support dates for synchronous worker APIs (#225134)",
+    "fix(skills): stop bundled skills citing repository docs paths (#224390)",
+    "test(profiles): verify catalog and alias parity after repeated preparation (#225231)",
+    "test(agents): cover compatible DeepSeek V4 thinking requests (#225230)",
+    "fix(ci): renew native Bun qualifications after comment cleanup (#225240)",
+    "test(profiles): verify Vertex and Qwen aliases on reused routes (#225227)",
+    "fix: preserve assistant prose in trajectory exports (#225237)",
+    "fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)",
+    "refactor(ollama): own Cloud thinking defaults in an embedded profile (#225226)",
+    "fix(doctor): distinguish plugin advisories from pending repairs (#225223)",
+    "fix(apply_patch): reject missing blank-line hunks instead of silently inserting (#224014)",
+    "fix(usage): preserve zero-total agents in empty ranges (#225232)",
+    "feat: show pending agent run cleanup and registry counts in Prometheus (#225212)",
+    "fix: stop openclaw update hanging after a rolled-back trial (#222018)",
+    "fix(agents): report the published system prompt after hooks and session pins (#225205)",
+    "fix(agents): preserve admitted model size on the selected route (#225218)",
+    "fix(macos): prevent a crash when Desktop leaves fullscreen during reconnect (#225201)",
+    "fix(plugins): register deprecated placement reads (#225192)",
+    "test(gateway): remove unused fixture setup and inputs (#225225)",
+    "fix(ci): restore native Bun for unchanged tests (#225219)",
+    "docs(sdk): align worker guidance with the SQLite migration window (#224963)",
+    "fix: show where slow worktree removal failed during preparation (#225211)",
+    "feat: keep an agent’s original instructions and scripts in Create template (#218762)",
+    "fix(agents): apply Lean during native tool projection and execution (#225164)",
+    "refactor(mistral): derive the GLM and DeepSeek reasoning default from one profile (#225194)",
+    "fix(cron): deliver one-shot announcements when a restart interrupts a retry (#225183)",
+    "test(gateway): trim unused fixture callbacks and inputs (#225203)",
+    "test(doctor): cover MCP timeout and transport aliases at both scopes (#224735)",
+    "fix: reject automation agent names that would silently select main",
+    "fix: ship license files and notices in npm plugin packages (#211192)",
+    "fix: let the Mac app finish a Gateway update that was interrupted (#225143)",
+    "fix(codex): reduce Gateway heap spikes in long sessions (#225202)",
+    "fix(ci): retry refused ripgrep downloads (#225195)",
+    "fix: let operators choose who sees provider error details (#223443)",
+    "test(acpx): cover native provider fallback and session restoration (#225189)",
+    "improve(storage): skip legacy schema scans when Gateway reads agent registrations (#225162)",
+    "fix(agents): keep new host file writes off the Gateway event loop (#225191)",
+    "test(agents): exercise gateway aliases through model selection and requests (#225184)",
+    "refactor(active-memory): use the typed recall session target (#224853)",
+    "fix(macos): keep Quick Chat drafts when quitting before the conversation loads (#225129)",
+    "fix(auto-reply): reselect implicit thinking after a live model switch (#225179)",
+    "test(gateway): remove unused fixture options (#225185)",
+    "improve(test): avoid repeated prompt-prefix settlement waits (#225169)",
+    "fix(telegram): forward the bound transcript target to plugin commands (#224847)"
+  ],
+  "feature_items": [
+    "feat: show pending agent run cleanup and registry counts in Prometheus (#225212)",
+    "feat: keep an agent’s original instructions and scripts in Create template (#218762)",
+    "feat: suggest scripts or better instructions for automations from their runs (#224876)",
+    "feat: let session participants use Code Mode under the QuickJS executor (#218453)",
+    "feat(plugins): discover static recipes from enabled manifests (#218718)",
+    "feat(lmstudio): read total parameter estimates during discovery (#225110)",
+    "feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile (#224986)",
+    "feat(agents): report the admitted model profile and inherited defaults (#224699)",
+    "feat(xai): bind Grok 4.3 chat reasoning to its catalog profile (#224829)",
+    "feat(kimi): bind the coding models to an enabled thinking profile (#224843)",
+    "feat(xiaomi): bind MiMo UltraSpeed reasoning on the direct route (#224835)",
+    "feat(mistral): include the Large latest catalog route in the Large 4 profile (#224832)",
+    "feat(zai): apply GLM 5.3 profile to exact Flash variants (#224819)",
+    "feat(baseten): source GLM 5.2 thinking from a shared profile (#224815)",
+    "feat(moonshot): bind Kimi K2.7 Code chat reasoning (#224803)",
+    "feat(xiaomi): bind MiMo 2.5 Pro reasoning to embedded chat (#224793)",
+    "feat(bedrock): resolve Ergo reasoning from the embedded chat profile (#224789)",
+    "feat(mistral): bind Large 4 reasoning defaults to the embedded chat profile (#224767)",
+    "feat(kimi): source K3.1 Pro reasoning from a shared chat profile (#224761)",
+    "feat(tencent): source TokenPlan HY4 reasoning defaults from its chat profile (#224751)",
+    "feat(xiaomi): bind MiMo 2.5 reasoning on both embedded routes (#224750)",
+    "feat(moonshot): source Kimi K3.1 Pro defaults from its embedded chat profile (#224734)",
+    "feat(kimi): source K3 256k reasoning defaults from its embedded chat profile (#224717)",
+    "feat(mistral): source Small 4 reasoning defaults from its embedded chat profile (#224710)",
+    "feat(tencent): source TokenHub HY4 reasoning defaults from its chat profile (#224709)",
+    "feat: make a participant's session-allowed tools permanent with a role (#218396)",
+    "feat(ci): verify simulator networking and notifications (#224572)",
+    "feat(openai): select the GPT-Live API voice from its delegation profile (#224543)",
+    "feat(baseten): source DeepSeek V4.1 Flash thinking from a profile (#223933)",
+    "feat(ui): show the context handoff size inline on its divider (#224365)"
+  ],
+  "fix_items": [
+    "fix(ci): renew the remaining native Bun qualifications (#225253)",
+    "fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)",
+    "fix(sdk): clarify when legacy session cleanup can roll back (#225193)",
+    "fix(skills): stop bundled skills citing repository docs paths (#224390)",
+    "fix(ci): renew native Bun qualifications after comment cleanup (#225240)",
+    "fix: preserve assistant prose in trajectory exports (#225237)",
+    "fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)",
+    "fix(doctor): distinguish plugin advisories from pending repairs (#225223)",
+    "fix(apply_patch): reject missing blank-line hunks instead of silently inserting (#224014)",
+    "fix(usage): preserve zero-total agents in empty ranges (#225232)",
+    "fix: stop openclaw update hanging after a rolled-back trial (#222018)",
+    "fix(agents): report the published system prompt after hooks and session pins (#225205)",
+    "fix(agents): preserve admitted model size on the selected route (#225218)",
+    "fix(macos): prevent a crash when Desktop leaves fullscreen during reconnect (#225201)",
+    "fix(plugins): register deprecated placement reads (#225192)",
+    "fix(ci): restore native Bun for unchanged tests (#225219)",
+    "fix: show where slow worktree removal failed during preparation (#225211)",
+    "fix(agents): apply Lean during native tool projection and execution (#225164)",
+    "fix(cron): deliver one-shot announcements when a restart interrupts a retry (#225183)",
+    "fix: reject automation agent names that would silently select main",
+    "fix: ship license files and notices in npm plugin packages (#211192)",
+    "fix: let the Mac app finish a Gateway update that was interrupted (#225143)",
+    "fix(codex): reduce Gateway heap spikes in long sessions (#225202)",
+    "fix(ci): retry refused ripgrep downloads (#225195)",
+    "fix: let operators choose who sees provider error details (#223443)",
+    "fix(agents): keep new host file writes off the Gateway event loop (#225191)",
+    "fix(macos): keep Quick Chat drafts when quitting before the conversation loads (#225129)",
+    "fix(auto-reply): reselect implicit thinking after a live model switch (#225179)",
+    "fix(telegram): forward the bound transcript target to plugin commands (#224847)",
+    "fix(ci): keep storage capacity tests independent of unrelated changes (#225152)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "ui",
+      "count": 135
+    },
+    {
+      "scope": "fix",
+      "count": 129
+    },
+    {
+      "scope": "ci",
+      "count": 65
+    },
+    {
+      "scope": "agents",
+      "count": 56
+    },
+    {
+      "scope": "ios",
+      "count": 51
+    },
+    {
+      "scope": "test",
+      "count": 49
+    },
+    {
+      "scope": "gateway",
+      "count": 48
+    },
+    {
+      "scope": "profiles",
+      "count": 25
+    },
+    {
+      "scope": "improve(ci)",
+      "count": 25
+    },
+    {
+      "scope": "tests",
+      "count": 18
+    },
+    {
+      "scope": "perf",
+      "count": 17
+    },
+    {
+      "scope": "doctor",
+      "count": 16
+    },
+    {
+      "scope": "update",
+      "count": 16
+    },
+    {
+      "scope": "macos",
+      "count": 15
+    },
+    {
+      "scope": "improve",
+      "count": 15
+    }
+  ]
+}

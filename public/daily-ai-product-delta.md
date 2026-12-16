@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-16T13:17:47+08:00
-- Requested window: 2026-12-15 to 2026-12-16
+- Generated at: 2026-12-17T04:29:12+08:00
+- Requested window: 2026-12-16 to 2026-12-17
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-15 to 2026-12-16
-- Generated at: 2026-12-16T13:17:27.618494+08:00
-- 窗口: 2026-12-15 至 2026-12-16
-- GitHub 增量: 785 commits / 2 releases
+- Window: 2026-12-16 to 2026-12-17
+- Generated at: 2026-12-17T04:28:52.594849+08:00
+- 窗口: 2026-12-16 至 2026-12-17
+- GitHub 增量: 1119 commits / 2 releases
 - 最近 push: 2026-12-16
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]
-  - Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]
-  - feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
-  - feat(beam): share a reviewed PDF alongside a screenshot (#224129)
-  - feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)
-  - feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)
-  - feat(minimax): bind the adaptive M3 reasoning profile (#223551)
-  - feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)
+  - feat: show pending agent run cleanup and registry counts in Prometheus (#225212)
+  - feat: keep an agent’s original instructions and scripts in Create template (#218762)
+  - feat: suggest scripts or better instructions for automations from their runs (#224876)
+  - feat: let session participants use Code Mode under the QuickJS executor (#218453)
+  - feat(plugins): discover static recipes from enabled manifests (#218718)
+  - feat(lmstudio): read total parameter estimates during discovery (#225110)
+  - feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile (#224986)
+  - feat(agents): report the admitted model profile and inherited defaults (#224699)
 - Fixes and constraints:
-  - Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]
-  - fix(acpx): resolve npx harness launches outside the session workspace (#224156)
-  - fix(state): release idle pool slots when database cleanup fails (#157693)
-  - fix: keep goal edits when canceling dictation (#224169)
-  - fix(agents): explain how to continue after a project move (#223750)
-  - fix(gateway): scope force startup probe to the requested bind (#224112)
-  - fix(channels): send join introductions without reply media (#224180)
-  - fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
+  - fix(ci): renew the remaining native Bun qualifications (#225253)
+  - fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)
+  - fix(sdk): clarify when legacy session cleanup can roll back (#225193)
+  - fix(skills): stop bundled skills citing repository docs paths (#224390)
+  - fix(ci): renew native Bun qualifications after comment cleanup (#225240)
+  - fix: preserve assistant prose in trajectory exports (#225237)
+  - fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)
+  - fix(doctor): distinguish plugin advisories from pending repairs (#225223)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
