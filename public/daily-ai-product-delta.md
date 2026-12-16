@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-15T16:59:50+08:00
-- Requested window: 2026-12-14 to 2026-12-15
+- Generated at: 2026-12-16T13:17:47+08:00
+- Requested window: 2026-12-15 to 2026-12-16
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-14 to 2026-12-15
-- Generated at: 2026-12-15T16:59:32.343226+08:00
-- 窗口: 2026-12-14 至 2026-12-15
-- GitHub 增量: 585 commits / 1 releases
-- 最近 push: 2026-12-15
+- Window: 2026-12-15 to 2026-12-16
+- Generated at: 2026-12-16T13:17:27.618494+08:00
+- 窗口: 2026-12-15 至 2026-12-16
+- GitHub 增量: 785 commits / 2 releases
+- 最近 push: 2026-12-16
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat: let operators disable permanent command approvals (#216487)
-  - feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)
-  - feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)
-  - feat(agents): prefer plain language and on-screen actions in full prompts (#222766)
-  - feat: send a mid-turn message into a running ACP agent turn (#218270)
-  - feat(ios): ask side questions about a chat without interrupting the agent (#220405)
-  - feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)
-  - feat: let invited people see the session tools and get explainable refusals (#218337)
+  - Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]
+  - Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]
+  - feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
+  - feat(beam): share a reviewed PDF alongside a screenshot (#224129)
+  - feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)
+  - feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)
+  - feat(minimax): bind the adaptive M3 reasoning profile (#223551)
+  - feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)
 - Fixes and constraints:
-  - fix(ui): distinguish expired tokens from account access in Models (#222959)
-  - fix(update): clarify update outcomes and link to Updates in chat (#222789)
-  - fix(workboard): let agents claim their own running cards at capacity (#223036)
-  - fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)
-  - fix(profile): distinguish pending sign-in from failure (#222973)
-  - perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)
-  - fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)
-  - fix: let the Gateway restart with sessions-as-user enabled (#222611)
+  - Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]
+  - fix(acpx): resolve npx harness launches outside the session workspace (#224156)
+  - fix(state): release idle pool slots when database cleanup fails (#157693)
+  - fix: keep goal edits when canceling dictation (#224169)
+  - fix(agents): explain how to continue after a project move (#223750)
+  - fix(gateway): scope force startup probe to the requested bind (#224112)
+  - fix(channels): send join introductions without reply media (#224180)
+  - fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T16:59:50+08:00",
+  "generatedAt": "2026-12-16T13:17:47+08:00",
   "timezone": "Asia/Shanghai",
   "requestedWindow": {
-    "start_local": "2026-12-14T16:59:50+08:00",
-    "end_local": "2026-12-15T16:59:50+08:00"
+    "start_local": "2026-12-15T13:17:47+08:00",
+    "end_local": "2026-12-16T13:17:47+08:00"
   },
   "note": "OpenClaw is currently the only true daily 24-hour feed. The other five products still expose the latest official dated update window until their collectors are automated.",
   "summary": {
@@ -22,25 +22,25 @@
         "is_live_24h": true,
         "note": "True rolling 24-hour delta refreshed daily at 20:00 Asia/Shanghai."
       },
-      "generatedAt": "2026-12-15T16:59:32.343226+08:00",
+      "generatedAt": "2026-12-16T13:17:27.618494+08:00",
       "window": {
-        "start_local": "2026-12-14T16:59:32.343226+08:00",
-        "end_local": "2026-12-15T16:59:32.343226+08:00",
-        "start_utc": "2026-12-14T08:59:32Z",
-        "end_utc": "2026-12-15T08:59:32Z"
+        "start_local": "2026-12-15T13:17:27.618494+08:00",
+        "end_local": "2026-12-16T13:17:27.618494+08:00",
+        "start_utc": "2026-12-15T05:17:27Z",
+        "end_utc": "2026-12-16T05:17:27Z"
       },
       "meta": [
         {
           "label": "窗口",
-          "value": "2026-12-14 至 2026-12-15"
+          "value": "2026-12-15 至 2026-12-16"
         },
         {
           "label": "GitHub 增量",
-          "value": "585 commits / 1 releases"
+          "value": "785 commits / 2 releases"
         },
         {
           "label": "最近 push",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         },
         {
           "label": "来源",
@@ -52,66 +52,73 @@
         }
       ],
       "featureItems": [
-        "feat: let operators disable permanent command approvals (#216487)",
-        "feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)",
-        "feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)",
-        "feat(agents): prefer plain language and on-screen actions in full prompts (#222766)",
-        "feat: send a mid-turn message into a running ACP agent turn (#218270)",
-        "feat(ios): ask side questions about a chat without interrupting the agent (#220405)",
-        "feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)",
-        "feat: let invited people see the session tools and get explainable refusals (#218337)"
+        "Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]",
+        "Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]",
+        "feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)",
+        "feat(beam): share a reviewed PDF alongside a screenshot (#224129)",
+        "feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)",
+        "feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)",
+        "feat(minimax): bind the adaptive M3 reasoning profile (#223551)",
+        "feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)"
       ],
       "fixItems": [
-        "fix(ui): distinguish expired tokens from account access in Models (#222959)",
-        "fix(update): clarify update outcomes and link to Updates in chat (#222789)",
-        "fix(workboard): let agents claim their own running cards at capacity (#223036)",
-        "fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)",
-        "fix(profile): distinguish pending sign-in from failure (#222973)",
-        "perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)",
-        "fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)",
-        "fix: let the Gateway restart with sessions-as-user enabled (#222611)"
+        "Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]",
+        "fix(acpx): resolve npx harness launches outside the session workspace (#224156)",
+        "fix(state): release idle pool slots when database cleanup fails (#157693)",
+        "fix: keep goal edits when canceling dictation (#224169)",
+        "fix(agents): explain how to continue after a project move (#223750)",
+        "fix(gateway): scope force startup probe to the requested bind (#224112)",
+        "fix(channels): send join introductions without reply media (#224180)",
+        "fix(models): preserve configured reasoning limits across discovery and route changes (#223831)"
       ],
       "releases": [
         {
-          "tag_name": "v2026.12.11",
-          "published_at": "2026-12-14T10:47:42Z",
-          "name": "openclaw 2026.12.11",
+          "tag_name": "v2026.12.15-beta.1",
+          "published_at": "2026-12-15T13:53:21Z",
+          "name": "openclaw 2026.12.15-beta.1",
+          "prerelease": true,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
+        },
+        {
+          "tag_name": "v2026.12.12",
+          "published_at": "2026-12-15T13:08:53Z",
+          "name": "openclaw 2026.12.12",
           "prerelease": false,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11"
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12"
         }
       ],
       "topScopes": [
         {
           "scope": "fix",
-          "count": 143
-        },
-        {
-          "scope": "test",
-          "count": 53
+          "count": 120
         },
         {
           "scope": "ui",
-          "count": 44
+          "count": 109
         },
         {
-          "scope": "improve(ios)",
-          "count": 30
-        },
-        {
-          "scope": "gateway",
-          "count": 27
+          "scope": "ci",
+          "count": 66
         },
         {
           "scope": "ios",
-          "count": 27
+          "count": 39
+        },
+        {
+          "scope": "test",
+          "count": 35
+        },
+        {
+          "scope": "improve(ci)",
+          "count": 32
         },
         {
           "scope": "agents",
           "count": 25
         },
         {
-          "scope": "ci",
-          "count": 22
+          "scope": "gateway",
+          "count": 25
         }
       ],
       "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"

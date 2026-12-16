@@ -1,99 +1,100 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-15T16:59:32.343226+08:00
+生成时间：2026-12-16T13:17:27.618494+08:00
 
 ## Window
 
-- Start: 2026-12-14T16:59:32.343226+08:00
-- End: 2026-12-15T16:59:32.343226+08:00
+- Start: 2026-12-15T13:17:27.618494+08:00
+- End: 2026-12-16T13:17:27.618494+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 585
-- Releases in window: 1
+- Commits in window: 785
+- Releases in window: 2
 - Stable releases in window: 1
-- Beta releases in window: 0
-- Repo stars at scan time: 396194
-- Repo forks at scan time: 83197
+- Beta releases in window: 1
+- Repo stars at scan time: 396269
+- Repo forks at scan time: 83215
 
 ## New Capability Signals
 
-- feat: let operators disable permanent command approvals (#216487)
-- feat(acpx): list, resume and fork an ACP agent's own sessions (#222441)
-- feat: greet new users in a saved welcome chat with plugins for their Mac apps (#222679)
-- feat(agents): prefer plain language and on-screen actions in full prompts (#222766)
-- feat: send a mid-turn message into a running ACP agent turn (#218270)
-- feat(ios): ask side questions about a chat without interrupting the agent (#220405)
-- feat(ios): show YouTube embeds as playable cards in assistant replies (#220221)
-- feat: let invited people see the session tools and get explainable refusals (#218337)
-- improve: shorten the wait for a first reply in a new chat (#222309)
-- feat(ios): stop a session on its device from the chat info page (#220423)
-- feat(chat): explain failed replies and offer recovery actions (#219674)
-- feat: let plugins handle background work without posting internal messages in chat (#221842)
-- feat(ios): support AirPods press-to-mute in Live Voice (#218308)
-- feat(ios): show ClawHub plugin recommendations in chat (#220225)
-- feat(ios): review the checkout's changed files and diffs from the chat info page (#220388)
+- Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]
+- Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]
+- feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
+- feat(beam): share a reviewed PDF alongside a screenshot (#224129)
+- feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)
+- feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)
+- feat(minimax): bind the adaptive M3 reasoning profile (#223551)
+- feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)
+- feat(google): source the batch transcription prompt from a profile (#223936)
+- feat(openai): source the Astra transcription instruction from a profile (#223938)
+- feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5 (#223590)
+- feat(qwen): use the Token Plan profile for Qwen4 Max (#223625)
+- feat(profiles): bind the native Muse Wonder reasoning default (#223693)
+- feat(qwen): carry Token Plan thinking-only defaults through profiles (#223594)
+- feat(profiles): project bounded speech speed and provider classes (#223849)
 
 ## Important Fixes And Hardening
 
-- fix(ui): distinguish expired tokens from account access in Models (#222959)
-- fix(update): clarify update outcomes and link to Updates in chat (#222789)
-- fix(workboard): let agents claim their own running cards at capacity (#223036)
-- fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)
-- fix(profile): distinguish pending sign-in from failure (#222973)
-- perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)
-- fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)
-- fix: let the Gateway restart with sessions-as-user enabled (#222611)
-- fix: keep follow-ups working after switching a chat to Persistent (#222975)
-- fix(codex): bound thread binding ownership reads (#222743)
-- fix: keep chat responsive while /usage cost counts older records (#218051)
-- fix(ui): point workspace conflict summaries to the affected paths (#222942)
-- fix(ui): show compression errors on the failed video (#222881)
-- fix(ui): clarify how to dismiss a rejected People search (#222910)
-- perf(audit): cache retention bounds per connection for execution facts and contexts (#222943)
+- Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]
+- fix(acpx): resolve npx harness launches outside the session workspace (#224156)
+- fix(state): release idle pool slots when database cleanup fails (#157693)
+- fix: keep goal edits when canceling dictation (#224169)
+- fix(agents): explain how to continue after a project move (#223750)
+- fix(gateway): scope force startup probe to the requested bind (#224112)
+- fix(channels): send join introductions without reply media (#224180)
+- fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
+- fix(agents): keep escaped control text on native permission cards (#224109)
+- fix(gateway): name OpenClaw in access refusals (#223852)
+- fix: make the local models option provider-neutral in Mac setup (#224083)
+- fix(macos): clarify test notification failures (#223671)
+- fix: refuse message controls that loosen exec settings for the tapper (#224134)
+- fix(geolocation): load the database reader on demand (#224164)
+- fix(profiles): validate provider support for authored reasoning defaults (#224133)
 
 ## Releases This Week
 
-- `v2026.12.11` | stable | 2026-12-14T10:47:42Z | openclaw 2026.12.11
+- `v2026.12.15-beta.1` | beta | 2026-12-15T13:53:21Z | openclaw 2026.12.15-beta.1
+- `v2026.12.12` | stable | 2026-12-15T13:08:53Z | openclaw 2026.12.12
 
 ## Most Active Change Scopes
 
-- `fix`: 143
-- `test`: 53
-- `ui`: 44
-- `improve(ios)`: 30
-- `gateway`: 27
-- `ios`: 27
+- `fix`: 120
+- `ui`: 109
+- `ci`: 66
+- `ios`: 39
+- `test`: 35
+- `improve(ci)`: 32
 - `agents`: 25
-- `ci`: 22
-- `sessions`: 13
-- `infra`: 11
-- `codex`: 10
-- `docs`: 9
+- `gateway`: 25
+- `profiles`: 21
+- `refactor`: 19
+- `process`: 16
+- `sessions`: 12
 
 ## Recent Commit Headlines
 
-- 2026-12-15T08:50:58Z | fix(ui): distinguish expired tokens from account access in Models (#222959)
-- 2026-12-15T08:47:21Z | fix(update): clarify update outcomes and link to Updates in chat (#222789)
-- 2026-12-15T08:44:19Z | fix(workboard): let agents claim their own running cards at capacity (#223036)
-- 2026-12-15T08:31:59Z | fix: keep the next step visible in the chat queue when a reply gets stuck (#223013)
-- 2026-12-15T08:26:59Z | fix(profile): distinguish pending sign-in from failure (#222973)
-- 2026-12-15T08:17:10Z | perf(sessions): cache interleaved model-context navigation and skip linear off-path scans (#222962)
-- 2026-12-15T08:15:33Z | fix(update): settle stale plugin warnings and stage local archives without repacking (#222958)
-- 2026-12-15T08:11:59Z | fix: let the Gateway restart with sessions-as-user enabled (#222611)
-- 2026-12-15T08:08:16Z | fix: keep follow-ups working after switching a chat to Persistent (#222975)
-- 2026-12-15T07:59:58Z | fix(codex): bound thread binding ownership reads (#222743)
-- 2026-12-15T07:57:24Z | fix: keep chat responsive while /usage cost counts older records (#218051)
-- 2026-12-15T07:46:30Z | fix(ui): point workspace conflict summaries to the affected paths (#222942)
-- 2026-12-15T07:43:13Z | fix(ui): show compression errors on the failed video (#222881)
-- 2026-12-15T07:40:36Z | fix(ui): clarify how to dismiss a rejected People search (#222910)
-- 2026-12-15T07:33:05Z | perf(audit): cache retention bounds per connection for execution facts and contexts (#222943)
-- 2026-12-15T07:27:58Z | fix: remove the duplicate active fallback notice above the chat composer (#222007)
-- 2026-12-15T07:18:52Z | fix(ui): show invalid worktree names beside the Name field (#222882)
-- 2026-12-15T07:15:06Z | fix(ui): point Systems notices to Refresh devices (#222927)
-- 2026-12-15T07:06:37Z | fix(ui): explain the New Session Full access requirement (#222941)
-- 2026-12-15T07:05:42Z | fix: let a new Google AI Ultra plan sign-in start a fresh seven days (#222950)
+- 2026-12-16T05:16:14Z | refactor(openai): resolve realtime transcription and interruption from the conversation profile (#224152)
+- 2026-12-16T05:15:29Z | chore(i18n): refresh native locales (#224205)
+- 2026-12-16T05:14:42Z | fix(acpx): resolve npx harness launches outside the session workspace (#224156)
+- 2026-12-16T05:12:49Z | fix(state): release idle pool slots when database cleanup fails (#157693)
+- 2026-12-16T05:10:25Z | refactor(xai): source conversation transcription from the realtime profile (#224106)
+- 2026-12-16T05:10:04Z | test(ui): table-drive stale approval and agent route canonicalization cases (#224191)
+- 2026-12-16T05:07:54Z | test(cron): consolidate duplicate delivery preview coverage (#224187)
+- 2026-12-16T05:07:23Z | refactor(ui): consolidate task detail style scopes (#224176)
+- 2026-12-16T05:07:18Z | refactor(ui): consolidate sidebar control styles (#224178)
+- 2026-12-16T05:07:12Z | refactor(ui): consolidate person reference styles (#224177)
+- 2026-12-16T05:07:08Z | refactor(azure-speech): read the SSML language from the speech profile (#224150)
+- 2026-12-16T05:05:53Z | fix: keep goal edits when canceling dictation (#224169)
+- 2026-12-16T05:00:16Z | refactor(policy): share Doctor test fixtures and partial finding checks (#224175)
+- 2026-12-16T04:59:42Z | fix(agents): explain how to continue after a project move (#223750)
+- 2026-12-16T04:59:39Z | feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)
+- 2026-12-16T04:58:05Z | fix(gateway): scope force startup probe to the requested bind (#224112)
+- 2026-12-16T04:57:43Z | fix(channels): send join introductions without reply media (#224180)
+- 2026-12-16T04:55:24Z | fix(models): preserve configured reasoning limits across discovery and route changes (#223831)
+- 2026-12-16T04:54:30Z | feat(beam): share a reviewed PDF alongside a screenshot (#224129)
+- 2026-12-16T04:54:15Z | fix(agents): keep escaped control text on native permission cards (#224109)
 
 ## Sources
 

@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-16T13:17:27.618494+08:00",
+  "window": {
+    "start_local": "2026-12-15T13:17:27.618494+08:00",
+    "end_local": "2026-12-16T13:17:27.618494+08:00",
+    "start_utc": "2026-12-15T05:17:27Z",
+    "end_utc": "2026-12-16T05:17:27Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396269,
+    "forks": 83215,
+    "open_issues": 10671,
+    "pushed_at": "2026-12-16T05:16:18Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.15-beta.1",
+      "published_at": "2026-12-15T13:53:21Z",
+      "name": "openclaw 2026.12.15-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
+    },
+    {
+      "tag_name": "v2026.12.12",
+      "published_at": "2026-12-15T13:08:53Z",
+      "name": "openclaw 2026.12.12",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12"
+    }
+  ],
+  "commit_count": 785,
+  "commit_headlines": [
+    "refactor(openai): resolve realtime transcription and interruption from the conversation profile (#224152)",
+    "chore(i18n): refresh native locales (#224205)",
+    "fix(acpx): resolve npx harness launches outside the session workspace (#224156)",
+    "fix(state): release idle pool slots when database cleanup fails (#157693)",
+    "refactor(xai): source conversation transcription from the realtime profile (#224106)",
+    "test(ui): table-drive stale approval and agent route canonicalization cases (#224191)",
+    "test(cron): consolidate duplicate delivery preview coverage (#224187)",
+    "refactor(ui): consolidate task detail style scopes (#224176)",
+    "refactor(ui): consolidate sidebar control styles (#224178)",
+    "refactor(ui): consolidate person reference styles (#224177)",
+    "refactor(azure-speech): read the SSML language from the speech profile (#224150)",
+    "fix: keep goal edits when canceling dictation (#224169)",
+    "refactor(policy): share Doctor test fixtures and partial finding checks (#224175)",
+    "fix(agents): explain how to continue after a project move (#223750)",
+    "feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)",
+    "fix(gateway): scope force startup probe to the requested bind (#224112)",
+    "fix(channels): send join introductions without reply media (#224180)",
+    "fix(models): preserve configured reasoning limits across discovery and route changes (#223831)",
+    "feat(beam): share a reviewed PDF alongside a screenshot (#224129)",
+    "fix(agents): keep escaped control text on native permission cards (#224109)",
+    "test(ui): table-drive URL safety and connect error cases (#224174)",
+    "fix(gateway): name OpenClaw in access refusals (#223852)",
+    "refactor(deepinfra): source the speech format from the profile (#224105)",
+    "improve(ci): skip irrelevant raw-fetch syntax parsing (#224171)",
+    "test(macos): synchronize watcher shutdown assertions (#224127)",
+    "fix: make the local models option provider-neutral in Mac setup (#224083)",
+    "fix(macos): clarify test notification failures (#223671)",
+    "fix: refuse message controls that loosen exec settings for the tapper (#224134)",
+    "improve(ui): skip unchanged sidebar updates during background refreshes (#224161)",
+    "refactor(test): consolidate cron partition selection proof (#224165)",
+    "fix(geolocation): load the database reader on demand (#224164)",
+    "fix(profiles): validate provider support for authored reasoning defaults (#224133)",
+    "refactor(openrouter): source the speech format from the profile (#224104)",
+    "fix(auto-reply): clarify missing replies and recovery steps (#223878)",
+    "fix(test): benchmark source changes with native Vitest selectors (#223587)",
+    "fix(msteams): send the Graph token only to attachment file and inline image URLs (#224160)",
+    "fix: keep Conda and other initialized shell tools working in exec (#223806)",
+    "fix(macos): play Gateway PCM replies in Talk without switching to the system voice (#224060)",
+    "refactor(ui): consolidate question option styles (#224147)",
+    "test(ui): table-drive OpenClaw ID refusal mappings (#224135)",
+    "refactor(ui): consolidate context attachment body styles (#224145)",
+    "refactor(ui): consolidate composer control style scopes (#224144)",
+    "refactor(volcengine): read speech speed from the voice profile (#224080)",
+    "fix: recover stale Windows gateway locks after the holder dies (#201279)",
+    "fix(agents): clarify unavailable tool notices (#224125)",
+    "fix(agents): keep the catalog fallback when automatic off is excluded (#224098)",
+    "feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)",
+    "fix(cron): stop run-once watchers repeating after settings edits (#223876)",
+    "fix: keep OpenAI tool calls streaming when arguments include citations (#222194)",
+    "fix(macos): preserve Quick Chat retry IDs across conversations (#223850)"
+  ],
+  "feature_items": [
+    "Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @Patrick-Erichsen. [v2026.12.15-beta.1]",
+    "Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15-beta.1]",
+    "feat(profiles): bind MiMo 2.6 Pro reasoning on both Xiaomi plans (#224128)",
+    "feat(beam): share a reviewed PDF alongside a screenshot (#224129)",
+    "feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)",
+    "feat(qwen): prepare Token Plan Max profile and transport coverage (#224026)",
+    "feat(minimax): bind the adaptive M3 reasoning profile (#223551)",
+    "feat(elevenlabs): source realtime transcription segmentation from a profile (#223939)",
+    "feat(google): source the batch transcription prompt from a profile (#223936)",
+    "feat(openai): source the Astra transcription instruction from a profile (#223938)",
+    "feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5 (#223590)",
+    "feat(qwen): use the Token Plan profile for Qwen4 Max (#223625)",
+    "feat(profiles): bind the native Muse Wonder reasoning default (#223693)",
+    "feat(qwen): carry Token Plan thinking-only defaults through profiles (#223594)",
+    "feat(profiles): project bounded speech speed and provider classes (#223849)",
+    "feat(qwen): bind Token Plan GLM-5.1 reasoning to its profile (#223623)",
+    "feat: sign in to Requesty in the browser instead of pasting an API key (#222502)",
+    "feat(profiles): project batch prompts and streaming transcription commit strategy (#223829)",
+    "feat(profiles): recognize bundled manifest defaults without a catalog entry (#223745)",
+    "feat(plugin-sdk): expose catalog defaults to custom provider builders (#223772)",
+    "feat(ios): show automatic approval reviews beside their commands (#220202)",
+    "feat(ios): inspect cloud workspace conflicts from the chat (#220083)",
+    "feat(qwen): carry Token Plan DeepSeek V4 Pro profile intent (#223624)",
+    "feat(ios): open a waiting subagent from the end of the chat (#220190)",
+    "feat(ios): let people sign in to MCP servers from a chat reply (#220078)",
+    "feat(ios): quote selected text in the current or a new chat (#219949)",
+    "feat(ios): open newly created automations from chat (#219963)",
+    "feat(ios): open Swarm workers from a phase-grouped sheet (#220265)",
+    "feat(ios): show inline widgets as their own content with a full-screen view (#220340)",
+    "feat(ios): open session chats first and dashboards from details (#221827)"
+  ],
+  "fix_items": [
+    "Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15-beta.1]",
+    "fix(acpx): resolve npx harness launches outside the session workspace (#224156)",
+    "fix(state): release idle pool slots when database cleanup fails (#157693)",
+    "fix: keep goal edits when canceling dictation (#224169)",
+    "fix(agents): explain how to continue after a project move (#223750)",
+    "fix(gateway): scope force startup probe to the requested bind (#224112)",
+    "fix(channels): send join introductions without reply media (#224180)",
+    "fix(models): preserve configured reasoning limits across discovery and route changes (#223831)",
+    "fix(agents): keep escaped control text on native permission cards (#224109)",
+    "fix(gateway): name OpenClaw in access refusals (#223852)",
+    "fix: make the local models option provider-neutral in Mac setup (#224083)",
+    "fix(macos): clarify test notification failures (#223671)",
+    "fix: refuse message controls that loosen exec settings for the tapper (#224134)",
+    "fix(geolocation): load the database reader on demand (#224164)",
+    "fix(profiles): validate provider support for authored reasoning defaults (#224133)",
+    "fix(auto-reply): clarify missing replies and recovery steps (#223878)",
+    "fix(test): benchmark source changes with native Vitest selectors (#223587)",
+    "fix(msteams): send the Graph token only to attachment file and inline image URLs (#224160)",
+    "fix: keep Conda and other initialized shell tools working in exec (#223806)",
+    "fix(macos): play Gateway PCM replies in Talk without switching to the system voice (#224060)",
+    "fix: recover stale Windows gateway locks after the holder dies (#201279)",
+    "fix(agents): clarify unavailable tool notices (#224125)",
+    "fix(agents): keep the catalog fallback when automatic off is excluded (#224098)",
+    "fix(cron): stop run-once watchers repeating after settings edits (#223876)",
+    "fix: keep OpenAI tool calls streaming when arguments include citations (#222194)",
+    "fix(macos): preserve Quick Chat retry IDs across conversations (#223850)",
+    "fix(claude-cli): keep policy-allowed web search in optional sandboxes (#223818)",
+    "fix: keep images linked to their turns after CLI recovery (#224107)",
+    "fix: avoid recommending unavailable tools during compaction (#222852)",
+    "fix(ui): release closed chats while another message is sending (#223469)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 120
+    },
+    {
+      "scope": "ui",
+      "count": 109
+    },
+    {
+      "scope": "ci",
+      "count": 66
+    },
+    {
+      "scope": "ios",
+      "count": 39
+    },
+    {
+      "scope": "test",
+      "count": 35
+    },
+    {
+      "scope": "improve(ci)",
+      "count": 32
+    },
+    {
+      "scope": "agents",
+      "count": 25
+    },
+    {
+      "scope": "gateway",
+      "count": 25
+    },
+    {
+      "scope": "profiles",
+      "count": 21
+    },
+    {
+      "scope": "refactor",
+      "count": 19
+    },
+    {
+      "scope": "process",
+      "count": 16
+    },
+    {
+      "scope": "sessions",
+      "count": 12
+    },
+    {
+      "scope": "update",
+      "count": 12
+    },
+    {
+      "scope": "cron",
+      "count": 11
+    },
+    {
+      "scope": "improve",
+      "count": 10
+    }
+  ]
+}
