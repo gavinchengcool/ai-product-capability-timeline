@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-12-18T01:22:19.494498+08:00",
+  "window": {
+    "start_local": "2026-12-17T01:22:19.494498+08:00",
+    "end_local": "2026-12-18T01:22:19.494498+08:00",
+    "start_utc": "2026-12-16T17:22:19Z",
+    "end_utc": "2026-12-17T17:22:19Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396356,
+    "forks": 83235,
+    "open_issues": 10485,
+    "pushed_at": "2026-12-17T17:20:07Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.15-beta.3",
+      "published_at": "2026-12-17T04:36:11Z",
+      "name": "openclaw 2026.12.15-beta.3",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3"
+    },
+    {
+      "tag_name": "v2026.12.14",
+      "published_at": "2026-12-17T07:45:32Z",
+      "name": "openclaw 2026.12.14",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14"
+    }
+  ],
+  "commit_count": 876,
+  "commit_headlines": [
+    "fix: honor parent cgroup limits when sizing Gateway services (#225378)",
+    "docs: add OpenClaw 2026.12.14 patch release notes and Markdown changelog (#226188)",
+    "fix: reuse the compiled fixture in subprocess tests (#226160)",
+    "perf(sessions): skip unused sharing copies during entry publication (#226176)",
+    "fix: explain timeout stage and duration in failure details (#225527)",
+    "fix(ci): recognize generated sandbox relay source (#226181)",
+    "fix: distinguish connection failures from request timeouts (#225531)",
+    "refactor(tests): remove redundant script fixture inputs (#226182)",
+    "fix: give fresh model requests their full idle window (#225526)",
+    "fix(status): retain measured cache coverage across session reads (#226167)",
+    "fix: use the saved voice model for Talk replies (#226158)",
+    "feat: let group chats show model fallback notices (#225977)",
+    "improve: reduce the npm download before recording the release digest (#225753)",
+    "docs(automation): trim cron job pages (part 2) (#225082)",
+    "fix: count archived sessions once in Usage (#223741)",
+    "fix(reply): calculate cache hits from measured input across retries (#226150)",
+    "improve(ui): avoid comparing unchanged session rows twice (#226171)",
+    "fix: recognize local auth markers after partial UI builds (#226125)",
+    "perf(audit): skip the temporary list for one decision eviction (#226164)",
+    "refactor(tests): simplify script fixtures (#226172)",
+    "fix(sessions): keep warm model-context entries in current-path order (#217749)",
+    "fix: skip unchanged conversations on scheduled Knowledge imports (#223880)",
+    "fix: explain how to finish an interrupted update (#226106)",
+    "docs(platforms): trim iOS and Android pages (#225035)",
+    "fix(agents): let sessions read back large tool output (#226141)",
+    "Infra: reserve Node compile cache settings for trusted environments (#225556)",
+    "fix(acpx): preserve unmeasured cache input across retries (#226149)",
+    "fix(codex): keep other chats running when a handoff times out",
+    "fix: show expired model sign-ins in status (#225974)",
+    "fix: show the last fallback reply model in status (#225979)",
+    "fix: hide expected dependency warning on healthy npm installs (#225361)",
+    "perf(state): use the shared WAL checkpoint threshold for lease heartbeats (#226128)",
+    "test(ai): trim unused fixture fields (#226142)",
+    "fix(cli): warn about broad BusyBox and Toybox approval rules (#225628)",
+    "fix(agents): keep stale tool schemas out of fallback compaction (#226137)",
+    "test(tts): simplify contract fixtures (#226148)",
+    "fix(compaction): keep delayed results with their tool calls (#225873)",
+    "fix(embeddings): project wire model identity for cold index reads (#226015)",
+    "docs: fold auth credential semantics into its canonical pages (#224925)",
+    "fix(sessions): keep compacted context reads bounded after unrelated writes (#222098)",
+    "fix: let Telegram approvals work when a disabled bot account has an unresolved secret (#203980)",
+    "fix(mcp): revoke MCP App sandbox relay when the inner frame navigates away from the App document (#223459)",
+    "fix(sessions): confirm completed transcript scans within the search deadline (#226115)",
+    "fix(ollama): retain native model context and options through setup (#226114)",
+    "fix(release): run frozen gateway long-context proof in the OpenAI profile (#226134)",
+    "fix(cli): show approval input remedies on stderr in JSON mode (#223871)",
+    "fix: let disk cleanup reclaim old cron history (#226047)",
+    "docs(providers): shorten OpenAI-compatible provider pages (batch 1) (#224731)",
+    "test(reply): trim redundant delivery fixtures (#226133)",
+    "fix(openrouter): resolve short DeepSeek V4 aliases before profile selection (#226104)"
+  ],
+  "feature_items": [
+    "feat: let group chats show model fallback notices (#225977)",
+    "feat(gateway): report work composition in stall warnings (#226116)",
+    "feat(computer): batch clicks and text entry with a fresh view between fields (#225425)",
+    "feat(cron): use the same admitted tools for conditions and scheduled runs (#218990)",
+    "feat: let an agent post in another chat and have that chat's session answer (#221755)",
+    "feat(ci): trust maintainer patch removals and first-party releases (#225650)",
+    "feat(google): support Gemini Live 1 in Talk and gateway voice sessions (#225689)",
+    "feat(google): list Nano Banana 3 and support Lyria 4 music generation (#225678)",
+    "feat: add a note when approving or denying a command (#225450)",
+    "feat(google): support Gemini Decision 2 for typed evaluations (#225311)",
+    "feat: show which HTTP headers to fill in when importing a template (#219514)",
+    "feat(agents): carry admitted grants into tool execution and remote workers (#218988)",
+    "feat(mistral): let users select Voxtral Realtime 3 for dictation (#222730)",
+    "feat(config): make context handoff byte and window-share caps configurable (#225509)",
+    "feat(knowledge): schedule weekly consolidation by default (#224448)",
+    "feat(memory): switch to Knowledge and import memories for every agent (#223912)",
+    "improve: stop building a new worktree template every time main moves (#225431)",
+    "feat(anthropic): bind embedded Mythos 5 reasoning to its model profile (#225338)",
+    "feat: tell admins when invited guests lose Code Mode and offer QuickJS (#222310)",
+    "feat(agents): honor literal tool grants in Codex and Copilot (#218987)",
+    "feat(anthropic): bind medium reasoning for embedded Fable 5 and 5.1 (#225287)",
+    "feat: show outstanding agent cleanup and transcript release waits in Prometheus (#225279)",
+    "feat(agents): match literal tool names when selecting a catalog (#218986)",
+    "feat: show pending agent run cleanup and registry counts in Prometheus (#225212)",
+    "feat: keep an agent’s original instructions and scripts in Create template (#218762)",
+    "feat: suggest scripts or better instructions for automations from their runs (#224876)",
+    "feat: let session participants use Code Mode under the QuickJS executor (#218453)",
+    "feat(plugins): discover static recipes from enabled manifests (#218718)",
+    "feat(lmstudio): read total parameter estimates during discovery (#225110)"
+  ],
+  "fix_items": [
+    "fix: honor parent cgroup limits when sizing Gateway services (#225378)",
+    "fix: reuse the compiled fixture in subprocess tests (#226160)",
+    "perf(sessions): skip unused sharing copies during entry publication (#226176)",
+    "fix: explain timeout stage and duration in failure details (#225527)",
+    "fix(ci): recognize generated sandbox relay source (#226181)",
+    "fix: distinguish connection failures from request timeouts (#225531)",
+    "fix: give fresh model requests their full idle window (#225526)",
+    "fix(status): retain measured cache coverage across session reads (#226167)",
+    "fix: use the saved voice model for Talk replies (#226158)",
+    "fix: count archived sessions once in Usage (#223741)",
+    "fix(reply): calculate cache hits from measured input across retries (#226150)",
+    "fix: recognize local auth markers after partial UI builds (#226125)",
+    "perf(audit): skip the temporary list for one decision eviction (#226164)",
+    "fix(sessions): keep warm model-context entries in current-path order (#217749)",
+    "fix: skip unchanged conversations on scheduled Knowledge imports (#223880)",
+    "fix: explain how to finish an interrupted update (#226106)",
+    "fix(agents): let sessions read back large tool output (#226141)",
+    "fix(acpx): preserve unmeasured cache input across retries (#226149)",
+    "fix(codex): keep other chats running when a handoff times out",
+    "fix: show expired model sign-ins in status (#225974)",
+    "fix: show the last fallback reply model in status (#225979)",
+    "fix: hide expected dependency warning on healthy npm installs (#225361)",
+    "perf(state): use the shared WAL checkpoint threshold for lease heartbeats (#226128)",
+    "fix(cli): warn about broad BusyBox and Toybox approval rules (#225628)",
+    "fix(agents): keep stale tool schemas out of fallback compaction (#226137)",
+    "fix(compaction): keep delayed results with their tool calls (#225873)",
+    "fix(embeddings): project wire model identity for cold index reads (#226015)",
+    "fix(sessions): keep compacted context reads bounded after unrelated writes (#222098)",
+    "fix: let Telegram approvals work when a disabled bot account has an unresolved secret (#203980)",
+    "fix(mcp): revoke MCP App sandbox relay when the inner frame navigates away from the App document (#223459)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 132
+    },
+    {
+      "scope": "agents",
+      "count": 91
+    },
+    {
+      "scope": "gateway",
+      "count": 37
+    },
+    {
+      "scope": "improve",
+      "count": 35
+    },
+    {
+      "scope": "release",
+      "count": 34
+    },
+    {
+      "scope": "ci",
+      "count": 33
+    },
+    {
+      "scope": "ui",
+      "count": 25
+    },
+    {
+      "scope": "test",
+      "count": 24
+    },
+    {
+      "scope": "sessions",
+      "count": 21
+    },
+    {
+      "scope": "codex",
+      "count": 17
+    },
+    {
+      "scope": "infra",
+      "count": 14
+    },
+    {
+      "scope": "doctor",
+      "count": 13
+    },
+    {
+      "scope": "docs",
+      "count": 12
+    },
+    {
+      "scope": "memory",
+      "count": 12
+    },
+    {
+      "scope": "update",
+      "count": 12
+    }
+  ]
+}

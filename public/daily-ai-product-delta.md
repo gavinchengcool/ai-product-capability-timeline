@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-17T04:29:12+08:00
-- Requested window: 2026-12-16 to 2026-12-17
+- Generated at: 2026-12-18T01:22:40+08:00
+- Requested window: 2026-12-17 to 2026-12-18
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-16 to 2026-12-17
-- Generated at: 2026-12-17T04:28:52.594849+08:00
-- 窗口: 2026-12-16 至 2026-12-17
-- GitHub 增量: 1119 commits / 2 releases
-- 最近 push: 2026-12-16
+- Window: 2026-12-17 to 2026-12-18
+- Generated at: 2026-12-18T01:22:19.494498+08:00
+- 窗口: 2026-12-17 至 2026-12-18
+- GitHub 增量: 876 commits / 2 releases
+- 最近 push: 2026-12-17
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat: show pending agent run cleanup and registry counts in Prometheus (#225212)
-  - feat: keep an agent’s original instructions and scripts in Create template (#218762)
-  - feat: suggest scripts or better instructions for automations from their runs (#224876)
-  - feat: let session participants use Code Mode under the QuickJS executor (#218453)
-  - feat(plugins): discover static recipes from enabled manifests (#218718)
-  - feat(lmstudio): read total parameter estimates during discovery (#225110)
-  - feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile (#224986)
-  - feat(agents): report the admitted model profile and inherited defaults (#224699)
+  - feat: let group chats show model fallback notices (#225977)
+  - feat(gateway): report work composition in stall warnings (#226116)
+  - feat(computer): batch clicks and text entry with a fresh view between fields (#225425)
+  - feat(cron): use the same admitted tools for conditions and scheduled runs (#218990)
+  - feat: let an agent post in another chat and have that chat's session answer (#221755)
+  - feat(ci): trust maintainer patch removals and first-party releases (#225650)
+  - feat(google): support Gemini Live 1 in Talk and gateway voice sessions (#225689)
+  - feat(google): list Nano Banana 3 and support Lyria 4 music generation (#225678)
 - Fixes and constraints:
-  - fix(ci): renew the remaining native Bun qualifications (#225253)
-  - fix(ci): keep adaptive test counts tied to scheduled jobs (#225233)
-  - fix(sdk): clarify when legacy session cleanup can roll back (#225193)
-  - fix(skills): stop bundled skills citing repository docs paths (#224390)
-  - fix(ci): renew native Bun qualifications after comment cleanup (#225240)
-  - fix: preserve assistant prose in trajectory exports (#225237)
-  - fix: let a member Mac sign in again when its OpenClaw ID sign-in ends (#224563)
-  - fix(doctor): distinguish plugin advisories from pending repairs (#225223)
+  - fix: honor parent cgroup limits when sizing Gateway services (#225378)
+  - fix: reuse the compiled fixture in subprocess tests (#226160)
+  - perf(sessions): skip unused sharing copies during entry publication (#226176)
+  - fix: explain timeout stage and duration in failure details (#225527)
+  - fix(ci): recognize generated sandbox relay source (#226181)
+  - fix: distinguish connection failures from request timeouts (#225531)
+  - fix: give fresh model requests their full idle window (#225526)
+  - fix(status): retain measured cache coverage across session reads (#226167)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
