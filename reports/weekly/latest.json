@@ -1,210 +1,211 @@
 {
-  "generated_at": "2026-12-18T01:22:19.494498+08:00",
+  "generated_at": "2026-12-19T00:58:36.247592+08:00",
   "window": {
-    "start_local": "2026-12-17T01:22:19.494498+08:00",
-    "end_local": "2026-12-18T01:22:19.494498+08:00",
-    "start_utc": "2026-12-16T17:22:19Z",
-    "end_utc": "2026-12-17T17:22:19Z"
+    "start_local": "2026-12-18T00:58:36.247592+08:00",
+    "end_local": "2026-12-19T00:58:36.247592+08:00",
+    "start_utc": "2026-12-17T16:58:36Z",
+    "end_utc": "2026-12-18T16:58:36Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 396356,
-    "forks": 83235,
-    "open_issues": 10485,
-    "pushed_at": "2026-12-17T17:20:07Z"
+    "stars": 396401,
+    "forks": 83251,
+    "open_issues": 10604,
+    "pushed_at": "2026-12-18T16:57:16Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.12.15-beta.3",
-      "published_at": "2026-12-17T04:36:11Z",
-      "name": "openclaw 2026.12.15-beta.3",
+      "tag_name": "v2026.12.18-beta.1",
+      "published_at": "2026-12-18T07:57:16Z",
+      "name": "openclaw 2026.12.18-beta.1",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1"
     },
     {
-      "tag_name": "v2026.12.14",
-      "published_at": "2026-12-17T07:45:32Z",
-      "name": "openclaw 2026.12.14",
+      "tag_name": "v2026.12.15",
+      "published_at": "2026-12-18T08:53:34Z",
+      "name": "openclaw 2026.12.15",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15"
     }
   ],
-  "commit_count": 876,
+  "commit_count": 696,
   "commit_headlines": [
-    "fix: honor parent cgroup limits when sizing Gateway services (#225378)",
-    "docs: add OpenClaw 2026.12.14 patch release notes and Markdown changelog (#226188)",
-    "fix: reuse the compiled fixture in subprocess tests (#226160)",
-    "perf(sessions): skip unused sharing copies during entry publication (#226176)",
-    "fix: explain timeout stage and duration in failure details (#225527)",
-    "fix(ci): recognize generated sandbox relay source (#226181)",
-    "fix: distinguish connection failures from request timeouts (#225531)",
-    "refactor(tests): remove redundant script fixture inputs (#226182)",
-    "fix: give fresh model requests their full idle window (#225526)",
-    "fix(status): retain measured cache coverage across session reads (#226167)",
-    "fix: use the saved voice model for Talk replies (#226158)",
-    "feat: let group chats show model fallback notices (#225977)",
-    "improve: reduce the npm download before recording the release digest (#225753)",
-    "docs(automation): trim cron job pages (part 2) (#225082)",
-    "fix: count archived sessions once in Usage (#223741)",
-    "fix(reply): calculate cache hits from measured input across retries (#226150)",
-    "improve(ui): avoid comparing unchanged session rows twice (#226171)",
-    "fix: recognize local auth markers after partial UI builds (#226125)",
-    "perf(audit): skip the temporary list for one decision eviction (#226164)",
-    "refactor(tests): simplify script fixtures (#226172)",
-    "fix(sessions): keep warm model-context entries in current-path order (#217749)",
-    "fix: skip unchanged conversations on scheduled Knowledge imports (#223880)",
-    "fix: explain how to finish an interrupted update (#226106)",
-    "docs(platforms): trim iOS and Android pages (#225035)",
-    "fix(agents): let sessions read back large tool output (#226141)",
-    "Infra: reserve Node compile cache settings for trusted environments (#225556)",
-    "fix(acpx): preserve unmeasured cache input across retries (#226149)",
-    "fix(codex): keep other chats running when a handoff times out",
-    "fix: show expired model sign-ins in status (#225974)",
-    "fix: show the last fallback reply model in status (#225979)",
-    "fix: hide expected dependency warning on healthy npm installs (#225361)",
-    "perf(state): use the shared WAL checkpoint threshold for lease heartbeats (#226128)",
-    "test(ai): trim unused fixture fields (#226142)",
-    "fix(cli): warn about broad BusyBox and Toybox approval rules (#225628)",
-    "fix(agents): keep stale tool schemas out of fallback compaction (#226137)",
-    "test(tts): simplify contract fixtures (#226148)",
-    "fix(compaction): keep delayed results with their tool calls (#225873)",
-    "fix(embeddings): project wire model identity for cold index reads (#226015)",
-    "docs: fold auth credential semantics into its canonical pages (#224925)",
-    "fix(sessions): keep compacted context reads bounded after unrelated writes (#222098)",
-    "fix: let Telegram approvals work when a disabled bot account has an unresolved secret (#203980)",
-    "fix(mcp): revoke MCP App sandbox relay when the inner frame navigates away from the App document (#223459)",
-    "fix(sessions): confirm completed transcript scans within the search deadline (#226115)",
-    "fix(ollama): retain native model context and options through setup (#226114)",
-    "fix(release): run frozen gateway long-context proof in the OpenAI profile (#226134)",
-    "fix(cli): show approval input remedies on stderr in JSON mode (#223871)",
-    "fix: let disk cleanup reclaim old cron history (#226047)",
-    "docs(providers): shorten OpenAI-compatible provider pages (batch 1) (#224731)",
-    "test(reply): trim redundant delivery fixtures (#226133)",
-    "fix(openrouter): resolve short DeepSeek V4 aliases before profile selection (#226104)"
+    "fix: remove unused Gateway code blocking CI (#227269)",
+    "perf(sessions): skip unused parent maps when resolving compaction boundaries (#227106)",
+    "fix(gateway): reset an expired session even when its last run failed or was killed (#227153)",
+    "fix(worktrees): defer scratch scans during Btrfs metadata pressure (#227231)",
+    "fix(ci): preserve source provenance in remote test captures (#227188)",
+    "perf(agents): skip unused transcript presence reads (#227259)",
+    "refactor(docs-i18n): share acceptance and rejection checks across document validation tests (#227263)",
+    "chore(ci): add a hosted Control UI worker pilot (#227251)",
+    "fix(knowledge): recover an interrupted edit after a device number change (#227227)",
+    "fix(knowledge): show longer claim titles when the index has room (#227252)",
+    "chore(test): remove unused catalog fixture default (#227245)",
+    "fix(process): recheck session idleness and deadline before reclaim (#227122)",
+    "fix(doctor): read provider policies in the cache that prepared them (#227237)",
+    "fix(db): identify slow statements during session archive reads (#227222)",
+    "refactor(docs-i18n): share chunk translation fixtures and error checks (#227243)",
+    "improve(agents): break down run-start history waits (#227236)",
+    "chore(perf): retire completed developer comparisons (#227212)",
+    "improve(ui): reuse session keys when checking queued Activity recaps (#227158)",
+    "improve(ui): skip hidden worker sessions when loading older chats (#215876)",
+    "chore(test): remove redundant app reason length assertion (#227228)",
+    "fix(gateway): wait for agent database preparation before BOOT.md (#216975)",
+    "perf(exec): limit Git pack mappings for shared revision reads (#227174)",
+    "refactor(tests): reuse tool construction plans across agent, cron and Gateway fixtures (#227223)",
+    "fix(codex): pace hook relay writes from registration and confirmed expiry (#227202)",
+    "feat(models): recognize NemoChonk Nano and Flash across providers",
+    "fix(qa): keep regional gap checks aligned with declared coverage (#227102)",
+    "fix(macos): let the app update a paused Gateway without a host-owned-install error (#227129)",
+    "fix: make sidebar and panel drags do less work with long chats (#215609)",
+    "feat: let one trusted agent message its workers as you (#223843)",
+    "fix(chat): clear progress when a check finishes without a reply",
+    "chore(test): remove redundant message identity assertions (#227213)",
+    "fix(scripts): keep a verified install when the keyed tooling is stale (#227209)",
+    "improve(ui): defer multi-page loading until a child list needs it (#221878)",
+    "fix(test): expect rate-limit deadline in MCP probe (#227205)",
+    "fix: keep the Gateway responsive during sandbox reservations (#227193)",
+    "fix(test): await preview readiness before cold Send (#227194)",
+    "fix(crabbox): stop stale staging checks when the Git object directory changes (#227148)",
+    "fix(gateway): keep SQLite snapshot cleanup from pausing Linux gateways (#227177)",
+    "fix(test): let transcript fixture own database cleanup (#227186)",
+    "fix(gateway): answer 503 when a tool's plugin is replaced mid-request (#227181)",
+    "fix: show the context handoff divider while the new model's first turn runs (#227117)",
+    "fix(scripts): reuse shared PR tooling per dependency set (#227176)",
+    "feat(gateway): let session lists skip workers without losing ordinary chats (#221873)",
+    "perf(exec): pace filtered fetches and date-sorted Git refs in shared clones (#227108)",
+    "perf(audit): prune execution decision facts once per worker batch (#227159)",
+    "improve(agents): prepare turn instructions while history loads (#227167)",
+    "refactor(tests): share maintenance locks and SQLite fixtures in state upgrade tests (#227152)",
+    "chore(test): remove unused web-fetch environment override (#227172)",
+    "fix: keep host applications from restarting when OpenClaw finds a patched Node (#226473)",
+    "fix(sqlite): keep optional cache tuning from blocking reads (#227168)"
   ],
   "feature_items": [
-    "feat: let group chats show model fallback notices (#225977)",
-    "feat(gateway): report work composition in stall warnings (#226116)",
-    "feat(computer): batch clicks and text entry with a fresh view between fields (#225425)",
-    "feat(cron): use the same admitted tools for conditions and scheduled runs (#218990)",
-    "feat: let an agent post in another chat and have that chat's session answer (#221755)",
-    "feat(ci): trust maintainer patch removals and first-party releases (#225650)",
-    "feat(google): support Gemini Live 1 in Talk and gateway voice sessions (#225689)",
-    "feat(google): list Nano Banana 3 and support Lyria 4 music generation (#225678)",
-    "feat: add a note when approving or denying a command (#225450)",
-    "feat(google): support Gemini Decision 2 for typed evaluations (#225311)",
-    "feat: show which HTTP headers to fill in when importing a template (#219514)",
-    "feat(agents): carry admitted grants into tool execution and remote workers (#218988)",
-    "feat(mistral): let users select Voxtral Realtime 3 for dictation (#222730)",
-    "feat(config): make context handoff byte and window-share caps configurable (#225509)",
-    "feat(knowledge): schedule weekly consolidation by default (#224448)",
-    "feat(memory): switch to Knowledge and import memories for every agent (#223912)",
-    "improve: stop building a new worktree template every time main moves (#225431)",
-    "feat(anthropic): bind embedded Mythos 5 reasoning to its model profile (#225338)",
-    "feat: tell admins when invited guests lose Code Mode and offer QuickJS (#222310)",
-    "feat(agents): honor literal tool grants in Codex and Copilot (#218987)",
-    "feat(anthropic): bind medium reasoning for embedded Fable 5 and 5.1 (#225287)",
-    "feat: show outstanding agent cleanup and transcript release waits in Prometheus (#225279)",
-    "feat(agents): match literal tool names when selecting a catalog (#218986)",
-    "feat: show pending agent run cleanup and registry counts in Prometheus (#225212)",
-    "feat: keep an agent’s original instructions and scripts in Create template (#218762)",
-    "feat: suggest scripts or better instructions for automations from their runs (#224876)",
-    "feat: let session participants use Code Mode under the QuickJS executor (#218453)",
-    "feat(plugins): discover static recipes from enabled manifests (#218718)",
-    "feat(lmstudio): read total parameter estimates during discovery (#225110)"
+    "On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18-beta.1]",
+    "Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18-beta.1]",
+    "Google adds Lyria 4 music generation, lists Nano Banana 3, and supports Gemini Decision 2 for typed evaluations. (#225678) (#225311) Related #225651, #225294 Thanks @vincentkoc. [v2026.12.18-beta.1]",
+    "Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @RomneyDa and @Patrick-Erichsen. [v2026.12.15]",
+    "Models: use GPT-6.3 Astra and Persistent reasoning in Codex and OpenClaw. ClawRouter offers Persistent reasoning on routes that support 24-hour retention. (#218671) (#224167) Thanks @VACInc and @hannesrudolph. [v2026.12.15]",
+    "Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15]",
+    "feat(models): recognize NemoChonk Nano and Flash across providers",
+    "feat: let one trusted agent message its workers as you (#223843)",
+    "feat(gateway): let session lists skip workers without losing ordinary chats (#221873)",
+    "improve(ui): skip redundant revision checks for new Activity recaps (#227118)",
+    "feat: create a person without external sign-in (#226572)",
+    "feat(agents): hint background: true during pending auto-update restarts (#226874)",
+    "feat(agents): compact embedded context for small models (#225070)",
+    "feat: play video previews on published session links (#226949)",
+    "feat(meta): profile embedded reasoning for max-capable Muse models (#226925)",
+    "feat(ci): compare captured test dependency graphs (#226903)",
+    "feat(meta): profile embedded Spark reasoning defaults (#226897)",
+    "feat: transcribe voice notes and live speech with Gemini's speech-to-text models (#211517)",
+    "feat: show Gemini tool activity sooner on the Google AI Ultra plan (#226718)",
+    "feat(discord): let maintainers DM a bot through their linked Team profile",
+    "feat(knowledge): share person-scoped project knowledge between agents (#189822)",
+    "feat: let Control UI dictation send original audio with an unedited transcript (#225418)",
+    "feat(browser): mute agent-opened tabs and add per-tab sound controls (#226310)",
+    "feat(agents): scale default context handoff cap dynamically by destination model window (#226014)",
+    "improve(ui): skip Activity footer lookups when Running adds no sessions (#226425)",
+    "feat: drag an existing chat under another chat or back out (#225712)",
+    "feat: show plugin install steps in chat (#226331)",
+    "feat(agents): show waits in slow run preparation logs (#226252)",
+    "improve(ui): skip rebuilding Activity identities when Running adds no rows (#226240)",
+    "feat: measure runtime performance in QA Lab (#226067)"
   ],
   "fix_items": [
-    "fix: honor parent cgroup limits when sizing Gateway services (#225378)",
-    "fix: reuse the compiled fixture in subprocess tests (#226160)",
-    "perf(sessions): skip unused sharing copies during entry publication (#226176)",
-    "fix: explain timeout stage and duration in failure details (#225527)",
-    "fix(ci): recognize generated sandbox relay source (#226181)",
-    "fix: distinguish connection failures from request timeouts (#225531)",
-    "fix: give fresh model requests their full idle window (#225526)",
-    "fix(status): retain measured cache coverage across session reads (#226167)",
-    "fix: use the saved voice model for Talk replies (#226158)",
-    "fix: count archived sessions once in Usage (#223741)",
-    "fix(reply): calculate cache hits from measured input across retries (#226150)",
-    "fix: recognize local auth markers after partial UI builds (#226125)",
-    "perf(audit): skip the temporary list for one decision eviction (#226164)",
-    "fix(sessions): keep warm model-context entries in current-path order (#217749)",
-    "fix: skip unchanged conversations on scheduled Knowledge imports (#223880)",
-    "fix: explain how to finish an interrupted update (#226106)",
-    "fix(agents): let sessions read back large tool output (#226141)",
-    "fix(acpx): preserve unmeasured cache input across retries (#226149)",
-    "fix(codex): keep other chats running when a handoff times out",
-    "fix: show expired model sign-ins in status (#225974)",
-    "fix: show the last fallback reply model in status (#225979)",
-    "fix: hide expected dependency warning on healthy npm installs (#225361)",
-    "perf(state): use the shared WAL checkpoint threshold for lease heartbeats (#226128)",
-    "fix(cli): warn about broad BusyBox and Toybox approval rules (#225628)",
-    "fix(agents): keep stale tool schemas out of fallback compaction (#226137)",
-    "fix(compaction): keep delayed results with their tool calls (#225873)",
-    "fix(embeddings): project wire model identity for cold index reads (#226015)",
-    "fix(sessions): keep compacted context reads bounded after unrelated writes (#222098)",
-    "fix: let Telegram approvals work when a disabled bot account has an unresolved secret (#203980)",
-    "fix(mcp): revoke MCP App sandbox relay when the inner frame navigates away from the App document (#223459)"
+    "Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15]",
+    "fix: remove unused Gateway code blocking CI (#227269)",
+    "perf(sessions): skip unused parent maps when resolving compaction boundaries (#227106)",
+    "fix(gateway): reset an expired session even when its last run failed or was killed (#227153)",
+    "fix(worktrees): defer scratch scans during Btrfs metadata pressure (#227231)",
+    "fix(ci): preserve source provenance in remote test captures (#227188)",
+    "perf(agents): skip unused transcript presence reads (#227259)",
+    "fix(knowledge): recover an interrupted edit after a device number change (#227227)",
+    "fix(knowledge): show longer claim titles when the index has room (#227252)",
+    "fix(process): recheck session idleness and deadline before reclaim (#227122)",
+    "fix(doctor): read provider policies in the cache that prepared them (#227237)",
+    "fix(db): identify slow statements during session archive reads (#227222)",
+    "fix(gateway): wait for agent database preparation before BOOT.md (#216975)",
+    "perf(exec): limit Git pack mappings for shared revision reads (#227174)",
+    "fix(codex): pace hook relay writes from registration and confirmed expiry (#227202)",
+    "fix(qa): keep regional gap checks aligned with declared coverage (#227102)",
+    "fix(macos): let the app update a paused Gateway without a host-owned-install error (#227129)",
+    "fix: make sidebar and panel drags do less work with long chats (#215609)",
+    "fix(chat): clear progress when a check finishes without a reply",
+    "fix(scripts): keep a verified install when the keyed tooling is stale (#227209)",
+    "fix(test): expect rate-limit deadline in MCP probe (#227205)",
+    "fix: keep the Gateway responsive during sandbox reservations (#227193)",
+    "fix(test): await preview readiness before cold Send (#227194)",
+    "fix(crabbox): stop stale staging checks when the Git object directory changes (#227148)",
+    "fix(gateway): keep SQLite snapshot cleanup from pausing Linux gateways (#227177)",
+    "fix(test): let transcript fixture own database cleanup (#227186)",
+    "fix(gateway): answer 503 when a tool's plugin is replaced mid-request (#227181)",
+    "fix: show the context handoff divider while the new model's first turn runs (#227117)",
+    "fix(scripts): reuse shared PR tooling per dependency set (#227176)",
+    "perf(exec): pace filtered fetches and date-sorted Git refs in shared clones (#227108)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 132
+      "count": 114
     },
     {
       "scope": "agents",
-      "count": 91
+      "count": 43
     },
     {
       "scope": "gateway",
-      "count": 37
-    },
-    {
-      "scope": "improve",
-      "count": 35
-    },
-    {
-      "scope": "release",
-      "count": 34
+      "count": 40
     },
     {
       "scope": "ci",
-      "count": 33
-    },
-    {
-      "scope": "ui",
-      "count": 25
-    },
-    {
-      "scope": "test",
-      "count": 24
+      "count": 31
     },
     {
       "scope": "sessions",
+      "count": 30
+    },
+    {
+      "scope": "test",
+      "count": 28
+    },
+    {
+      "scope": "refactor",
+      "count": 24
+    },
+    {
+      "scope": "improve(ui)",
+      "count": 22
+    },
+    {
+      "scope": "ui",
       "count": 21
     },
     {
-      "scope": "codex",
-      "count": 17
+      "scope": "tests",
+      "count": 19
     },
     {
-      "scope": "infra",
-      "count": 14
-    },
-    {
-      "scope": "doctor",
-      "count": 13
+      "scope": "worktrees",
+      "count": 18
     },
     {
       "scope": "docs",
-      "count": 12
+      "count": 14
     },
     {
-      "scope": "memory",
-      "count": 12
+      "scope": "exec",
+      "count": 10
+    },
+    {
+      "scope": "feat",
+      "count": 10
     },
     {
       "scope": "update",
-      "count": 12
+      "count": 10
     }
   ]
 }
