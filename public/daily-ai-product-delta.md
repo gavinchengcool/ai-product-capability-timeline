@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-19T00:58:55+08:00
-- Requested window: 2026-12-18 to 2026-12-19
+- Generated at: 2026-12-21T00:24:11+08:00
+- Requested window: 2026-12-20 to 2026-12-21
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-18 to 2026-12-19
-- Generated at: 2026-12-19T00:58:36.247592+08:00
-- 窗口: 2026-12-18 至 2026-12-19
-- GitHub 增量: 696 commits / 2 releases
-- 最近 push: 2026-12-18
+- Window: 2026-12-20 to 2026-12-21
+- Generated at: 2026-12-21T00:23:55.642068+08:00
+- 窗口: 2026-12-20 至 2026-12-21
+- GitHub 增量: 352 commits / 0 releases
+- 最近 push: 2026-12-20
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18-beta.1]
-  - Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18-beta.1]
-  - Google adds Lyria 4 music generation, lists Nano Banana 3, and supports Gemini Decision 2 for typed evaluations. (#225678) (#225311) Related #225651, #225294 Thanks @vincentkoc. [v2026.12.18-beta.1]
-  - Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @RomneyDa and @Patrick-Erichsen. [v2026.12.15]
-  - Models: use GPT-6.3 Astra and Persistent reasoning in Codex and OpenClaw. ClawRouter offers Persistent reasoning on routes that support 24-hour retention. (#218671) (#224167) Thanks @VACInc and @hannesrudolph. [v2026.12.15]
-  - Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15]
-  - feat(models): recognize NemoChonk Nano and Flash across providers
-  - feat: let one trusted agent message its workers as you (#223843)
+  - feat: let operators turn off paired nodes without stopping the Gateway (#228743)
+  - feat(talk): let Gemini Duplex see your camera in browser calls (#228777)
+  - feat(google): support caller-first audio with Gemini Live Duplex 1 (#228691)
+  - feat: let operators turn off Portals without stopping the Gateway (#228644)
+  - feat(google): evaluate audio, video and PDFs with Gemini Decision 2 (#228684)
+  - feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)
+  - feat(crabbox): support available-provider fallback, Fleet provider switcher, and session-mode UI controls (#228523)
+  - feat(ui): open a saved plugin page without overriding links or setup (#228446)
 - Fixes and constraints:
-  - Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15]
-  - fix: remove unused Gateway code blocking CI (#227269)
-  - perf(sessions): skip unused parent maps when resolving compaction boundaries (#227106)
-  - fix(gateway): reset an expired session even when its last run failed or was killed (#227153)
-  - fix(worktrees): defer scratch scans during Btrfs metadata pressure (#227231)
-  - fix(ci): preserve source provenance in remote test captures (#227188)
-  - perf(agents): skip unused transcript presence reads (#227259)
-  - fix(knowledge): recover an interrupted edit after a device number change (#227227)
+  - fix(qa): catch incomplete plugin installation sweeps (#228837)
+  - fix(tooling): catch hidden reload changes and conflicting video cues (#228834)
+  - fix(ui): catch stale wiki previews after switching context (#228832)
+  - fix(providers): catch buffering while a stream consumer pauses (#228828)
+  - fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)
+  - fix(gateway): catch Side chat and child startup regressions (#228824)
+  - fix(memory): catch overlapping writes after backfill failures (#228823)
+  - fix(automations): catch conflicting completion reports (#228813)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

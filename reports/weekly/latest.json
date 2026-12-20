@@ -1,211 +1,178 @@
 {
-  "generated_at": "2026-12-19T00:58:36.247592+08:00",
+  "generated_at": "2026-12-21T00:23:55.642068+08:00",
   "window": {
-    "start_local": "2026-12-18T00:58:36.247592+08:00",
-    "end_local": "2026-12-19T00:58:36.247592+08:00",
-    "start_utc": "2026-12-17T16:58:36Z",
-    "end_utc": "2026-12-18T16:58:36Z"
+    "start_local": "2026-12-20T00:23:55.642068+08:00",
+    "end_local": "2026-12-21T00:23:55.642068+08:00",
+    "start_utc": "2026-12-19T16:23:55Z",
+    "end_utc": "2026-12-20T16:23:55Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 396401,
-    "forks": 83251,
-    "open_issues": 10604,
-    "pushed_at": "2026-12-18T16:57:16Z"
+    "stars": 396525,
+    "forks": 83253,
+    "open_issues": 10659,
+    "pushed_at": "2026-12-20T16:20:37Z"
   },
-  "releases_in_window": [
-    {
-      "tag_name": "v2026.12.18-beta.1",
-      "published_at": "2026-12-18T07:57:16Z",
-      "name": "openclaw 2026.12.18-beta.1",
-      "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1"
-    },
-    {
-      "tag_name": "v2026.12.15",
-      "published_at": "2026-12-18T08:53:34Z",
-      "name": "openclaw 2026.12.15",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15"
-    }
-  ],
-  "commit_count": 696,
+  "releases_in_window": [],
+  "commit_count": 352,
   "commit_headlines": [
-    "fix: remove unused Gateway code blocking CI (#227269)",
-    "perf(sessions): skip unused parent maps when resolving compaction boundaries (#227106)",
-    "fix(gateway): reset an expired session even when its last run failed or was killed (#227153)",
-    "fix(worktrees): defer scratch scans during Btrfs metadata pressure (#227231)",
-    "fix(ci): preserve source provenance in remote test captures (#227188)",
-    "perf(agents): skip unused transcript presence reads (#227259)",
-    "refactor(docs-i18n): share acceptance and rejection checks across document validation tests (#227263)",
-    "chore(ci): add a hosted Control UI worker pilot (#227251)",
-    "fix(knowledge): recover an interrupted edit after a device number change (#227227)",
-    "fix(knowledge): show longer claim titles when the index has room (#227252)",
-    "chore(test): remove unused catalog fixture default (#227245)",
-    "fix(process): recheck session idleness and deadline before reclaim (#227122)",
-    "fix(doctor): read provider policies in the cache that prepared them (#227237)",
-    "fix(db): identify slow statements during session archive reads (#227222)",
-    "refactor(docs-i18n): share chunk translation fixtures and error checks (#227243)",
-    "improve(agents): break down run-start history waits (#227236)",
-    "chore(perf): retire completed developer comparisons (#227212)",
-    "improve(ui): reuse session keys when checking queued Activity recaps (#227158)",
-    "improve(ui): skip hidden worker sessions when loading older chats (#215876)",
-    "chore(test): remove redundant app reason length assertion (#227228)",
-    "fix(gateway): wait for agent database preparation before BOOT.md (#216975)",
-    "perf(exec): limit Git pack mappings for shared revision reads (#227174)",
-    "refactor(tests): reuse tool construction plans across agent, cron and Gateway fixtures (#227223)",
-    "fix(codex): pace hook relay writes from registration and confirmed expiry (#227202)",
-    "feat(models): recognize NemoChonk Nano and Flash across providers",
-    "fix(qa): keep regional gap checks aligned with declared coverage (#227102)",
-    "fix(macos): let the app update a paused Gateway without a host-owned-install error (#227129)",
-    "fix: make sidebar and panel drags do less work with long chats (#215609)",
-    "feat: let one trusted agent message its workers as you (#223843)",
-    "fix(chat): clear progress when a check finishes without a reply",
-    "chore(test): remove redundant message identity assertions (#227213)",
-    "fix(scripts): keep a verified install when the keyed tooling is stale (#227209)",
-    "improve(ui): defer multi-page loading until a child list needs it (#221878)",
-    "fix(test): expect rate-limit deadline in MCP probe (#227205)",
-    "fix: keep the Gateway responsive during sandbox reservations (#227193)",
-    "fix(test): await preview readiness before cold Send (#227194)",
-    "fix(crabbox): stop stale staging checks when the Git object directory changes (#227148)",
-    "fix(gateway): keep SQLite snapshot cleanup from pausing Linux gateways (#227177)",
-    "fix(test): let transcript fixture own database cleanup (#227186)",
-    "fix(gateway): answer 503 when a tool's plugin is replaced mid-request (#227181)",
-    "fix: show the context handoff divider while the new model's first turn runs (#227117)",
-    "fix(scripts): reuse shared PR tooling per dependency set (#227176)",
-    "feat(gateway): let session lists skip workers without losing ordinary chats (#221873)",
-    "perf(exec): pace filtered fetches and date-sorted Git refs in shared clones (#227108)",
-    "perf(audit): prune execution decision facts once per worker batch (#227159)",
-    "improve(agents): prepare turn instructions while history loads (#227167)",
-    "refactor(tests): share maintenance locks and SQLite fixtures in state upgrade tests (#227152)",
-    "chore(test): remove unused web-fetch environment override (#227172)",
-    "fix: keep host applications from restarting when OpenClaw finds a patched Node (#226473)",
-    "fix(sqlite): keep optional cache tuning from blocking reads (#227168)"
+    "docs(agents): require preserving prior effective behavior on persisted option changes (#228874)",
+    "improve(ui): share unread counts across the open sidebar menu and chip (#228883)",
+    "refactor(agents): share OpenRouter request capture in model route tests (#228880)",
+    "test(ui): install clock before gateway startup (#228878)",
+    "improve(ui): read the unread snapshot once per sidebar chip scan (#228865)",
+    "refactor: remove implied blocked-event assertion (#228868)",
+    "fix(qa): catch incomplete plugin installation sweeps (#228837)",
+    "fix(tooling): catch hidden reload changes and conflicting video cues (#228834)",
+    "fix(ui): catch stale wiki previews after switching context (#228832)",
+    "fix(providers): catch buffering while a stream consumer pauses (#228828)",
+    "fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)",
+    "fix(gateway): catch Side chat and child startup regressions (#228824)",
+    "fix(memory): catch overlapping writes after backfill failures (#228823)",
+    "fix(automations): catch conflicting completion reports (#228813)",
+    "refactor(ui): share foreground reply setup in chat reconnect tests (#228860)",
+    "fix: keep stopped screenshots in Claude CLI forks (#228843)",
+    "fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)",
+    "perf(worktrees): write indexed pack directly to skip index-pack on fresh local checkout (#228841)",
+    "improve: skip participant lookups when listing session statuses (#228833)",
+    "refactor: remove implied prompt byte-length assertion (#228857)",
+    "fix(ci): align excluded-medium Google expectations (#228856)",
+    "improve(ui): reuse sidebar agent lists for unread indicators (#228846)",
+    "test(google): expect low when medium is excluded (#228836)",
+    "refactor(gateway): share response checks across Gateway handler tests (#228829)",
+    "fix(cron): reject automation edits that remove tools their conditions need (#228811)",
+    "refactor: remove unused test fixture bookkeeping (#228822)",
+    "feat: let operators turn off paired nodes without stopping the Gateway (#228743)",
+    "improve(ui): skip the pin index on unpinned sidebar updates (#228819)",
+    "fix(ui): keep a reconnecting chat ahead of background work until its reply appears",
+    "fix(acpx): emit execution phases so typing starts during ACP harness turns (#228808)",
+    "perf(sessions): keep actor residency accounting and retained-window rebase checks out of the write hold (#228809)",
+    "fix(sessions): keep the row limit when cold cleanup resumes (#228803)",
+    "fix(google): restrict adaptive thinking to Gemini 2.5 models (#228797)",
+    "fix(test): preserve Google runtime exports in duplex fixtures (#228806)",
+    "refactor: simplify private test fixtures and release checks (#228805)",
+    "fix: show the actual duration used for Runway videos (#228766)",
+    "improve(ui): skip pin reconciliation when ordering unpinned sessions (#228799)",
+    "chore: add property-based tests for shared reply delivery (#216503)",
+    "refactor(chat): share plain-text message fixtures across Swift tests (#228789)",
+    "fix(devices): keep pending activity after a last-use write fails (#228798)",
+    "perf(sessions): bound sidebar transcript search to the newest matches (#228790)",
+    "fix: keep Linux Quick Chat side answers visible after Ctrl+Enter (#228514)",
+    "refactor: simplify redundant test checks (#228793)",
+    "feat(talk): let Gemini Duplex see your camera in browser calls (#228777)",
+    "improve(gateway): send smaller updates when a chat reconnects (#228536)",
+    "chore(test): retire browser panels before fixture teardown (#228754)",
+    "fix(ci): publish complete Crabbox fixture receipts (#228780)",
+    "fix: speed up Active Memory replies when no memories have triggers (#228555)",
+    "test: remove unused private fixture defaults (#228775)",
+    "refactor(tests): group consecutive checks for required and forbidden text (#228778)"
   ],
   "feature_items": [
-    "On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18-beta.1]",
-    "Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18-beta.1]",
-    "Google adds Lyria 4 music generation, lists Nano Banana 3, and supports Gemini Decision 2 for typed evaluations. (#225678) (#225311) Related #225651, #225294 Thanks @vincentkoc. [v2026.12.18-beta.1]",
-    "Getting started: return to your saved welcome chat after setup. On Mac, it can suggest plugins for apps you already use. (#222679) Thanks @RomneyDa and @Patrick-Erichsen. [v2026.12.15]",
-    "Models: use GPT-6.3 Astra and Persistent reasoning in Codex and OpenClaw. ClawRouter offers Persistent reasoning on routes that support 24-hour retention. (#218671) (#224167) Thanks @VACInc and @hannesrudolph. [v2026.12.15]",
-    "Voice: press your AirPods to mute Live Voice on iPhone. Android Talk adds audible status cues. (#218308) (#205623) Related #217963 Thanks @sudo-eugene, @vyctorbrzezowski, @davelutztx, @xena68, and @obviyus. [v2026.12.15]",
-    "feat(models): recognize NemoChonk Nano and Flash across providers",
-    "feat: let one trusted agent message its workers as you (#223843)",
-    "feat(gateway): let session lists skip workers without losing ordinary chats (#221873)",
-    "improve(ui): skip redundant revision checks for new Activity recaps (#227118)",
-    "feat: create a person without external sign-in (#226572)",
-    "feat(agents): hint background: true during pending auto-update restarts (#226874)",
-    "feat(agents): compact embedded context for small models (#225070)",
-    "feat: play video previews on published session links (#226949)",
-    "feat(meta): profile embedded reasoning for max-capable Muse models (#226925)",
-    "feat(ci): compare captured test dependency graphs (#226903)",
-    "feat(meta): profile embedded Spark reasoning defaults (#226897)",
-    "feat: transcribe voice notes and live speech with Gemini's speech-to-text models (#211517)",
-    "feat: show Gemini tool activity sooner on the Google AI Ultra plan (#226718)",
-    "feat(discord): let maintainers DM a bot through their linked Team profile",
-    "feat(knowledge): share person-scoped project knowledge between agents (#189822)",
-    "feat: let Control UI dictation send original audio with an unedited transcript (#225418)",
-    "feat(browser): mute agent-opened tabs and add per-tab sound controls (#226310)",
-    "feat(agents): scale default context handoff cap dynamically by destination model window (#226014)",
-    "improve(ui): skip Activity footer lookups when Running adds no sessions (#226425)",
-    "feat: drag an existing chat under another chat or back out (#225712)",
-    "feat: show plugin install steps in chat (#226331)",
-    "feat(agents): show waits in slow run preparation logs (#226252)",
-    "improve(ui): skip rebuilding Activity identities when Running adds no rows (#226240)",
-    "feat: measure runtime performance in QA Lab (#226067)"
+    "feat: let operators turn off paired nodes without stopping the Gateway (#228743)",
+    "feat(talk): let Gemini Duplex see your camera in browser calls (#228777)",
+    "feat(google): support caller-first audio with Gemini Live Duplex 1 (#228691)",
+    "feat: let operators turn off Portals without stopping the Gateway (#228644)",
+    "feat(google): evaluate audio, video and PDFs with Gemini Decision 2 (#228684)",
+    "feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)",
+    "feat(crabbox): support available-provider fallback, Fleet provider switcher, and session-mode UI controls (#228523)",
+    "feat(ui): open a saved plugin page without overriding links or setup (#228446)",
+    "feat(chat): send a recorded clip to an audio-capable model (#227004)",
+    "feat: accept /think persist as shorthand for /think persistent (#228334)",
+    "feat(gateway): let operators opt into OpenClaw ID v2 (#227612)",
+    "feat: invite members and connect tool nodes to an OpenClaw ID v2 claw (#226543)"
   ],
   "fix_items": [
-    "Security audit: `openclaw security audit --fix` now repairs nested open group policies and permissions on custom agent storage. (#217969) (#218037) Related #217940, #218003 Thanks @anmol0b and @jesse-merhi. [v2026.12.15]",
-    "fix: remove unused Gateway code blocking CI (#227269)",
-    "perf(sessions): skip unused parent maps when resolving compaction boundaries (#227106)",
-    "fix(gateway): reset an expired session even when its last run failed or was killed (#227153)",
-    "fix(worktrees): defer scratch scans during Btrfs metadata pressure (#227231)",
-    "fix(ci): preserve source provenance in remote test captures (#227188)",
-    "perf(agents): skip unused transcript presence reads (#227259)",
-    "fix(knowledge): recover an interrupted edit after a device number change (#227227)",
-    "fix(knowledge): show longer claim titles when the index has room (#227252)",
-    "fix(process): recheck session idleness and deadline before reclaim (#227122)",
-    "fix(doctor): read provider policies in the cache that prepared them (#227237)",
-    "fix(db): identify slow statements during session archive reads (#227222)",
-    "fix(gateway): wait for agent database preparation before BOOT.md (#216975)",
-    "perf(exec): limit Git pack mappings for shared revision reads (#227174)",
-    "fix(codex): pace hook relay writes from registration and confirmed expiry (#227202)",
-    "fix(qa): keep regional gap checks aligned with declared coverage (#227102)",
-    "fix(macos): let the app update a paused Gateway without a host-owned-install error (#227129)",
-    "fix: make sidebar and panel drags do less work with long chats (#215609)",
-    "fix(chat): clear progress when a check finishes without a reply",
-    "fix(scripts): keep a verified install when the keyed tooling is stale (#227209)",
-    "fix(test): expect rate-limit deadline in MCP probe (#227205)",
-    "fix: keep the Gateway responsive during sandbox reservations (#227193)",
-    "fix(test): await preview readiness before cold Send (#227194)",
-    "fix(crabbox): stop stale staging checks when the Git object directory changes (#227148)",
-    "fix(gateway): keep SQLite snapshot cleanup from pausing Linux gateways (#227177)",
-    "fix(test): let transcript fixture own database cleanup (#227186)",
-    "fix(gateway): answer 503 when a tool's plugin is replaced mid-request (#227181)",
-    "fix: show the context handoff divider while the new model's first turn runs (#227117)",
-    "fix(scripts): reuse shared PR tooling per dependency set (#227176)",
-    "perf(exec): pace filtered fetches and date-sorted Git refs in shared clones (#227108)"
+    "fix(qa): catch incomplete plugin installation sweeps (#228837)",
+    "fix(tooling): catch hidden reload changes and conflicting video cues (#228834)",
+    "fix(ui): catch stale wiki previews after switching context (#228832)",
+    "fix(providers): catch buffering while a stream consumer pauses (#228828)",
+    "fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)",
+    "fix(gateway): catch Side chat and child startup regressions (#228824)",
+    "fix(memory): catch overlapping writes after backfill failures (#228823)",
+    "fix(automations): catch conflicting completion reports (#228813)",
+    "fix: keep stopped screenshots in Claude CLI forks (#228843)",
+    "fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)",
+    "perf(worktrees): write indexed pack directly to skip index-pack on fresh local checkout (#228841)",
+    "fix(ci): align excluded-medium Google expectations (#228856)",
+    "fix(cron): reject automation edits that remove tools their conditions need (#228811)",
+    "fix(ui): keep a reconnecting chat ahead of background work until its reply appears",
+    "fix(acpx): emit execution phases so typing starts during ACP harness turns (#228808)",
+    "perf(sessions): keep actor residency accounting and retained-window rebase checks out of the write hold (#228809)",
+    "fix(sessions): keep the row limit when cold cleanup resumes (#228803)",
+    "fix(google): restrict adaptive thinking to Gemini 2.5 models (#228797)",
+    "fix(test): preserve Google runtime exports in duplex fixtures (#228806)",
+    "fix: show the actual duration used for Runway videos (#228766)",
+    "fix(devices): keep pending activity after a last-use write fails (#228798)",
+    "perf(sessions): bound sidebar transcript search to the newest matches (#228790)",
+    "fix: keep Linux Quick Chat side answers visible after Ctrl+Enter (#228514)",
+    "fix(ci): publish complete Crabbox fixture receipts (#228780)",
+    "fix: speed up Active Memory replies when no memories have triggers (#228555)",
+    "fix(update): keep scheduled Git campaign when upstream advances (#228765)",
+    "fix(cron): reject scripts that call built-in tools outside toolsAllow (#228738)",
+    "fix(sessions): archive and restore chats under external supervision",
+    "fix(runway): honor audio settings for Veo 3.1 videos (#228753)",
+    "fix(gateway): respond to Stop without waiting for MCP teardown (#228737)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 114
-    },
-    {
-      "scope": "agents",
-      "count": 43
-    },
-    {
-      "scope": "gateway",
-      "count": 40
-    },
-    {
-      "scope": "ci",
-      "count": 31
-    },
-    {
-      "scope": "sessions",
-      "count": 30
+      "count": 67
     },
     {
       "scope": "test",
-      "count": 28
-    },
-    {
-      "scope": "refactor",
-      "count": 24
+      "count": 55
     },
     {
       "scope": "improve(ui)",
-      "count": 22
+      "count": 27
     },
     {
-      "scope": "ui",
-      "count": 21
+      "scope": "ci",
+      "count": 24
     },
     {
-      "scope": "tests",
-      "count": 19
+      "scope": "gateway",
+      "count": 23
     },
     {
-      "scope": "worktrees",
-      "count": 18
+      "scope": "sessions",
+      "count": 17
     },
     {
-      "scope": "docs",
+      "scope": "improve",
       "count": 14
     },
     {
-      "scope": "exec",
+      "scope": "ui",
       "count": 10
     },
     {
-      "scope": "feat",
-      "count": 10
+      "scope": "google",
+      "count": 7
+    },
+    {
+      "scope": "crabbox",
+      "count": 7
+    },
+    {
+      "scope": "agents",
+      "count": 6
+    },
+    {
+      "scope": "trajectory",
+      "count": 6
+    },
+    {
+      "scope": "cron",
+      "count": 6
     },
     {
       "scope": "update",
-      "count": 10
+      "count": 6
+    },
+    {
+      "scope": "refactor",
+      "count": 5
     }
   ]
 }
