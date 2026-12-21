@@ -1,20 +1,25 @@
 {
-  "generated_at": "2026-12-21T00:23:55.642068+08:00",
+  "generated_at": "2026-12-22T04:29:21.809708+08:00",
   "repo": {
     "slug": "openclaw/openclaw",
     "created_at": "2025-11-24T10:16:47Z",
-    "pushed_at": "2026-12-20T16:20:37Z",
-    "stars": 396525,
-    "forks": 83253,
-    "open_issues": 10659,
+    "pushed_at": "2026-12-21T20:26:51Z",
+    "stars": 396574,
+    "forks": 83249,
+    "open_issues": 10781,
     "default_branch": "main"
   },
   "latest_stable_release": {
-    "tag_name": "v2026.12.16",
-    "published_at": "2026-12-19T08:42:08Z",
-    "name": "openclaw 2026.12.16"
+    "tag_name": "v2026.12.17",
+    "published_at": "2026-12-21T11:27:51Z",
+    "name": "openclaw 2026.12.17"
   },
   "recent_stable_releases": [
+    {
+      "tag_name": "v2026.12.17",
+      "published_at": "2026-12-21T11:27:51Z",
+      "name": "openclaw 2026.12.17"
+    },
     {
       "tag_name": "v2026.12.16",
       "published_at": "2026-12-19T08:42:08Z",
@@ -49,11 +54,6 @@
       "tag_name": "v2026.11.33",
       "published_at": "2026-12-14T04:02:51Z",
       "name": "openclaw 2026.11.33"
-    },
-    {
-      "tag_name": "v2026.12.10",
-      "published_at": "2026-12-12T03:48:37Z",
-      "name": "openclaw 2026.12.10"
     }
   ]
 }

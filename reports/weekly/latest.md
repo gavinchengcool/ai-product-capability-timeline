@@ -1,96 +1,95 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-21T00:23:55.642068+08:00
+生成时间：2026-12-22T04:29:21.809708+08:00
 
 ## Window
 
-- Start: 2026-12-20T00:23:55.642068+08:00
-- End: 2026-12-21T00:23:55.642068+08:00
+- Start: 2026-12-21T04:29:21.809708+08:00
+- End: 2026-12-22T04:29:21.809708+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 352
-- Releases in window: 0
-- Stable releases in window: 0
-- Beta releases in window: 0
-- Repo stars at scan time: 396525
-- Repo forks at scan time: 83253
+- Commits in window: 449
+- Releases in window: 2
+- Stable releases in window: 1
+- Beta releases in window: 1
+- Repo stars at scan time: 396574
+- Repo forks at scan time: 83249
 
 ## New Capability Signals
 
-- feat: let operators turn off paired nodes without stopping the Gateway (#228743)
-- feat(talk): let Gemini Duplex see your camera in browser calls (#228777)
-- feat(google): support caller-first audio with Gemini Live Duplex 1 (#228691)
-- feat: let operators turn off Portals without stopping the Gateway (#228644)
-- feat(google): evaluate audio, video and PDFs with Gemini Decision 2 (#228684)
-- feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)
-- feat(crabbox): support available-provider fallback, Fleet provider switcher, and session-mode UI controls (#228523)
-- feat(ui): open a saved plugin page without overriding links or setup (#228446)
-- feat(chat): send a recorded clip to an audio-capable model (#227004)
-- feat: accept /think persist as shorthand for /think persistent (#228334)
-- feat(gateway): let operators opt into OpenClaw ID v2 (#227612)
-- feat: invite members and connect tool nodes to an OpenClaw ID v2 claw (#226543)
+- Gemini Helium now supports streamed tool arguments on Google AI Ultra and keeps its thinking settings even with an older model catalog. (#227545) Thanks @VACInc. [v2026.12.18-beta.3]
+- feat(openclaw-id): human-readable v2 recovery codes and 1Password kit save (#229753)
+- feat(talk): support GPT-Live-1.2 camera input over WebRTC (#229693)
+- feat(agents): add TTL-price-aware warm cache-busting tool-result eviction (#229690)
+- feat(exec): condense and fold large noisy foreground output with spill recovery (#229402)
+- feat(ui): search llmman models in the Settings > Models pull card (#228473)
+- feat: set up or upgrade remote access from the Control UI without losing your address (#228982)
+- feat: upgrade OpenClaw ID remote access without changing the claw address (#228979)
+- feat(control-ui): record click-to-paint interaction timing to Prometheus (#228994)
+- feat: add the handover record that lets a claw keep its address when upgrading remote access (#228977)
 
 ## Important Fixes And Hardening
 
-- fix(qa): catch incomplete plugin installation sweeps (#228837)
-- fix(tooling): catch hidden reload changes and conflicting video cues (#228834)
-- fix(ui): catch stale wiki previews after switching context (#228832)
-- fix(providers): catch buffering while a stream consumer pauses (#228828)
-- fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)
-- fix(gateway): catch Side chat and child startup regressions (#228824)
-- fix(memory): catch overlapping writes after backfill failures (#228823)
-- fix(automations): catch conflicting completion reports (#228813)
-- fix: keep stopped screenshots in Claude CLI forks (#228843)
-- fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)
-- perf(worktrees): write indexed pack directly to skip index-pack on fresh local checkout (#228841)
-- fix(ci): align excluded-medium Google expectations (#228856)
-- fix(cron): reject automation edits that remove tools their conditions need (#228811)
-- fix(ui): keep a reconnecting chat ahead of background work until its reply appears
-- fix(acpx): emit execution phases so typing starts during ACP harness turns (#228808)
+- fix: offer another input when Talk cannot open the saved microphone (#229729)
+- fix(sessions): recheck worker capacity before retrying reads (#229792)
+- fix(android): stabilize Wear release reply checks (#229783)
+- fix: let owners approve a new OpenClaw ID device before it confirms the code (#229765)
+- fix(macos): leave the unused CUA driver SDK out of the app runtime (#229784)
+- fix: keep Talk on the iPhone or iPad where you started it (#229737)
+- fix: say when Discovery can't take an OpenClaw ID upgrade, and which setup step failed (#229752)
+- fix(plugins): finish packing when temporary files are inside a skill (#229770)
+- fix: use an installed patched Node for Windows CLI commands after updates (#229615)
+- fix(gateway): explain project registration when create_issue is refused
+- fix(tui): keep slash command completion helper private (#229777)
+- fix(mcp): respect shared cooldowns between tool catalog pages (#229769)
+- fix: let Talk on Watch start calls on the first-generation Apple Watch Ultra (#229716)
+- perf(gateway): skip duplicate lookups when selecting all session rows (#229762)
+- perf(gateway): bound live session row materialization (#229761)
 
 ## Releases This Week
 
-- No GitHub releases were published in this window.
+- `v2026.12.18-beta.3` | beta | 2026-12-21T08:31:10Z | openclaw 2026.12.18-beta.3
+- `v2026.12.17` | stable | 2026-12-21T11:27:51Z | openclaw 2026.12.17
 
 ## Most Active Change Scopes
 
-- `fix`: 67
-- `test`: 55
-- `improve(ui)`: 27
+- `fix`: 81
+- `gateway`: 35
+- `ui`: 35
 - `ci`: 24
-- `gateway`: 23
-- `sessions`: 17
-- `improve`: 14
-- `ui`: 10
-- `google`: 7
-- `crabbox`: 7
-- `agents`: 6
-- `trajectory`: 6
+- `agents`: 22
+- `test`: 19
+- `qa`: 17
+- `sessions`: 14
+- `subagents`: 13
+- `improve(ui)`: 10
+- `release`: 10
+- `improve`: 9
 
 ## Recent Commit Headlines
 
-- 2026-12-20T16:20:34Z | docs(agents): require preserving prior effective behavior on persisted option changes (#228874)
-- 2026-12-20T16:15:22Z | improve(ui): share unread counts across the open sidebar menu and chip (#228883)
-- 2026-12-20T16:07:57Z | refactor(agents): share OpenRouter request capture in model route tests (#228880)
-- 2026-12-20T16:03:46Z | test(ui): install clock before gateway startup (#228878)
-- 2026-12-20T15:46:34Z | improve(ui): read the unread snapshot once per sidebar chip scan (#228865)
-- 2026-12-20T15:40:23Z | refactor: remove implied blocked-event assertion (#228868)
-- 2026-12-20T15:39:11Z | fix(qa): catch incomplete plugin installation sweeps (#228837)
-- 2026-12-20T15:39:05Z | fix(tooling): catch hidden reload changes and conflicting video cues (#228834)
-- 2026-12-20T15:38:59Z | fix(ui): catch stale wiki previews after switching context (#228832)
-- 2026-12-20T15:38:53Z | fix(providers): catch buffering while a stream consumer pauses (#228828)
-- 2026-12-20T15:38:47Z | fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)
-- 2026-12-20T15:38:40Z | fix(gateway): catch Side chat and child startup regressions (#228824)
-- 2026-12-20T15:38:33Z | fix(memory): catch overlapping writes after backfill failures (#228823)
-- 2026-12-20T15:38:27Z | fix(automations): catch conflicting completion reports (#228813)
-- 2026-12-20T15:35:32Z | refactor(ui): share foreground reply setup in chat reconnect tests (#228860)
-- 2026-12-20T15:30:15Z | fix: keep stopped screenshots in Claude CLI forks (#228843)
-- 2026-12-20T15:26:07Z | fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)
-- 2026-12-20T15:23:05Z | perf(worktrees): write indexed pack directly to skip index-pack on fresh local checkout (#228841)
-- 2026-12-20T15:21:01Z | improve: skip participant lookups when listing session statuses (#228833)
-- 2026-12-20T15:20:43Z | refactor: remove implied prompt byte-length assertion (#228857)
+- 2026-12-21T20:29:08Z | fix: offer another input when Talk cannot open the saved microphone (#229729)
+- 2026-12-21T20:26:46Z | fix(sessions): recheck worker capacity before retrying reads (#229792)
+- 2026-12-21T20:24:45Z | refactor(agents): keep subagent cleanup indexed by current run aliases (#229757)
+- 2026-12-21T20:22:45Z | fix(android): stabilize Wear release reply checks (#229783)
+- 2026-12-21T20:20:24Z | fix: let owners approve a new OpenClaw ID device before it confirms the code (#229765)
+- 2026-12-21T20:16:41Z | fix(macos): leave the unused CUA driver SDK out of the app runtime (#229784)
+- 2026-12-21T20:14:57Z | fix: keep Talk on the iPhone or iPad where you started it (#229737)
+- 2026-12-21T20:10:47Z | fix: say when Discovery can't take an OpenClaw ID upgrade, and which setup step failed (#229752)
+- 2026-12-21T20:07:35Z | feat(openclaw-id): human-readable v2 recovery codes and 1Password kit save (#229753)
+- 2026-12-21T20:03:37Z | fix(plugins): finish packing when temporary files are inside a skill (#229770)
+- 2026-12-21T20:02:28Z | fix: use an installed patched Node for Windows CLI commands after updates (#229615)
+- 2026-12-21T20:00:56Z | fix(gateway): explain project registration when create_issue is refused
+- 2026-12-21T19:59:29Z | fix(tui): keep slash command completion helper private (#229777)
+- 2026-12-21T19:57:37Z | feat(talk): support GPT-Live-1.2 camera input over WebRTC (#229693)
+- 2026-12-21T19:56:45Z | fix(mcp): respect shared cooldowns between tool catalog pages (#229769)
+- 2026-12-21T19:53:51Z | fix: let Talk on Watch start calls on the first-generation Apple Watch Ultra (#229716)
+- 2026-12-21T19:49:04Z | perf(gateway): skip duplicate lookups when selecting all session rows (#229762)
+- 2026-12-21T19:44:59Z | perf(gateway): bound live session row materialization (#229761)
+- 2026-12-21T19:42:58Z | improve: refresh sessions with thousands of subagents without rebuilding their child list (#229763)
+- 2026-12-21T19:39:19Z | fix: let chats resume normally after a progress update (#229759)
 
 ## Sources
 

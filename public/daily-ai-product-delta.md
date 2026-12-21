@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-21T00:24:11+08:00
-- Requested window: 2026-12-20 to 2026-12-21
+- Generated at: 2026-12-22T04:29:38+08:00
+- Requested window: 2026-12-21 to 2026-12-22
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-20 to 2026-12-21
-- Generated at: 2026-12-21T00:23:55.642068+08:00
-- 窗口: 2026-12-20 至 2026-12-21
-- GitHub 增量: 352 commits / 0 releases
-- 最近 push: 2026-12-20
+- Window: 2026-12-21 to 2026-12-22
+- Generated at: 2026-12-22T04:29:21.809708+08:00
+- 窗口: 2026-12-21 至 2026-12-22
+- GitHub 增量: 449 commits / 2 releases
+- 最近 push: 2026-12-21
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat: let operators turn off paired nodes without stopping the Gateway (#228743)
-  - feat(talk): let Gemini Duplex see your camera in browser calls (#228777)
-  - feat(google): support caller-first audio with Gemini Live Duplex 1 (#228691)
-  - feat: let operators turn off Portals without stopping the Gateway (#228644)
-  - feat(google): evaluate audio, video and PDFs with Gemini Decision 2 (#228684)
-  - feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)
-  - feat(crabbox): support available-provider fallback, Fleet provider switcher, and session-mode UI controls (#228523)
-  - feat(ui): open a saved plugin page without overriding links or setup (#228446)
+  - Gemini Helium now supports streamed tool arguments on Google AI Ultra and keeps its thinking settings even with an older model catalog. (#227545) Thanks @VACInc. [v2026.12.18-beta.3]
+  - feat(openclaw-id): human-readable v2 recovery codes and 1Password kit save (#229753)
+  - feat(talk): support GPT-Live-1.2 camera input over WebRTC (#229693)
+  - feat(agents): add TTL-price-aware warm cache-busting tool-result eviction (#229690)
+  - feat(exec): condense and fold large noisy foreground output with spill recovery (#229402)
+  - feat(ui): search llmman models in the Settings > Models pull card (#228473)
+  - feat: set up or upgrade remote access from the Control UI without losing your address (#228982)
+  - feat: upgrade OpenClaw ID remote access without changing the claw address (#228979)
 - Fixes and constraints:
-  - fix(qa): catch incomplete plugin installation sweeps (#228837)
-  - fix(tooling): catch hidden reload changes and conflicting video cues (#228834)
-  - fix(ui): catch stale wiki previews after switching context (#228832)
-  - fix(providers): catch buffering while a stream consumer pauses (#228828)
-  - fix(trajectory): catch duplicate writes after a lost SQL reply (#228826)
-  - fix(gateway): catch Side chat and child startup regressions (#228824)
-  - fix(memory): catch overlapping writes after backfill failures (#228823)
-  - fix(automations): catch conflicting completion reports (#228813)
+  - fix: offer another input when Talk cannot open the saved microphone (#229729)
+  - fix(sessions): recheck worker capacity before retrying reads (#229792)
+  - fix(android): stabilize Wear release reply checks (#229783)
+  - fix: let owners approve a new OpenClaw ID device before it confirms the code (#229765)
+  - fix(macos): leave the unused CUA driver SDK out of the app runtime (#229784)
+  - fix: keep Talk on the iPhone or iPad where you started it (#229737)
+  - fix: say when Discovery can't take an OpenClaw ID upgrade, and which setup step failed (#229752)
+  - fix(plugins): finish packing when temporary files are inside a skill (#229770)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
