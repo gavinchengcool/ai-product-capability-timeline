@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-23T02:24:07+08:00
-- Requested window: 2026-12-22 to 2026-12-23
+- Generated at: 2026-12-24T02:18:35+08:00
+- Requested window: 2026-12-23 to 2026-12-24
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-22 to 2026-12-23
-- Generated at: 2026-12-23T02:23:48.904529+08:00
-- 窗口: 2026-12-22 至 2026-12-23
-- GitHub 增量: 569 commits / 3 releases
-- 最近 push: 2026-12-22
+- Window: 2026-12-23 to 2026-12-24
+- Generated at: 2026-12-24T02:18:18.541106+08:00
+- 窗口: 2026-12-23 至 2026-12-24
+- GitHub 增量: 469 commits / 1 releases
+- 最近 push: 2026-12-23
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - New Anthropic API and Claude CLI setups use Opus 5.6, and `opus` and `sonnet` now select 5.6 with always-on thinking. Explicit versions and custom aliases stay unchanged. Opus 5.6 requires 30-day retention unless your organization qualifies for zero retention. To keep automatic Anthropic image and PDF requests on 5.5, pin `agents.defaults.imageModel` and `agents.defaults.pdfModel` separately. (#229816) (#230241) Thanks @VACInc and @RomneyDa. [v2026.12.18]
-  - On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18]
-  - Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18]
-  - **Plugin SDK:** Adds the typed ProviderAuthFailure export on provider-auth. Existing one-argument OAuth parsing is unchanged; the validated overload is private to bundled callers. Thanks @RomneyDa and @vincentkoc. [v2026.11.34]
-  - **Telegram and Slack:** Telegram reads inbound media limits live. The hosted Bot API cap is 20 MB, honoring lower configured values; custom Bot API servers retain a configurable 100 MB default. Outbound upload limits are unchanged. Slack now names the limit when a forwarded image is too large. (#219690) Thanks @obviyus. [v2026.11.34]
-  - feat: add GPT-6.2 Cyber to the OpenAI model catalog (#230555)
-  - feat(tui): steer or queue messages, commands, and shell lines while busy (#229803)
-  - feat: name link-only chats after the first reply (#228484)
+  - feat(ui): browse files from a plugin without losing your place (#230996)
+  - feat(ios): show picked people as chips in the composer and messages (#220285)
+  - feat: filter plugin discovery links by capability (#230954)
+  - feat: let your coordinator start workers in a project (#230914)
+  - feat: let your agent change Telegram privacy mode with your approval (#231321)
+  - feat: update an older device from New Session (#231263)
+  - feat: change Telegram privacy mode during channel setup (#231247)
+  - feat: filter sessions by device in the Control UI (#230645)
 - Fixes and constraints:
-  - fix: let the Gateway stop cleanly after memory search on Bun (#230606)
-  - fix(signal): preserve text style markers in incoming messages (#230612)
-  - fix: keep visible child chats active when archiving their parent (#230601)
-  - fix: keep completed Claude CLI answers from appearing twice in chat
-  - fix(ui): show the omitted history notice when a turn fails (#230604)
-  - fix(ci): update Mattermost read contract fixtures (#230608)
-  - fix(docker): prevent setup from hanging on the Gateway health probe (#230403)
-  - fix(onboard): fail setup when the requested Gateway service install fails (#230350)
+  - fix: show the end of long MCP server names beside their switches (#216755)
+  - fix: keep reasoning requests within the levels a provider accepts (#231343)
+  - fix: preserve reasoning preferences when switching models or accounts (#231334)
+  - fix: keep Memory status accurate after a restarted import (#231314)
+  - fix(test): read account shortcut badges in one browser step (#231458)
+  - fix: let Up Arrow recall messages while chat history refreshes
+  - fix(apple): keep the shared chat event decoder within the lint limit (#231439)
+  - fix(ci): keep the stale scan running after its own notice (#231452)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

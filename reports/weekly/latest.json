@@ -1,218 +1,190 @@
 {
-  "generated_at": "2026-12-23T02:23:48.904529+08:00",
+  "generated_at": "2026-12-24T02:18:18.541106+08:00",
   "window": {
-    "start_local": "2026-12-22T02:23:48.904529+08:00",
-    "end_local": "2026-12-23T02:23:48.904529+08:00",
-    "start_utc": "2026-12-21T18:23:48Z",
-    "end_utc": "2026-12-22T18:23:48Z"
+    "start_local": "2026-12-23T02:18:18.541106+08:00",
+    "end_local": "2026-12-24T02:18:18.541106+08:00",
+    "start_utc": "2026-12-22T18:18:18Z",
+    "end_utc": "2026-12-23T18:18:18Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 396621,
-    "forks": 83252,
-    "open_issues": 9891,
-    "pushed_at": "2026-12-22T18:22:39Z"
+    "stars": 396664,
+    "forks": 83275,
+    "open_issues": 9975,
+    "pushed_at": "2026-12-23T18:17:48Z"
   },
   "releases_in_window": [
     {
-      "tag_name": "v2026.12.21-beta.1",
-      "published_at": "2026-12-22T16:56:09Z",
-      "name": "openclaw 2026.12.21-beta.1",
+      "tag_name": "v2026.12.21-beta.2",
+      "published_at": "2026-12-23T14:11:07Z",
+      "name": "openclaw 2026.12.21-beta.2",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1"
-    },
-    {
-      "tag_name": "v2026.12.18",
-      "published_at": "2026-12-22T17:47:28Z",
-      "name": "openclaw 2026.12.18",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18"
-    },
-    {
-      "tag_name": "v2026.11.34",
-      "published_at": "2026-12-21T23:55:41Z",
-      "name": "openclaw 2026.11.34",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2"
     }
   ],
-  "commit_count": 569,
+  "commit_count": 469,
   "commit_headlines": [
-    "fix: let the Gateway stop cleanly after memory search on Bun (#230606)",
-    "fix(signal): preserve text style markers in incoming messages (#230612)",
-    "fix: keep visible child chats active when archiving their parent (#230601)",
-    "fix: keep completed Claude CLI answers from appearing twice in chat",
-    "fix(ui): show the omitted history notice when a turn fails (#230604)",
-    "fix(ci): update Mattermost read contract fixtures (#230608)",
-    "fix(docker): prevent setup from hanging on the Gateway health probe (#230403)",
-    "fix(onboard): fail setup when the requested Gateway service install fails (#230350)",
-    "fix(ui): recover silent Gateway connections after a backward clock step (#230595)",
-    "fix: say which config file has a syntax error and how to fix it (#230473)",
-    "Gateway: constrain GitHub publication to intended HTTPS destinations (#230188)",
-    "fix(ci): recognize cached PR lifetime consumers (#230596)",
-    "fix(models): stop showing rejected setup keys as connected (#230447)",
-    "fix: keep chats from hidden automation runs in place when opened (#230589)",
-    "fix(ios): renew rejected push registrations when the phone reconnects",
-    "fix: keep cold Gateway startup out of scheduled message test deadlines (#230575)",
-    "fix: keep the agent deletion test isolated during Gateway reloads (#230574)",
-    "fix: make the cron successor test independent of wall-clock timing (#230573)",
-    "fix(qa): find the forked child task after a runtime prompt update (#230566)",
-    "fix(ui): avoid false leak reports after disposing a chat transcript (#230565)",
-    "fix(ui): keep Slack mention checks within the history RPC deadline (#230564)",
-    "fix(ui): keep the chat history browser check stable on cold starts (#230563)",
-    "fix(cli): wait for managed Gateway maintenance during required status checks (#230562)",
-    "fix(browser): avoid loading Gateway diagnostics while starting the extension relay (#230561)",
-    "fix(release): keep fork validation links from blocking changelog verification (#230190)",
-    "Don't show a failed-reply banner when a silent background check is cancelled (#229287)",
-    "fix: restore PostgreSQL backups that record a minimum reader version (#226153)",
-    "test(ui): wait for account alerts to load before checking sidebar dismissal (#230554)",
-    "fix: log when a new runtime thread starts without older history (#230556)",
-    "fix: show only normal sessions in the Online open count (#230567)",
-    "improve: show the Skills overview immediately after clearing search or leaving a category",
-    "fix: show how to retry automated onboarding without losing your options (#230482)",
-    "fix(cli): keep setup and plugin recovery commands on the selected profile (#230508)",
-    "feat: add GPT-6.2 Cyber to the OpenAI model catalog (#230555)",
-    "fix: let one-shot agent runs exit after using the browser (#230558)",
-    "fix: keep Lobsterdex cards still as visits arrive (#230497)",
-    "fix(gateway-client): notice silent connections after the clock moves back (#230549)",
-    "fix(installer): show Windows users how to pick a published version when npm install fails (#230462)",
-    "fix(plugins): apply request policies to background model requests (#229298)",
-    "fix(ui): keep personal instruction edits when switching agents during a save (#230545)",
-    "fix(cli): reject unsupported update flags before status (#230502)",
-    "fix(worktrees): separate retired directory growth from cleanup stalls (#230535)",
-    "fix(gateway): say how to start the gateway when systemd is missing (#230476)",
-    "fix(backup): keep JSON progress off the error log level (#210174)",
-    "docs: refresh channel summaries in the index (#230542)",
-    "fix(knowledge): keep importing memories when Settings closes or OpenClaw restarts (#229497)",
-    "fix: stop Claude CLI progress notes from being sent with the answer in quiet channels (#230504)",
-    "fix: keep gateway probe recovery on the selected profile, container and port (#230475)",
-    "fix(providers): resolve saved profile bindings for provider usage (#188544)",
-    "fix: keep failed update checks out of the Inbox (#229266)"
+    "fix: show the end of long MCP server names beside their switches (#216755)",
+    "fix: keep reasoning requests within the levels a provider accepts (#231343)",
+    "fix: preserve reasoning preferences when switching models or accounts (#231334)",
+    "fix: keep Memory status accurate after a restarted import (#231314)",
+    "fix(test): read account shortcut badges in one browser step (#231458)",
+    "fix: let Up Arrow recall messages while chat history refreshes",
+    "fix(apple): keep the shared chat event decoder within the lint limit (#231439)",
+    "fix(ci): keep the stale scan running after its own notice (#231452)",
+    "fix: stop extended-stable updates from recommending an install that breaks the Gateway (#231261)",
+    "fix(android): keep memory recall helpers out of recent chats (#231319)",
+    "chore(i18n): refresh native locales (#231431)",
+    "fix: let Windows users run the commands shown in Telegram and Signal setup",
+    "fix: stop Docker setup claiming an unhealthy Gateway is running (#231318)",
+    "fix(ui): restore the close button to the corner of notifications (#231406)",
+    "test: align member role checks with worker cancellation (#231429)",
+    "fix: keep the mobile composer attachment test from failing on slow loads (#231422)",
+    "fix: show the end of long branch names in the New Session picker (#216964)",
+    "fix(ci): let the iOS build job finish on the hosted runner (#231405)",
+    "fix(test): keep the bounded runner fixture out of shared temp (#231420)",
+    "fix: restore dependency checks for HTTP keepalives (#231416)",
+    "fix: let plugins recognize the original chat in queued replies (#219229)",
+    "fix: show both ends of long source names in the Desktop chooser (#216920)",
+    "fix(test): keep compiled workers cached when Bun is installed (#231415)",
+    "fix: check stops and account names before changing a bot setting (#231409)",
+    "fix(ci): retry partial listings before stopping Security Review (#214364)",
+    "fix(sessions): stop long history reads from blocking other chats (#231407)",
+    "fix: continue a conversation after its workspace was removed (#230664)",
+    "fix: keep sandbox browsers working across overlapping turns (#231083)",
+    "fix: link to the update guide when an older device's update fails (#231408)",
+    "fix(test): stop Windows CI timing out while unpacking the worker archive (#231366)",
+    "fix(chat): remove Copy message text from failed replies (#231404)",
+    "fix(ios): give consecutive messages from another chat their own bubbles (#220272)",
+    "fix(agents): reject an unusable --workspace when adding an agent (#230642)",
+    "fix(ios): align notices above the composer with its edges (#231354)",
+    "improve: focused local tests skip fixture workers they don't use (#231368)",
+    "fix(gateway): keep interrupted browser replies in the conversation after restart (#231384)",
+    "fix: count running conversations without subagents in Online (#231063)",
+    "improve(ios): show turned-off skills with their turn-on action in the row (#220437)",
+    "fix(codex): show just one answer in saved chat after a plugin reload",
+    "fix(test): keep the glob admission fixture out of shared temp (#231373)",
+    "fix: name the update steps when a device refuses the Update button (#231369)",
+    "fix: run commands in an existing folder after the session folder is deleted (#231374)",
+    "fix: tell an agent its correction was sent but not read yet when the worker is busy (#231175)",
+    "fix: keep Control UI builds within the CSS budget (#231371)",
+    "fix(onboard): point to the saved sign-in retry when a model was not found (#231012)",
+    "fix(apple): show /btw answers and refusals in the iPhone and Mac chat (#231242)",
+    "feat(ui): browse files from a plugin without losing your place (#230996)",
+    "docs: tell new Discord users to install the plugin before setup",
+    "fix(gateway): tell the chat when a restart ends a request (#231324)",
+    "fix(knowledge): learn chat history in resumable scheduled batches (#230965)"
   ],
   "feature_items": [
-    "New Anthropic API and Claude CLI setups use Opus 5.6, and `opus` and `sonnet` now select 5.6 with always-on thinking. Explicit versions and custom aliases stay unchanged. Opus 5.6 requires 30-day retention unless your organization qualifies for zero retention. To keep automatic Anthropic image and PDF requests on 5.5, pin `agents.defaults.imageModel` and `agents.defaults.pdfModel` separately. (#229816) (#230241) Thanks @VACInc and @RomneyDa. [v2026.12.18]",
-    "On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18]",
-    "Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18]",
-    "**Plugin SDK:** Adds the typed ProviderAuthFailure export on provider-auth. Existing one-argument OAuth parsing is unchanged; the validated overload is private to bundled callers. Thanks @RomneyDa and @vincentkoc. [v2026.11.34]",
-    "**Telegram and Slack:** Telegram reads inbound media limits live. The hosted Bot API cap is 20 MB, honoring lower configured values; custom Bot API servers retain a configurable 100 MB default. Outbound upload limits are unchanged. Slack now names the limit when a forwarded image is too large. (#219690) Thanks @obviyus. [v2026.11.34]",
-    "feat: add GPT-6.2 Cyber to the OpenAI model catalog (#230555)",
-    "feat(tui): steer or queue messages, commands, and shell lines while busy (#229803)",
-    "feat: name link-only chats after the first reply (#228484)",
-    "feat(plugin-sdk): let composer plugins see when files are attached (#230346)",
-    "feat(providers): add omp pass (Stencil Cloud) provider (#229331)",
-    "feat: let agents page back through Matrix history with pageToken (#229304)",
-    "feat(kimi): add Kimi K3.2 Flash to Kimi Code (#230112)",
-    "feat: pause and resume a chat session’s automations with one click",
-    "feat: let agents prepare PRs for you to publish with your own GitHub account (#210138)",
-    "feat(android): open pending task desktops with explicit recheck controls (#211093)",
-    "feat(tui): support pasting and attaching images (#229832)",
-    "feat(ios): open task desktops with compact keyboard controls (#211092)",
-    "feat(apple): share task desktop question ownership in Chat UI (#211090)",
-    "feat: show user message counts in shared chat details (#229840)",
-    "feat: tell ClawHub where a plugin install started (#222686)",
-    "feat(android): share live camera video from Chat (#229710)",
-    "feat: support Claude Opus 5.6 and Sonnet 5.6",
-    "feat(ui): show task desktops only after the first visible frame (#211089)",
-    "feat(tui): add emoji shortcode autocomplete and inline replacement (#229795)",
-    "feat(gateway): admit exact task desktop handoffs and fresh rechecks (#211087)",
-    "feat: let remote gateways sign in to MCP servers that require OpenClaw's published client ID (#227957)",
-    "feat(ios): share the camera during a realtime Talk call (#229707)",
-    "feat(chat): retry once when a provider rate limit resets (#227121)",
-    "feat(openclaw-id): human-readable v2 recovery codes and 1Password kit save (#229753)",
-    "feat(talk): support GPT-Live-1.2 camera input over WebRTC (#229693)"
+    "feat(ui): browse files from a plugin without losing your place (#230996)",
+    "feat(ios): show picked people as chips in the composer and messages (#220285)",
+    "feat: filter plugin discovery links by capability (#230954)",
+    "feat: let your coordinator start workers in a project (#230914)",
+    "feat: let your agent change Telegram privacy mode with your approval (#231321)",
+    "feat: update an older device from New Session (#231263)",
+    "feat: change Telegram privacy mode during channel setup (#231247)",
+    "feat: filter sessions by device in the Control UI (#230645)",
+    "feat(plugins): link bundled plugins to their service website, privacy policy, and terms (#230969)",
+    "feat(macos): show where OpenClaw clicks without moving your pointer (#230654)",
+    "feat(plugins): let authors declare website, privacy, and terms links (#230904)",
+    "feat(ios): choose a model, effort and speed without leaving the chat draft (#209149)",
+    "feat(code-mode): scope session store per person (#225149)",
+    "feat: make a plugin you install from chat the default for the tools it serves (#230789)",
+    "feat: let each agent turn Tool Search on or off (#230727)",
+    "feat(voice-call): reuse a dedicated session for inbound realtime consults (#229278)"
   ],
   "fix_items": [
-    "fix: let the Gateway stop cleanly after memory search on Bun (#230606)",
-    "fix(signal): preserve text style markers in incoming messages (#230612)",
-    "fix: keep visible child chats active when archiving their parent (#230601)",
-    "fix: keep completed Claude CLI answers from appearing twice in chat",
-    "fix(ui): show the omitted history notice when a turn fails (#230604)",
-    "fix(ci): update Mattermost read contract fixtures (#230608)",
-    "fix(docker): prevent setup from hanging on the Gateway health probe (#230403)",
-    "fix(onboard): fail setup when the requested Gateway service install fails (#230350)",
-    "fix(ui): recover silent Gateway connections after a backward clock step (#230595)",
-    "fix: say which config file has a syntax error and how to fix it (#230473)",
-    "fix(ci): recognize cached PR lifetime consumers (#230596)",
-    "fix(models): stop showing rejected setup keys as connected (#230447)",
-    "fix: keep chats from hidden automation runs in place when opened (#230589)",
-    "fix(ios): renew rejected push registrations when the phone reconnects",
-    "fix: keep cold Gateway startup out of scheduled message test deadlines (#230575)",
-    "fix: keep the agent deletion test isolated during Gateway reloads (#230574)",
-    "fix: make the cron successor test independent of wall-clock timing (#230573)",
-    "fix(qa): find the forked child task after a runtime prompt update (#230566)",
-    "fix(ui): avoid false leak reports after disposing a chat transcript (#230565)",
-    "fix(ui): keep Slack mention checks within the history RPC deadline (#230564)",
-    "fix(ui): keep the chat history browser check stable on cold starts (#230563)",
-    "fix(cli): wait for managed Gateway maintenance during required status checks (#230562)",
-    "fix(browser): avoid loading Gateway diagnostics while starting the extension relay (#230561)",
-    "fix(release): keep fork validation links from blocking changelog verification (#230190)",
-    "fix: restore PostgreSQL backups that record a minimum reader version (#226153)",
-    "fix: log when a new runtime thread starts without older history (#230556)",
-    "fix: show only normal sessions in the Online open count (#230567)",
-    "fix: show how to retry automated onboarding without losing your options (#230482)",
-    "fix(cli): keep setup and plugin recovery commands on the selected profile (#230508)",
-    "fix: let one-shot agent runs exit after using the browser (#230558)"
+    "fix: show the end of long MCP server names beside their switches (#216755)",
+    "fix: keep reasoning requests within the levels a provider accepts (#231343)",
+    "fix: preserve reasoning preferences when switching models or accounts (#231334)",
+    "fix: keep Memory status accurate after a restarted import (#231314)",
+    "fix(test): read account shortcut badges in one browser step (#231458)",
+    "fix: let Up Arrow recall messages while chat history refreshes",
+    "fix(apple): keep the shared chat event decoder within the lint limit (#231439)",
+    "fix(ci): keep the stale scan running after its own notice (#231452)",
+    "fix: stop extended-stable updates from recommending an install that breaks the Gateway (#231261)",
+    "fix(android): keep memory recall helpers out of recent chats (#231319)",
+    "fix: let Windows users run the commands shown in Telegram and Signal setup",
+    "fix: stop Docker setup claiming an unhealthy Gateway is running (#231318)",
+    "fix(ui): restore the close button to the corner of notifications (#231406)",
+    "fix: keep the mobile composer attachment test from failing on slow loads (#231422)",
+    "fix: show the end of long branch names in the New Session picker (#216964)",
+    "fix(ci): let the iOS build job finish on the hosted runner (#231405)",
+    "fix(test): keep the bounded runner fixture out of shared temp (#231420)",
+    "fix: restore dependency checks for HTTP keepalives (#231416)",
+    "fix: let plugins recognize the original chat in queued replies (#219229)",
+    "fix: show both ends of long source names in the Desktop chooser (#216920)",
+    "fix(test): keep compiled workers cached when Bun is installed (#231415)",
+    "fix: check stops and account names before changing a bot setting (#231409)",
+    "fix(ci): retry partial listings before stopping Security Review (#214364)",
+    "fix(sessions): stop long history reads from blocking other chats (#231407)",
+    "fix: continue a conversation after its workspace was removed (#230664)",
+    "fix: keep sandbox browsers working across overlapping turns (#231083)",
+    "fix: link to the update guide when an older device's update fails (#231408)",
+    "fix(test): stop Windows CI timing out while unpacking the worker archive (#231366)",
+    "fix(chat): remove Copy message text from failed replies (#231404)",
+    "fix(ios): give consecutive messages from another chat their own bubbles (#220272)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 174
-    },
-    {
-      "scope": "ui",
-      "count": 38
-    },
-    {
-      "scope": "ci",
-      "count": 33
-    },
-    {
-      "scope": "gateway",
-      "count": 28
-    },
-    {
-      "scope": "improve",
-      "count": 24
+      "count": 180
     },
     {
       "scope": "test",
-      "count": 17
+      "count": 27
     },
     {
-      "scope": "docs",
-      "count": 16
+      "scope": "ui",
+      "count": 24
     },
     {
-      "scope": "cli",
+      "scope": "ci",
       "count": 15
     },
     {
-      "scope": "update",
-      "count": 13
+      "scope": "gateway",
+      "count": 14
     },
     {
-      "scope": "tui",
-      "count": 13
+      "scope": "docs",
+      "count": 14
     },
     {
       "scope": "agents",
-      "count": 13
+      "count": 12
     },
     {
-      "scope": "sessions",
-      "count": 11
+      "scope": "improve",
+      "count": 12
     },
     {
-      "scope": "feat",
+      "scope": "ios",
+      "count": 10
+    },
+    {
+      "scope": "cli",
+      "count": 10
+    },
+    {
+      "scope": "update",
       "count": 9
     },
     {
-      "scope": "onboard",
-      "count": 7
+      "scope": "feat",
+      "count": 8
     },
     {
-      "scope": "plugins",
+      "scope": "release",
+      "count": 8
+    },
+    {
+      "scope": "codex",
       "count": 6
+    },
+    {
+      "scope": "i18n",
+      "count": 5
     }
   ]
 }

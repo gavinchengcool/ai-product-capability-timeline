@@ -1,5 +1,5 @@
 window.OPENCLAW_ACTIVITY = {
-  "generatedAt": "2026-12-23T02:24:07.657754+08:00",
+  "generatedAt": "2026-12-24T02:18:35.420190+08:00",
   "repo": "openclaw/openclaw",
   "timezone": "Asia/Shanghai",
   "metricKey": "merged_prs",
@@ -1577,6 +1577,10 @@ window.OPENCLAW_ACTIVITY = {
     {
       "date": "2026-12-22",
       "merged_prs": 553
+    },
+    {
+      "date": "2026-12-23",
+      "merged_prs": 494
     }
   ],
   "maxMergedPrs": 1628,

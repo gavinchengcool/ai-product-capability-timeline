@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T02:24:07+08:00",
+  "generatedAt": "2026-12-24T02:18:35+08:00",
   "timezone": "Asia/Shanghai",
   "requestedWindow": {
-    "start_local": "2026-12-22T02:24:07+08:00",
-    "end_local": "2026-12-23T02:24:07+08:00"
+    "start_local": "2026-12-23T02:18:35+08:00",
+    "end_local": "2026-12-24T02:18:35+08:00"
   },
   "note": "OpenClaw is currently the only true daily 24-hour feed. The other five products still expose the latest official dated update window until their collectors are automated.",
   "summary": {
@@ -22,25 +22,25 @@
         "is_live_24h": true,
         "note": "True rolling 24-hour delta refreshed daily at 20:00 Asia/Shanghai."
       },
-      "generatedAt": "2026-12-23T02:23:48.904529+08:00",
+      "generatedAt": "2026-12-24T02:18:18.541106+08:00",
       "window": {
-        "start_local": "2026-12-22T02:23:48.904529+08:00",
-        "end_local": "2026-12-23T02:23:48.904529+08:00",
-        "start_utc": "2026-12-21T18:23:48Z",
-        "end_utc": "2026-12-22T18:23:48Z"
+        "start_local": "2026-12-23T02:18:18.541106+08:00",
+        "end_local": "2026-12-24T02:18:18.541106+08:00",
+        "start_utc": "2026-12-22T18:18:18Z",
+        "end_utc": "2026-12-23T18:18:18Z"
       },
       "meta": [
         {
           "label": "窗口",
-          "value": "2026-12-22 至 2026-12-23"
+          "value": "2026-12-23 至 2026-12-24"
         },
         {
           "label": "GitHub 增量",
-          "value": "569 commits / 3 releases"
+          "value": "469 commits / 1 releases"
         },
         {
           "label": "最近 push",
-          "value": "2026-12-22"
+          "value": "2026-12-23"
         },
         {
           "label": "来源",
@@ -52,80 +52,66 @@
         }
       ],
       "featureItems": [
-        "New Anthropic API and Claude CLI setups use Opus 5.6, and `opus` and `sonnet` now select 5.6 with always-on thinking. Explicit versions and custom aliases stay unchanged. Opus 5.6 requires 30-day retention unless your organization qualifies for zero retention. To keep automatic Anthropic image and PDF requests on 5.5, pin `agents.defaults.imageModel` and `agents.defaults.pdfModel` separately. (#229816) (#230241) Thanks @VACInc and @RomneyDa. [v2026.12.18]",
-        "On iPhone, quote selected text in a new or existing chat, expand widgets to full screen, and open individual Swarm workers or waiting subagents from the conversation. (#219949) (#220340) (#220265) (#220190) Related #219948, #220339, #219957, #220098 Thanks @vincentkoc and @vyctorbrzezowski. [v2026.12.18]",
-        "Talk and Gateway voice sessions support Gemini Live 1. Dictation can use Voxtral Realtime 3, and inbound Telnyx calls can use optional noise suppression. (#225689) (#222730) (#183266) Related #225680, #222717 Thanks @vincentkoc, @angristan, @vkang-us, and @daniel-lxs. [v2026.12.18]",
-        "**Plugin SDK:** Adds the typed ProviderAuthFailure export on provider-auth. Existing one-argument OAuth parsing is unchanged; the validated overload is private to bundled callers. Thanks @RomneyDa and @vincentkoc. [v2026.11.34]",
-        "**Telegram and Slack:** Telegram reads inbound media limits live. The hosted Bot API cap is 20 MB, honoring lower configured values; custom Bot API servers retain a configurable 100 MB default. Outbound upload limits are unchanged. Slack now names the limit when a forwarded image is too large. (#219690) Thanks @obviyus. [v2026.11.34]",
-        "feat: add GPT-6.2 Cyber to the OpenAI model catalog (#230555)",
-        "feat(tui): steer or queue messages, commands, and shell lines while busy (#229803)",
-        "feat: name link-only chats after the first reply (#228484)"
+        "feat(ui): browse files from a plugin without losing your place (#230996)",
+        "feat(ios): show picked people as chips in the composer and messages (#220285)",
+        "feat: filter plugin discovery links by capability (#230954)",
+        "feat: let your coordinator start workers in a project (#230914)",
+        "feat: let your agent change Telegram privacy mode with your approval (#231321)",
+        "feat: update an older device from New Session (#231263)",
+        "feat: change Telegram privacy mode during channel setup (#231247)",
+        "feat: filter sessions by device in the Control UI (#230645)"
       ],
       "fixItems": [
-        "fix: let the Gateway stop cleanly after memory search on Bun (#230606)",
-        "fix(signal): preserve text style markers in incoming messages (#230612)",
-        "fix: keep visible child chats active when archiving their parent (#230601)",
-        "fix: keep completed Claude CLI answers from appearing twice in chat",
-        "fix(ui): show the omitted history notice when a turn fails (#230604)",
-        "fix(ci): update Mattermost read contract fixtures (#230608)",
-        "fix(docker): prevent setup from hanging on the Gateway health probe (#230403)",
-        "fix(onboard): fail setup when the requested Gateway service install fails (#230350)"
+        "fix: show the end of long MCP server names beside their switches (#216755)",
+        "fix: keep reasoning requests within the levels a provider accepts (#231343)",
+        "fix: preserve reasoning preferences when switching models or accounts (#231334)",
+        "fix: keep Memory status accurate after a restarted import (#231314)",
+        "fix(test): read account shortcut badges in one browser step (#231458)",
+        "fix: let Up Arrow recall messages while chat history refreshes",
+        "fix(apple): keep the shared chat event decoder within the lint limit (#231439)",
+        "fix(ci): keep the stale scan running after its own notice (#231452)"
       ],
       "releases": [
         {
-          "tag_name": "v2026.12.21-beta.1",
-          "published_at": "2026-12-22T16:56:09Z",
-          "name": "openclaw 2026.12.21-beta.1",
+          "tag_name": "v2026.12.21-beta.2",
+          "published_at": "2026-12-23T14:11:07Z",
+          "name": "openclaw 2026.12.21-beta.2",
           "prerelease": true,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1"
-        },
-        {
-          "tag_name": "v2026.12.18",
-          "published_at": "2026-12-22T17:47:28Z",
-          "name": "openclaw 2026.12.18",
-          "prerelease": false,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18"
-        },
-        {
-          "tag_name": "v2026.11.34",
-          "published_at": "2026-12-21T23:55:41Z",
-          "name": "openclaw 2026.11.34",
-          "prerelease": false,
-          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34"
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2"
         }
       ],
       "topScopes": [
         {
           "scope": "fix",
-          "count": 174
-        },
-        {
-          "scope": "ui",
-          "count": 38
-        },
-        {
-          "scope": "ci",
-          "count": 33
-        },
-        {
-          "scope": "gateway",
-          "count": 28
-        },
-        {
-          "scope": "improve",
-          "count": 24
+          "count": 180
         },
         {
           "scope": "test",
-          "count": 17
+          "count": 27
+        },
+        {
+          "scope": "ui",
+          "count": 24
+        },
+        {
+          "scope": "ci",
+          "count": 15
+        },
+        {
+          "scope": "gateway",
+          "count": 14
         },
         {
           "scope": "docs",
-          "count": 16
+          "count": 14
         },
         {
-          "scope": "cli",
-          "count": 15
+          "scope": "agents",
+          "count": 12
+        },
+        {
+          "scope": "improve",
+          "count": 12
         }
       ],
       "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
