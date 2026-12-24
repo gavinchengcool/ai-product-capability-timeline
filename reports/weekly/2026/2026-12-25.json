@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-25T01:58:23.940742+08:00",
+  "window": {
+    "start_local": "2026-12-24T01:58:23.940742+08:00",
+    "end_local": "2026-12-25T01:58:23.940742+08:00",
+    "start_utc": "2026-12-23T17:58:23Z",
+    "end_utc": "2026-12-24T17:58:23Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396730,
+    "forks": 83281,
+    "open_issues": 9984,
+    "pushed_at": "2026-12-24T17:56:34Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.21-beta.3",
+      "published_at": "2026-12-24T09:58:30Z",
+      "name": "openclaw 2026.12.21-beta.3",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3"
+    },
+    {
+      "tag_name": "v2026.12.20",
+      "published_at": "2026-12-24T13:03:28Z",
+      "name": "openclaw 2026.12.20",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20"
+    },
+    {
+      "tag_name": "v2026.12.19",
+      "published_at": "2026-12-23T23:44:06Z",
+      "name": "openclaw 2026.12.19",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19"
+    }
+  ],
+  "commit_count": 410,
+  "commit_headlines": [
+    "feat(autoreview): run verified native skills in the sandbox (#232147)",
+    "fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)",
+    "fix(ui): distinguish missing core counts from zero on Systems (#232171)",
+    "fix(ui): respect disconnected accounts while a worker is running (#232170)",
+    "fix: stop a few stuck file reads from freezing every chat (#231613)",
+    "fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)",
+    "fix(agents): skip compacted history in keep-warm and ACP reads (#232160)",
+    "fix(status): flag unreadable restart state in diagnostics (#232155)",
+    "fix: let every running sub-agent continue after a Gateway restart (#232134)",
+    "fix(status): distinguish unknown gateway latency from zero (#232161)",
+    "fix: keep a device chat's files when the Gateway stops before they are saved (#232076)",
+    "fix(doctor): distinguish unreadable transcripts from empty ones (#232154)",
+    "fix: keep Telegram picker tests from competing for Gateway ports (#232055)",
+    "fix: keep the chat’s model choice and backups when tasks finish (#232119)",
+    "test: isolate the session wake monitor marker from punctuation (#232050)",
+    "chore(release): update appcast for 2026.12.20 (#232107)",
+    "fix(gateway): keep Discord updates and Teams approvals in their threads (#229159)",
+    "test(video): keep Qwen UNKNOWN checks independent of wall time (#231996)",
+    "fix: keep worker cache tests stable during workspace dependency changes (#231995)",
+    "test(gateway): await committed workspace notices across shrink and regrowth (#231994)",
+    "test(ui): wait for profile Reset to be actionable before checking auth refresh (#231993)",
+    "fix: keep worker deadlines accurate on stock Bun 1.4 (#231992)",
+    "fix: keep the Gateway answering while a release is published (#231360)",
+    "fix(cli): restore progress label width after terminal widening (#231202)",
+    "fix: show the outcome of parallel Claude CLI tool calls in chat history (#231646)",
+    "fix(cli): omit the none provider from keyword-only embedding listings (#231200)",
+    "perf(backup): bound SQLite source integrity reads (#232129)",
+    "fix: expect separate worker conflict notices in tests (#232136)",
+    "fix: let Codex pause for child tasks while another script is running (#232036)",
+    "fix: keep memory and context-engine plugin tools working when you switch models (#179145)",
+    "feat: send the run's trace context to HTTP MCP servers",
+    "fix(cli): keep cron recovery hints on the selected profile or container (#232128)",
+    "fix(tui): pick the workspace agent for unprefixed sessions (#230804)",
+    "fix(onboard): keep reset recovery commands on the selected profile (#231088)",
+    "fix: keep the current TUI agent when /agent names one that does not exist (#230840)",
+    "fix(cli): show the IPv6 nameserver on IPv6-only tailnets (#232089)",
+    "fix: let transcribed voice notes steer a running task (#218597)",
+    "fix(workboard): avoid scanning card history when opening a chat",
+    "fix(ai): run a tool call whose arguments start as null instead of failing the reply",
+    "docs(discord): correct the upstream decryptionFailureTolerance default to 36",
+    "fix: keep chats from failing after a restart when many subagent results are waiting (#232090)",
+    "fix: show the agent's reply and file once when a session on another device ends in a conflict (#231953)",
+    "fix(telegram): align typing keepalive with sendChatAction coalescing window (#231722)",
+    "fix: keep Linux nodes behind Cloudflare Access online after an update (#231913)",
+    "fix: pass launcher messages through the Node.js recovery (#232091)",
+    "fix: load long automation lists faster (#232068)",
+    "fix: let Stop interrupt a running command while chat sessions are loading",
+    "fix: let owners restart their automations after changing the Gateway token (#231989)",
+    "feat: let plugins continue the active OpenTelemetry trace",
+    "docs: clarify how to open links from chat widgets and embedded canvases (#232080)"
+  ],
+  "feature_items": [
+    "On mobile, you can choose a recovery model directly in the chat composer without starting a new message. (#231532) Thanks @Patrick-Erichsen. [v2026.12.21-beta.3]",
+    "feat(autoreview): run verified native skills in the sandbox (#232147)",
+    "feat: send the run's trace context to HTTP MCP servers",
+    "feat: let plugins continue the active OpenTelemetry trace",
+    "feat: let agents follow a shared AGENTS.md such as ~/.agents/AGENTS.md (#231889)",
+    "feat: connect your own account while setting up a Telegram bot (#231839)",
+    "feat: use OpenClaw ID v2 for new remote access setups (#231390)",
+    "feat(reef): send a held message when you approve it (#230933)",
+    "feat: open Side chat without copying the conversation until you send (#231496)",
+    "feat(knowledge): open and restore earlier versions of a page (#231471)",
+    "feat: show an install card instead of letting the agent install plugins and skills (#231503)",
+    "feat(minimax): add DeepSeek-Flash to Token Plan catalog (#221683)",
+    "feat(abliteration): add Arlen-1 and Large Flash v2 (#231675)",
+    "feat: choose where GitHub links open in the Control UI (#231541)",
+    "feat(google): add google-vertex ADC audio media-understanding provider (#229815)",
+    "feat(minimax): add MiniMax-M4 (#211479)",
+    "feat: let admins set up OpenClaw ID v2 through Tailscale or Cloudflare Access (#231518)",
+    "feat: filter the Plugins page from a button beside the settings gear (#231481)",
+    "feat: let plugins offer actions on individual assistant answers (#229819)",
+    "feat: use hosted web search on Anthropic Messages routes (#230825)"
+  ],
+  "fix_items": [
+    "fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)",
+    "fix(ui): distinguish missing core counts from zero on Systems (#232171)",
+    "fix(ui): respect disconnected accounts while a worker is running (#232170)",
+    "fix: stop a few stuck file reads from freezing every chat (#231613)",
+    "fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)",
+    "fix(agents): skip compacted history in keep-warm and ACP reads (#232160)",
+    "fix(status): flag unreadable restart state in diagnostics (#232155)",
+    "fix: let every running sub-agent continue after a Gateway restart (#232134)",
+    "fix(status): distinguish unknown gateway latency from zero (#232161)",
+    "fix: keep a device chat's files when the Gateway stops before they are saved (#232076)",
+    "fix(doctor): distinguish unreadable transcripts from empty ones (#232154)",
+    "fix: keep Telegram picker tests from competing for Gateway ports (#232055)",
+    "fix: keep the chat’s model choice and backups when tasks finish (#232119)",
+    "fix(gateway): keep Discord updates and Teams approvals in their threads (#229159)",
+    "fix: keep worker cache tests stable during workspace dependency changes (#231995)",
+    "fix: keep worker deadlines accurate on stock Bun 1.4 (#231992)",
+    "fix: keep the Gateway answering while a release is published (#231360)",
+    "fix(cli): restore progress label width after terminal widening (#231202)",
+    "fix: show the outcome of parallel Claude CLI tool calls in chat history (#231646)",
+    "fix(cli): omit the none provider from keyword-only embedding listings (#231200)",
+    "perf(backup): bound SQLite source integrity reads (#232129)",
+    "fix: expect separate worker conflict notices in tests (#232136)",
+    "fix: let Codex pause for child tasks while another script is running (#232036)",
+    "fix: keep memory and context-engine plugin tools working when you switch models (#179145)",
+    "fix(cli): keep cron recovery hints on the selected profile or container (#232128)",
+    "fix(tui): pick the workspace agent for unprefixed sessions (#230804)",
+    "fix(onboard): keep reset recovery commands on the selected profile (#231088)",
+    "fix: keep the current TUI agent when /agent names one that does not exist (#230840)",
+    "fix(cli): show the IPv6 nameserver on IPv6-only tailnets (#232089)",
+    "fix: let transcribed voice notes steer a running task (#218597)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 161
+    },
+    {
+      "scope": "docs",
+      "count": 27
+    },
+    {
+      "scope": "test",
+      "count": 23
+    },
+    {
+      "scope": "ui",
+      "count": 20
+    },
+    {
+      "scope": "gateway",
+      "count": 17
+    },
+    {
+      "scope": "cli",
+      "count": 12
+    },
+    {
+      "scope": "feat",
+      "count": 12
+    },
+    {
+      "scope": "ci",
+      "count": 10
+    },
+    {
+      "scope": "agents",
+      "count": 7
+    },
+    {
+      "scope": "update",
+      "count": 6
+    },
+    {
+      "scope": "channels",
+      "count": 5
+    },
+    {
+      "scope": "improve",
+      "count": 5
+    },
+    {
+      "scope": "sessions",
+      "count": 5
+    },
+    {
+      "scope": "release",
+      "count": 4
+    },
+    {
+      "scope": "onboard",
+      "count": 4
+    }
+  ]
+}

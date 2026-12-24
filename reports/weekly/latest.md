@@ -1,99 +1,101 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-24T02:18:18.541106+08:00
+生成时间：2026-12-25T01:58:23.940742+08:00
 
 ## Window
 
-- Start: 2026-12-23T02:18:18.541106+08:00
-- End: 2026-12-24T02:18:18.541106+08:00
+- Start: 2026-12-24T01:58:23.940742+08:00
+- End: 2026-12-25T01:58:23.940742+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 469
-- Releases in window: 1
-- Stable releases in window: 0
+- Commits in window: 410
+- Releases in window: 3
+- Stable releases in window: 2
 - Beta releases in window: 1
-- Repo stars at scan time: 396664
-- Repo forks at scan time: 83275
+- Repo stars at scan time: 396730
+- Repo forks at scan time: 83281
 
 ## New Capability Signals
 
-- feat(ui): browse files from a plugin without losing your place (#230996)
-- feat(ios): show picked people as chips in the composer and messages (#220285)
-- feat: filter plugin discovery links by capability (#230954)
-- feat: let your coordinator start workers in a project (#230914)
-- feat: let your agent change Telegram privacy mode with your approval (#231321)
-- feat: update an older device from New Session (#231263)
-- feat: change Telegram privacy mode during channel setup (#231247)
-- feat: filter sessions by device in the Control UI (#230645)
-- feat(plugins): link bundled plugins to their service website, privacy policy, and terms (#230969)
-- feat(macos): show where OpenClaw clicks without moving your pointer (#230654)
-- feat(plugins): let authors declare website, privacy, and terms links (#230904)
-- feat(ios): choose a model, effort and speed without leaving the chat draft (#209149)
-- feat(code-mode): scope session store per person (#225149)
-- feat: make a plugin you install from chat the default for the tools it serves (#230789)
-- feat: let each agent turn Tool Search on or off (#230727)
+- On mobile, you can choose a recovery model directly in the chat composer without starting a new message. (#231532) Thanks @Patrick-Erichsen. [v2026.12.21-beta.3]
+- feat(autoreview): run verified native skills in the sandbox (#232147)
+- feat: send the run's trace context to HTTP MCP servers
+- feat: let plugins continue the active OpenTelemetry trace
+- feat: let agents follow a shared AGENTS.md such as ~/.agents/AGENTS.md (#231889)
+- feat: connect your own account while setting up a Telegram bot (#231839)
+- feat: use OpenClaw ID v2 for new remote access setups (#231390)
+- feat(reef): send a held message when you approve it (#230933)
+- feat: open Side chat without copying the conversation until you send (#231496)
+- feat(knowledge): open and restore earlier versions of a page (#231471)
+- feat: show an install card instead of letting the agent install plugins and skills (#231503)
+- feat(minimax): add DeepSeek-Flash to Token Plan catalog (#221683)
+- feat(abliteration): add Arlen-1 and Large Flash v2 (#231675)
+- feat: choose where GitHub links open in the Control UI (#231541)
+- feat(google): add google-vertex ADC audio media-understanding provider (#229815)
 
 ## Important Fixes And Hardening
 
-- fix: show the end of long MCP server names beside their switches (#216755)
-- fix: keep reasoning requests within the levels a provider accepts (#231343)
-- fix: preserve reasoning preferences when switching models or accounts (#231334)
-- fix: keep Memory status accurate after a restarted import (#231314)
-- fix(test): read account shortcut badges in one browser step (#231458)
-- fix: let Up Arrow recall messages while chat history refreshes
-- fix(apple): keep the shared chat event decoder within the lint limit (#231439)
-- fix(ci): keep the stale scan running after its own notice (#231452)
-- fix: stop extended-stable updates from recommending an install that breaks the Gateway (#231261)
-- fix(android): keep memory recall helpers out of recent chats (#231319)
-- fix: let Windows users run the commands shown in Telegram and Signal setup
-- fix: stop Docker setup claiming an unhealthy Gateway is running (#231318)
-- fix(ui): restore the close button to the corner of notifications (#231406)
-- fix: keep the mobile composer attachment test from failing on slow loads (#231422)
-- fix: show the end of long branch names in the New Session picker (#216964)
+- fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)
+- fix(ui): distinguish missing core counts from zero on Systems (#232171)
+- fix(ui): respect disconnected accounts while a worker is running (#232170)
+- fix: stop a few stuck file reads from freezing every chat (#231613)
+- fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)
+- fix(agents): skip compacted history in keep-warm and ACP reads (#232160)
+- fix(status): flag unreadable restart state in diagnostics (#232155)
+- fix: let every running sub-agent continue after a Gateway restart (#232134)
+- fix(status): distinguish unknown gateway latency from zero (#232161)
+- fix: keep a device chat's files when the Gateway stops before they are saved (#232076)
+- fix(doctor): distinguish unreadable transcripts from empty ones (#232154)
+- fix: keep Telegram picker tests from competing for Gateway ports (#232055)
+- fix: keep the chat’s model choice and backups when tasks finish (#232119)
+- fix(gateway): keep Discord updates and Teams approvals in their threads (#229159)
+- fix: keep worker cache tests stable during workspace dependency changes (#231995)
 
 ## Releases This Week
 
-- `v2026.12.21-beta.2` | beta | 2026-12-23T14:11:07Z | openclaw 2026.12.21-beta.2
+- `v2026.12.21-beta.3` | beta | 2026-12-24T09:58:30Z | openclaw 2026.12.21-beta.3
+- `v2026.12.20` | stable | 2026-12-24T13:03:28Z | openclaw 2026.12.20
+- `v2026.12.19` | stable | 2026-12-23T23:44:06Z | openclaw 2026.12.19
 
 ## Most Active Change Scopes
 
-- `fix`: 180
-- `test`: 27
-- `ui`: 24
-- `ci`: 15
-- `gateway`: 14
-- `docs`: 14
-- `agents`: 12
-- `improve`: 12
-- `ios`: 10
-- `cli`: 10
-- `update`: 9
-- `feat`: 8
+- `fix`: 161
+- `docs`: 27
+- `test`: 23
+- `ui`: 20
+- `gateway`: 17
+- `cli`: 12
+- `feat`: 12
+- `ci`: 10
+- `agents`: 7
+- `update`: 6
+- `channels`: 5
+- `improve`: 5
 
 ## Recent Commit Headlines
 
-- 2026-12-23T18:14:58Z | fix: show the end of long MCP server names beside their switches (#216755)
-- 2026-12-23T18:10:04Z | fix: keep reasoning requests within the levels a provider accepts (#231343)
-- 2026-12-23T18:05:49Z | fix: preserve reasoning preferences when switching models or accounts (#231334)
-- 2026-12-23T18:04:03Z | fix: keep Memory status accurate after a restarted import (#231314)
-- 2026-12-23T18:02:10Z | fix(test): read account shortcut badges in one browser step (#231458)
-- 2026-12-23T17:59:39Z | fix: let Up Arrow recall messages while chat history refreshes
-- 2026-12-23T17:55:57Z | fix(apple): keep the shared chat event decoder within the lint limit (#231439)
-- 2026-12-23T17:54:58Z | fix(ci): keep the stale scan running after its own notice (#231452)
-- 2026-12-23T17:53:22Z | fix: stop extended-stable updates from recommending an install that breaks the Gateway (#231261)
-- 2026-12-23T17:50:36Z | fix(android): keep memory recall helpers out of recent chats (#231319)
-- 2026-12-23T17:50:01Z | chore(i18n): refresh native locales (#231431)
-- 2026-12-23T17:48:26Z | fix: let Windows users run the commands shown in Telegram and Signal setup
-- 2026-12-23T17:44:46Z | fix: stop Docker setup claiming an unhealthy Gateway is running (#231318)
-- 2026-12-23T17:43:35Z | fix(ui): restore the close button to the corner of notifications (#231406)
-- 2026-12-23T17:19:13Z | test: align member role checks with worker cancellation (#231429)
-- 2026-12-23T17:15:55Z | fix: keep the mobile composer attachment test from failing on slow loads (#231422)
-- 2026-12-23T17:14:51Z | fix: show the end of long branch names in the New Session picker (#216964)
-- 2026-12-23T17:13:36Z | fix(ci): let the iOS build job finish on the hosted runner (#231405)
-- 2026-12-23T17:11:24Z | fix(test): keep the bounded runner fixture out of shared temp (#231420)
-- 2026-12-23T17:03:18Z | fix: restore dependency checks for HTTP keepalives (#231416)
+- 2026-12-24T17:44:15Z | feat(autoreview): run verified native skills in the sandbox (#232147)
+- 2026-12-24T17:40:02Z | fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)
+- 2026-12-24T17:35:14Z | fix(ui): distinguish missing core counts from zero on Systems (#232171)
+- 2026-12-24T17:34:02Z | fix(ui): respect disconnected accounts while a worker is running (#232170)
+- 2026-12-24T17:30:42Z | fix: stop a few stuck file reads from freezing every chat (#231613)
+- 2026-12-24T17:10:08Z | fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)
+- 2026-12-24T17:09:21Z | fix(agents): skip compacted history in keep-warm and ACP reads (#232160)
+- 2026-12-24T17:07:39Z | fix(status): flag unreadable restart state in diagnostics (#232155)
+- 2026-12-24T17:06:28Z | fix: let every running sub-agent continue after a Gateway restart (#232134)
+- 2026-12-24T17:03:34Z | fix(status): distinguish unknown gateway latency from zero (#232161)
+- 2026-12-24T17:03:12Z | fix: keep a device chat's files when the Gateway stops before they are saved (#232076)
+- 2026-12-24T16:57:01Z | fix(doctor): distinguish unreadable transcripts from empty ones (#232154)
+- 2026-12-24T16:54:13Z | fix: keep Telegram picker tests from competing for Gateway ports (#232055)
+- 2026-12-24T16:53:29Z | fix: keep the chat’s model choice and backups when tasks finish (#232119)
+- 2026-12-24T16:53:18Z | test: isolate the session wake monitor marker from punctuation (#232050)
+- 2026-12-24T16:48:58Z | chore(release): update appcast for 2026.12.20 (#232107)
+- 2026-12-24T16:47:46Z | fix(gateway): keep Discord updates and Teams approvals in their threads (#229159)
+- 2026-12-24T16:46:29Z | test(video): keep Qwen UNKNOWN checks independent of wall time (#231996)
+- 2026-12-24T16:46:18Z | fix: keep worker cache tests stable during workspace dependency changes (#231995)
+- 2026-12-24T16:46:07Z | test(gateway): await committed workspace notices across shrink and regrowth (#231994)
 
 ## Sources
 

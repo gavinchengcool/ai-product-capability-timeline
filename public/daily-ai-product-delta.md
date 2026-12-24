@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-24T02:18:35+08:00
-- Requested window: 2026-12-23 to 2026-12-24
+- Generated at: 2026-12-25T01:58:41+08:00
+- Requested window: 2026-12-24 to 2026-12-25
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-23 to 2026-12-24
-- Generated at: 2026-12-24T02:18:18.541106+08:00
-- 窗口: 2026-12-23 至 2026-12-24
-- GitHub 增量: 469 commits / 1 releases
-- 最近 push: 2026-12-23
+- Window: 2026-12-24 to 2026-12-25
+- Generated at: 2026-12-25T01:58:23.940742+08:00
+- 窗口: 2026-12-24 至 2026-12-25
+- GitHub 增量: 410 commits / 3 releases
+- 最近 push: 2026-12-24
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(ui): browse files from a plugin without losing your place (#230996)
-  - feat(ios): show picked people as chips in the composer and messages (#220285)
-  - feat: filter plugin discovery links by capability (#230954)
-  - feat: let your coordinator start workers in a project (#230914)
-  - feat: let your agent change Telegram privacy mode with your approval (#231321)
-  - feat: update an older device from New Session (#231263)
-  - feat: change Telegram privacy mode during channel setup (#231247)
-  - feat: filter sessions by device in the Control UI (#230645)
+  - On mobile, you can choose a recovery model directly in the chat composer without starting a new message. (#231532) Thanks @Patrick-Erichsen. [v2026.12.21-beta.3]
+  - feat(autoreview): run verified native skills in the sandbox (#232147)
+  - feat: send the run's trace context to HTTP MCP servers
+  - feat: let plugins continue the active OpenTelemetry trace
+  - feat: let agents follow a shared AGENTS.md such as ~/.agents/AGENTS.md (#231889)
+  - feat: connect your own account while setting up a Telegram bot (#231839)
+  - feat: use OpenClaw ID v2 for new remote access setups (#231390)
+  - feat(reef): send a held message when you approve it (#230933)
 - Fixes and constraints:
-  - fix: show the end of long MCP server names beside their switches (#216755)
-  - fix: keep reasoning requests within the levels a provider accepts (#231343)
-  - fix: preserve reasoning preferences when switching models or accounts (#231334)
-  - fix: keep Memory status accurate after a restarted import (#231314)
-  - fix(test): read account shortcut badges in one browser step (#231458)
-  - fix: let Up Arrow recall messages while chat history refreshes
-  - fix(apple): keep the shared chat event decoder within the lint limit (#231439)
-  - fix(ci): keep the stale scan running after its own notice (#231452)
+  - fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)
+  - fix(ui): distinguish missing core counts from zero on Systems (#232171)
+  - fix(ui): respect disconnected accounts while a worker is running (#232170)
+  - fix: stop a few stuck file reads from freezing every chat (#231613)
+  - fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)
+  - fix(agents): skip compacted history in keep-warm and ACP reads (#232160)
+  - fix(status): flag unreadable restart state in diagnostics (#232155)
+  - fix: let every running sub-agent continue after a Gateway restart (#232134)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
