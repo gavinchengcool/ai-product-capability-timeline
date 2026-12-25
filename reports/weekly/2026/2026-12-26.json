@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-26T01:58:50.841119+08:00",
+  "window": {
+    "start_local": "2026-12-25T01:58:50.841119+08:00",
+    "end_local": "2026-12-26T01:58:50.841119+08:00",
+    "start_utc": "2026-12-24T17:58:50Z",
+    "end_utc": "2026-12-25T17:58:50Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396795,
+    "forks": 83292,
+    "open_issues": 10190,
+    "pushed_at": "2026-12-25T17:56:38Z"
+  },
+  "releases_in_window": [],
+  "commit_count": 300,
+  "commit_headlines": [
+    "fix: keep a chat's first message when its history is summarized (#232837)",
+    "fix: keep workspace settings from changing Python library paths (#231596)",
+    "fix(macos): keep setup open when Gateway sign-in fails (#232807)",
+    "fix: stop printing \"Terminal default unchanged\" after an ordinary install (#232892)",
+    "fix: wake a chat once for background command results that waited through a restart (#232803)",
+    "fix(test): await fast-check 5 property assertions (#232912)",
+    "fix(sessions): keep rewritten messages when forking a chat (#232860)",
+    "fix: trim old reasoning when retrying long-chat summaries (#232862)",
+    "chore(i18n): refresh native locales (#232915)",
+    "feat(telegram): add a Stop button while the agent works (#232910)",
+    "fix: let commands find a Gateway installed on a port you chose (#232864)",
+    "fix: avoid reading every saved chat when deleting one",
+    "fix: shorten archive waits for chats with several helpers",
+    "improve: run tests from different configs side by side by default (#232839)",
+    "perf(sessions): reuse verified compaction prefix across post-compaction appends (#232893)",
+    "chore(deps): bump @lydell/node-pty from 1.2.0-beta.18 to 1.2.0-beta.19 (#232763)",
+    "fix: name the failing tool in Code Mode tool error logs",
+    "fix: load saved Code Mode values faster after selecting a side message",
+    "fix: mention saved sign-ins in plugin uninstall previews (#232906)",
+    "fix: keep long chats open when part of a reply is taken back (#232743)",
+    "fix(ios): keep task progress active while a helper runs (#232496)",
+    "fix(models): honor --json for model alias writes (#232847)",
+    "chore(deps): bump org.jlleitschuh.gradle.ktlint in /apps/android (#232856)",
+    "feat: let session creators check and cancel their own guest worker tickets (#226705)",
+    "fix(slack): pass on a command-line agent's answer from the thread under the message (#232891)",
+    "fix: stop a typed question about an option from selecting it (#232736)",
+    "fix(daemon): keep the selected profile in systemd foreground hints (#232846)",
+    "test(memory): keep one slow rebuild from failing five lifecycle tests (#232887)",
+    "fix: keep nodes connected after installing the service with OPENCLAW_HOME set (#232145)",
+    "fix: keep web task progress active while work continues (#232159)",
+    "fix(telegram): answer messages sent after a tapped Stop (#232836)",
+    "fix: make openclaw available in Windows terminals after npx setup (#231094)",
+    "feat: give each guest one place in the cloud worker queue (#226367)",
+    "chore: keep checking installed packages after a size budget failure (#232843)",
+    "fix: keep Feishu replies in their original topic (#204034)",
+    "improve(ci): build compiled workers once in hourly UI tests (#232842)",
+    "fix(macos): keep the latest reply in view in Quick Chat (#232788)",
+    "fix(ui): show learned skills as always on in the chat Skills menu (#232821)",
+    "fix: stop Dependabot from breaking or dropping dependency patches (#232787)",
+    "fix: keep other chats responding while a very long chat resets automatically (#232802)",
+    "fix(cli): reject empty exact-state filenames before worktree removal or restore (#232786)",
+    "fix: give waiting subagents their task after a Gateway restart (#232733)",
+    "fix(memory): let the Gateway stop while a search waits for its embedding server (#232834)",
+    "fix(models): finish discovery before models list --refresh answers (#232606)",
+    "fix(update): show why an update failed when it could not roll back (#232818)",
+    "fix(ui): keep chats that never used the browser from checking for a sign-in (#232829)",
+    "fix(cli): show slow Gateway readiness waits (#232817)",
+    "fix(message): CLI agents' named-channel sends lose the current thread/topic (#166702)",
+    "perf(doctor): skip unused plugin readiness probes (#232814)",
+    "fix(release): accept performance receipts from release lines that predate QA Lab (#232812)"
+  ],
+  "feature_items": [
+    "feat(telegram): add a Stop button while the agent works (#232910)",
+    "feat: let session creators check and cancel their own guest worker tickets (#226705)",
+    "feat: give each guest one place in the cloud worker queue (#226367)",
+    "feat: find Telegram commands and skills without scrolling past 100 entries (#232597)",
+    "feat: set up and upgrade OpenClaw ID v2 in Safari and older Chrome (#232663)",
+    "feat(reef): invite friends by link and review requests and messages in Inbox (#230902)",
+    "feat: let admins upgrade OpenClaw ID through Tailscale or Cloudflare Access (#232295)",
+    "feat: trace Gateway requests down to PostgreSQL statements",
+    "feat: let agents use MCP tools that take minutes to finish (#231564)"
+  ],
+  "fix_items": [
+    "fix: keep a chat's first message when its history is summarized (#232837)",
+    "fix: keep workspace settings from changing Python library paths (#231596)",
+    "fix(macos): keep setup open when Gateway sign-in fails (#232807)",
+    "fix: stop printing \"Terminal default unchanged\" after an ordinary install (#232892)",
+    "fix: wake a chat once for background command results that waited through a restart (#232803)",
+    "fix(test): await fast-check 5 property assertions (#232912)",
+    "fix(sessions): keep rewritten messages when forking a chat (#232860)",
+    "fix: trim old reasoning when retrying long-chat summaries (#232862)",
+    "fix: let commands find a Gateway installed on a port you chose (#232864)",
+    "fix: avoid reading every saved chat when deleting one",
+    "fix: shorten archive waits for chats with several helpers",
+    "perf(sessions): reuse verified compaction prefix across post-compaction appends (#232893)",
+    "fix: name the failing tool in Code Mode tool error logs",
+    "fix: load saved Code Mode values faster after selecting a side message",
+    "fix: mention saved sign-ins in plugin uninstall previews (#232906)",
+    "fix: keep long chats open when part of a reply is taken back (#232743)",
+    "fix(ios): keep task progress active while a helper runs (#232496)",
+    "fix(models): honor --json for model alias writes (#232847)",
+    "fix(slack): pass on a command-line agent's answer from the thread under the message (#232891)",
+    "fix: stop a typed question about an option from selecting it (#232736)",
+    "fix(daemon): keep the selected profile in systemd foreground hints (#232846)",
+    "fix: keep nodes connected after installing the service with OPENCLAW_HOME set (#232145)",
+    "fix: keep web task progress active while work continues (#232159)",
+    "fix(telegram): answer messages sent after a tapped Stop (#232836)",
+    "fix: make openclaw available in Windows terminals after npx setup (#231094)",
+    "fix: keep Feishu replies in their original topic (#204034)",
+    "fix(macos): keep the latest reply in view in Quick Chat (#232788)",
+    "fix(ui): show learned skills as always on in the chat Skills menu (#232821)",
+    "fix: stop Dependabot from breaking or dropping dependency patches (#232787)",
+    "fix: keep other chats responding while a very long chat resets automatically (#232802)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 74
+    },
+    {
+      "scope": "ui",
+      "count": 27
+    },
+    {
+      "scope": "cli",
+      "count": 24
+    },
+    {
+      "scope": "test",
+      "count": 18
+    },
+    {
+      "scope": "docs",
+      "count": 13
+    },
+    {
+      "scope": "sessions",
+      "count": 8
+    },
+    {
+      "scope": "feat",
+      "count": 7
+    },
+    {
+      "scope": "ci",
+      "count": 7
+    },
+    {
+      "scope": "gateway",
+      "count": 6
+    },
+    {
+      "scope": "telegram",
+      "count": 5
+    },
+    {
+      "scope": "plugins",
+      "count": 5
+    },
+    {
+      "scope": "improve",
+      "count": 4
+    },
+    {
+      "scope": "memory",
+      "count": 4
+    },
+    {
+      "scope": "doctor",
+      "count": 4
+    },
+    {
+      "scope": "cron",
+      "count": 4
+    }
+  ]
+}

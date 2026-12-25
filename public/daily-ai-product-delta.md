@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-25T01:58:41+08:00
-- Requested window: 2026-12-24 to 2026-12-25
+- Generated at: 2026-12-26T01:59:07+08:00
+- Requested window: 2026-12-25 to 2026-12-26
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-24 to 2026-12-25
-- Generated at: 2026-12-25T01:58:23.940742+08:00
-- 窗口: 2026-12-24 至 2026-12-25
-- GitHub 增量: 410 commits / 3 releases
-- 最近 push: 2026-12-24
+- Window: 2026-12-25 to 2026-12-26
+- Generated at: 2026-12-26T01:58:50.841119+08:00
+- 窗口: 2026-12-25 至 2026-12-26
+- GitHub 增量: 300 commits / 0 releases
+- 最近 push: 2026-12-25
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - On mobile, you can choose a recovery model directly in the chat composer without starting a new message. (#231532) Thanks @Patrick-Erichsen. [v2026.12.21-beta.3]
-  - feat(autoreview): run verified native skills in the sandbox (#232147)
-  - feat: send the run's trace context to HTTP MCP servers
-  - feat: let plugins continue the active OpenTelemetry trace
-  - feat: let agents follow a shared AGENTS.md such as ~/.agents/AGENTS.md (#231889)
-  - feat: connect your own account while setting up a Telegram bot (#231839)
-  - feat: use OpenClaw ID v2 for new remote access setups (#231390)
-  - feat(reef): send a held message when you approve it (#230933)
+  - feat(telegram): add a Stop button while the agent works (#232910)
+  - feat: let session creators check and cancel their own guest worker tickets (#226705)
+  - feat: give each guest one place in the cloud worker queue (#226367)
+  - feat: find Telegram commands and skills without scrolling past 100 entries (#232597)
+  - feat: set up and upgrade OpenClaw ID v2 in Safari and older Chrome (#232663)
+  - feat(reef): invite friends by link and review requests and messages in Inbox (#230902)
+  - feat: let admins upgrade OpenClaw ID through Tailscale or Cloudflare Access (#232295)
+  - feat: trace Gateway requests down to PostgreSQL statements
 - Fixes and constraints:
-  - fix(gateway): keep Claude's internal closing note out of chat after reload (#232096)
-  - fix(ui): distinguish missing core counts from zero on Systems (#232171)
-  - fix(ui): respect disconnected accounts while a worker is running (#232170)
-  - fix: stop a few stuck file reads from freezing every chat (#231613)
-  - fix: make Gateway restarts faster by giving the database read helper its own bundle (#232156)
-  - fix(agents): skip compacted history in keep-warm and ACP reads (#232160)
-  - fix(status): flag unreadable restart state in diagnostics (#232155)
-  - fix: let every running sub-agent continue after a Gateway restart (#232134)
+  - fix: keep a chat's first message when its history is summarized (#232837)
+  - fix: keep workspace settings from changing Python library paths (#231596)
+  - fix(macos): keep setup open when Gateway sign-in fails (#232807)
+  - fix: stop printing "Terminal default unchanged" after an ordinary install (#232892)
+  - fix: wake a chat once for background command results that waited through a restart (#232803)
+  - fix(test): await fast-check 5 property assertions (#232912)
+  - fix(sessions): keep rewritten messages when forking a chat (#232860)
+  - fix: trim old reasoning when retrying long-chat summaries (#232862)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
