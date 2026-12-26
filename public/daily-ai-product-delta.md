@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-26T01:59:07+08:00
-- Requested window: 2026-12-25 to 2026-12-26
+- Generated at: 2026-12-27T01:01:11+08:00
+- Requested window: 2026-12-26 to 2026-12-27
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-25 to 2026-12-26
-- Generated at: 2026-12-26T01:58:50.841119+08:00
-- 窗口: 2026-12-25 至 2026-12-26
-- GitHub 增量: 300 commits / 0 releases
-- 最近 push: 2026-12-25
+- Window: 2026-12-26 to 2026-12-27
+- Generated at: 2026-12-27T01:00:55.766082+08:00
+- 窗口: 2026-12-26 至 2026-12-27
+- GitHub 增量: 272 commits / 2 releases
+- 最近 push: 2026-12-26
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(telegram): add a Stop button while the agent works (#232910)
-  - feat: let session creators check and cancel their own guest worker tickets (#226705)
-  - feat: give each guest one place in the cloud worker queue (#226367)
-  - feat: find Telegram commands and skills without scrolling past 100 entries (#232597)
-  - feat: set up and upgrade OpenClaw ID v2 in Safari and older Chrome (#232663)
-  - feat(reef): invite friends by link and review requests and messages in Inbox (#230902)
-  - feat: let admins upgrade OpenClaw ID through Tailscale or Cloudflare Access (#232295)
-  - feat: trace Gateway requests down to PostgreSQL statements
+  - Remote access: new setups use OpenClaw ID v2, and admins signed in through Tailscale or Cloudflare Access can set it up from their account. (#231390) (#231518) Thanks @jalehman. [v2026.12.24-beta.1]
+  - Models: choose MiniMax-M4, or DeepSeek-Flash when your MiniMax Token Plan account lists it. Abliteration adds Arlen-1 and Large Flash v2. (#211479) (#221683) (#231675) (Related #211478) Authored by @steipete. Thanks @SaladDay, @fuller-stack-dev, and @jogunox. [v2026.12.24-beta.1]
+  - Plugin SDK: add actions to individual assistant answers, detect attached files and queued input, or display a plugin board across the session dashboard. (#229819) (#230346) (#231859) (#231112) (Related #229674) Thanks @PollyBot13, @Patrick-Erichsen, @vyctorbrzezowski, @obviyus, and @daniel-lxs. [v2026.12.24-beta.1]
+  - macOS: a temporary arrow marks Peekaboo clicks without moving your pointer. On macOS 27 or later, Peekaboo can click controls in individually approved apps. New profiles leave Option-Space available until you enable Quick Chat. (#230654) (#231498) (#230763) Thanks @daniel-lxs. [v2026.12.24-beta.1]
+  - Updates: check the installed version and release gap on Mac, update an older device from New Session, and see manual steps if the device refuses the update. (#223776) (#231263) (#231369) (#231408) Thanks @TheRealUnknownSoldier and @obviyus. [v2026.12.24-beta.1]
+  - improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)
+  - feat(telegram): show whether a message was queued or joined the run (#233237)
+  - feat: let replies wait out an internet outage and continue by themselves (#232337)
 - Fixes and constraints:
-  - fix: keep a chat's first message when its history is summarized (#232837)
-  - fix: keep workspace settings from changing Python library paths (#231596)
-  - fix(macos): keep setup open when Gateway sign-in fails (#232807)
-  - fix: stop printing "Terminal default unchanged" after an ordinary install (#232892)
-  - fix: wake a chat once for background command results that waited through a restart (#232803)
-  - fix(test): await fast-check 5 property assertions (#232912)
-  - fix(sessions): keep rewritten messages when forking a chat (#232860)
-  - fix: trim old reasoning when retrying long-chat summaries (#232862)
+  - fix: release the Telegram test account when Telegram refuses a creation (#233502)
+  - fix(acp): tell the parent agent when a stalled agent was stopped (#233517)
+  - fix(ci): use the same Ruff version locally and in CI (#233504)
+  - fix(ui): keep the selected chat when a search ends in a space (#219125)
+  - fix(deps): update Babel's semver lock to 6.3.2 (#232792)
+  - fix: report incomplete session cleanup and confirmed removals (#232600)
+  - fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)
+  - fix(doctor): keep people written as a bare number in allowlists (#233488)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

@@ -1,0 +1,190 @@
+{
+  "generated_at": "2026-12-27T01:00:55.766082+08:00",
+  "window": {
+    "start_local": "2026-12-26T01:00:55.766082+08:00",
+    "end_local": "2026-12-27T01:00:55.766082+08:00",
+    "start_utc": "2026-12-25T17:00:55Z",
+    "end_utc": "2026-12-26T17:00:55Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396855,
+    "forks": 83310,
+    "open_issues": 10318,
+    "pushed_at": "2026-12-26T16:58:38Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.24-beta.1",
+      "published_at": "2026-12-25T19:32:36Z",
+      "name": "openclaw 2026.12.24-beta.1",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1"
+    },
+    {
+      "tag_name": "v2026.12.21",
+      "published_at": "2026-12-25T23:17:27Z",
+      "name": "openclaw 2026.12.21",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21"
+    }
+  ],
+  "commit_count": 272,
+  "commit_headlines": [
+    "fix: release the Telegram test account when Telegram refuses a creation (#233502)",
+    "fix(acp): tell the parent agent when a stalled agent was stopped (#233517)",
+    "fix(ci): use the same Ruff version locally and in CI (#233504)",
+    "fix(ui): keep the selected chat when a search ends in a space (#219125)",
+    "fix(deps): update Babel's semver lock to 6.3.2 (#232792)",
+    "fix: report incomplete session cleanup and confirmed removals (#232600)",
+    "fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)",
+    "fix(doctor): keep people written as a bare number in allowlists (#233488)",
+    "fix: keep messages sent as a reply finishes from going unanswered (#231138)",
+    "fix(deps): update the Control UI Zag packages together (#232815)",
+    "fix(cron): keep open child sessions reachable when an isolated run finishes (#232384)",
+    "fix: keep the first chat message sending after saving preferences (#231565)",
+    "chore: verify Desktop clipboard updates before dropping the noVNC patch (#233505)",
+    "docs: clarify when to retire dependency patches (#233503)",
+    "fix: stop the reader-floor check from being killed after it passes (#233499)",
+    "improve(ios): open All models at full height in the model picker (#233481)",
+    "fix: keep Close clicks and taps while dialogs open (#232889)",
+    "fix(ios): show the chat sooner when opening the app (#230836)",
+    "improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)",
+    "fix(sandbox): keep sandboxed chats responsive while another Podman sandbox stops (#233463)",
+    "fix(line): honor the configured outbound message length",
+    "fix: finish opening chat after switching Gateways",
+    "fix(agents): use the measured chat size after a restart (#233265)",
+    "fix(postgres): stop counting successful reads as rollbacks (#233044)",
+    "fix(ui): keep full color in inactive split chats (#231450)",
+    "test(ui): verify the update report after a notification expires (#233467)",
+    "fix: keep screenshots from stopped Claude CLI turns when a scheduled result follows (#233476)",
+    "fix: keep the Runway job ID when a finished video download stalls (#233411)",
+    "fix(chat): keep the working indicator steady when tool activity appears (#229334)",
+    "fix(acp): keep agents running while their long command is still working (#233454)",
+    "fix(ui): keep a double-click on Send from cancelling the reply (#233395)",
+    "improve(ui): catch stale tools and wrong chats in catalog refresh tests (#233460)",
+    "fix: tell people when a plugin stops loading after an update (#232163)",
+    "fix: skip automatic “Replying to” directly below the question (#231641)",
+    "test(update): distinguish each database in online backups (#233466)",
+    "fix(ios): use one color for everything you can tap in chat (#229398)",
+    "fix(doctor): keep people named as text in Telegram allowlists (#233432)",
+    "fix: avoid conflicting Claude CLI reply guidance for private child results (#219348)",
+    "fix(ci): fail the nightly watcher on a verified release blocker (#233459)",
+    "fix: tell your Home agent which page you have open (#231456)",
+    "fix(ui): keep New Session avatars visible after a quick return (#223832)",
+    "test(ui): verify which images a rewound message sends (#233449)",
+    "fix(qa): keep primary Telegram checks independent of forum access (#233455)",
+    "improve: use less memory when validating PR checkouts (#232127)",
+    "improve(ios): show when a chat table has more columns (#220170)",
+    "fix: respect MiMo effort limits in direct completions with a saved max (#233303)",
+    "fix(test): log live Decision answers before asserting them (#231810)",
+    "fix: discard preloaded chats when you sign out",
+    "fix(android): keep double-tapping Send from cancelling replies (#233425)",
+    "chore(ui): refresh control ui locales (#233446)"
+  ],
+  "feature_items": [
+    "Remote access: new setups use OpenClaw ID v2, and admins signed in through Tailscale or Cloudflare Access can set it up from their account. (#231390) (#231518) Thanks @jalehman. [v2026.12.24-beta.1]",
+    "Models: choose MiniMax-M4, or DeepSeek-Flash when your MiniMax Token Plan account lists it. Abliteration adds Arlen-1 and Large Flash v2. (#211479) (#221683) (#231675) (Related #211478) Authored by @steipete. Thanks @SaladDay, @fuller-stack-dev, and @jogunox. [v2026.12.24-beta.1]",
+    "Plugin SDK: add actions to individual assistant answers, detect attached files and queued input, or display a plugin board across the session dashboard. (#229819) (#230346) (#231859) (#231112) (Related #229674) Thanks @PollyBot13, @Patrick-Erichsen, @vyctorbrzezowski, @obviyus, and @daniel-lxs. [v2026.12.24-beta.1]",
+    "macOS: a temporary arrow marks Peekaboo clicks without moving your pointer. On macOS 27 or later, Peekaboo can click controls in individually approved apps. New profiles leave Option-Space available until you enable Quick Chat. (#230654) (#231498) (#230763) Thanks @daniel-lxs. [v2026.12.24-beta.1]",
+    "Updates: check the installed version and release gap on Mac, update an older device from New Session, and see manual steps if the device refuses the update. (#223776) (#231263) (#231369) (#231408) Thanks @TheRealUnknownSoldier and @obviyus. [v2026.12.24-beta.1]",
+    "improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)",
+    "feat(telegram): show whether a message was queued or joined the run (#233237)",
+    "feat: let replies wait out an internet outage and continue by themselves (#232337)",
+    "feat: read local audio with the existing Labs recording opt-in (#230585)"
+  ],
+  "fix_items": [
+    "fix: release the Telegram test account when Telegram refuses a creation (#233502)",
+    "fix(acp): tell the parent agent when a stalled agent was stopped (#233517)",
+    "fix(ci): use the same Ruff version locally and in CI (#233504)",
+    "fix(ui): keep the selected chat when a search ends in a space (#219125)",
+    "fix(deps): update Babel's semver lock to 6.3.2 (#232792)",
+    "fix: report incomplete session cleanup and confirmed removals (#232600)",
+    "fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)",
+    "fix(doctor): keep people written as a bare number in allowlists (#233488)",
+    "fix: keep messages sent as a reply finishes from going unanswered (#231138)",
+    "fix(deps): update the Control UI Zag packages together (#232815)",
+    "fix(cron): keep open child sessions reachable when an isolated run finishes (#232384)",
+    "fix: keep the first chat message sending after saving preferences (#231565)",
+    "fix: stop the reader-floor check from being killed after it passes (#233499)",
+    "fix: keep Close clicks and taps while dialogs open (#232889)",
+    "fix(ios): show the chat sooner when opening the app (#230836)",
+    "fix(sandbox): keep sandboxed chats responsive while another Podman sandbox stops (#233463)",
+    "fix(line): honor the configured outbound message length",
+    "fix: finish opening chat after switching Gateways",
+    "fix(agents): use the measured chat size after a restart (#233265)",
+    "fix(postgres): stop counting successful reads as rollbacks (#233044)",
+    "fix(ui): keep full color in inactive split chats (#231450)",
+    "fix: keep screenshots from stopped Claude CLI turns when a scheduled result follows (#233476)",
+    "fix: keep the Runway job ID when a finished video download stalls (#233411)",
+    "fix(chat): keep the working indicator steady when tool activity appears (#229334)",
+    "fix(acp): keep agents running while their long command is still working (#233454)",
+    "fix(ui): keep a double-click on Send from cancelling the reply (#233395)",
+    "fix: tell people when a plugin stops loading after an update (#232163)",
+    "fix: skip automatic “Replying to” directly below the question (#231641)",
+    "fix(ios): use one color for everything you can tap in chat (#229398)",
+    "fix(doctor): keep people named as text in Telegram allowlists (#233432)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 100
+    },
+    {
+      "scope": "test",
+      "count": 22
+    },
+    {
+      "scope": "ui",
+      "count": 19
+    },
+    {
+      "scope": "deps",
+      "count": 10
+    },
+    {
+      "scope": "agents",
+      "count": 8
+    },
+    {
+      "scope": "sessions",
+      "count": 7
+    },
+    {
+      "scope": "gateway",
+      "count": 7
+    },
+    {
+      "scope": "ci",
+      "count": 6
+    },
+    {
+      "scope": "cli",
+      "count": 5
+    },
+    {
+      "scope": "doctor",
+      "count": 4
+    },
+    {
+      "scope": "ios",
+      "count": 4
+    },
+    {
+      "scope": "update",
+      "count": 4
+    },
+    {
+      "scope": "improve",
+      "count": 4
+    },
+    {
+      "scope": "plugins",
+      "count": 4
+    },
+    {
+      "scope": "acp",
+      "count": 3
+    }
+  ]
+}
