@@ -1,94 +1,99 @@
 # OpenClaw Weekly Update
 
-生成时间：2026-12-27T01:00:55.766082+08:00
+生成时间：2026-12-28T01:32:54.657421+08:00
 
 ## Window
 
-- Start: 2026-12-26T01:00:55.766082+08:00
-- End: 2026-12-27T01:00:55.766082+08:00
+- Start: 2026-12-27T01:32:54.657421+08:00
+- End: 2026-12-28T01:32:54.657421+08:00
 - Repo: `openclaw/openclaw`
 
 ## At A Glance
 
-- Commits in window: 272
-- Releases in window: 2
-- Stable releases in window: 1
-- Beta releases in window: 1
-- Repo stars at scan time: 396855
+- Commits in window: 381
+- Releases in window: 0
+- Stable releases in window: 0
+- Beta releases in window: 0
+- Repo stars at scan time: 396920
 - Repo forks at scan time: 83310
 
 ## New Capability Signals
 
-- Remote access: new setups use OpenClaw ID v2, and admins signed in through Tailscale or Cloudflare Access can set it up from their account. (#231390) (#231518) Thanks @jalehman. [v2026.12.24-beta.1]
-- Models: choose MiniMax-M4, or DeepSeek-Flash when your MiniMax Token Plan account lists it. Abliteration adds Arlen-1 and Large Flash v2. (#211479) (#221683) (#231675) (Related #211478) Authored by @steipete. Thanks @SaladDay, @fuller-stack-dev, and @jogunox. [v2026.12.24-beta.1]
-- Plugin SDK: add actions to individual assistant answers, detect attached files and queued input, or display a plugin board across the session dashboard. (#229819) (#230346) (#231859) (#231112) (Related #229674) Thanks @PollyBot13, @Patrick-Erichsen, @vyctorbrzezowski, @obviyus, and @daniel-lxs. [v2026.12.24-beta.1]
-- macOS: a temporary arrow marks Peekaboo clicks without moving your pointer. On macOS 27 or later, Peekaboo can click controls in individually approved apps. New profiles leave Option-Space available until you enable Quick Chat. (#230654) (#231498) (#230763) Thanks @daniel-lxs. [v2026.12.24-beta.1]
-- Updates: check the installed version and release gap on Mac, update an older device from New Session, and see manual steps if the device refuses the update. (#223776) (#231263) (#231369) (#231408) Thanks @TheRealUnknownSoldier and @obviyus. [v2026.12.24-beta.1]
-- improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)
-- feat(telegram): show whether a message was queued or joined the run (#233237)
-- feat: let replies wait out an internet outage and continue by themselves (#232337)
-- feat: read local audio with the existing Labs recording opt-in (#230585)
+- feat(ios): let people drag screenshots into the chat message box (#234133)
+- feat(macos): show unread sessions on the Dock icon (#224374)
+- feat(ios): put sidebar actions and pages in the iPhone Duo side rail (#233965)
+- feat: let a command run without the secret proxy so it can outlive a Gateway restart (#233887)
+- feat(ios): keep queued messages above the composer, out of the transcript (#220696)
+- feat(ios): keep the chat open beside widgets, code and diagrams on iPhone Duo (#233651)
+- feat: find archived chats by message and rank closer word matches first (#233563)
+- feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile (#233485)
+- feat: keep saved automations up to date when you mention a change of plans (#232294)
+- feat(database): limit how many Doctor server recovery captures PostgreSQL keeps (#231576)
+- improve(ui): show only new requests on the Notifications badge (#233125)
+- feat(memory): let people who search past chats switch to Knowledge (#233587)
+- feat: offer reminders in chat when you mention a trip, deadline or price (#232209)
+- feat(tui): add screen reader mode (#185921)
+- feat(ios): show how each tool step ended and how long it took (#220239)
 
 ## Important Fixes And Hardening
 
-- fix: release the Telegram test account when Telegram refuses a creation (#233502)
-- fix(acp): tell the parent agent when a stalled agent was stopped (#233517)
-- fix(ci): use the same Ruff version locally and in CI (#233504)
-- fix(ui): keep the selected chat when a search ends in a space (#219125)
-- fix(deps): update Babel's semver lock to 6.3.2 (#232792)
-- fix: report incomplete session cleanup and confirmed removals (#232600)
-- fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)
-- fix(doctor): keep people written as a bare number in allowlists (#233488)
-- fix: keep messages sent as a reply finishes from going unanswered (#231138)
-- fix(deps): update the Control UI Zag packages together (#232815)
-- fix(cron): keep open child sessions reachable when an isolated run finishes (#232384)
-- fix: keep the first chat message sending after saving preferences (#231565)
-- fix: stop the reader-floor check from being killed after it passes (#233499)
-- fix: keep Close clicks and taps while dialogs open (#232889)
-- fix(ios): show the chat sooner when opening the app (#230836)
+- fix: keep Skill Workshop scripts executable after Undo (#234082)
+- fix: find older chat messages when refining a CJK search (#234088)
+- perf(sessions): snapshot current worker entries without intermediate arrays (#234156)
+- fix: show saved chat messages while Details loads
+- fix: keep replies going when an account runs out of quota (#234040)
+- fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)
+- fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)
+- fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)
+- perf(sessions): skip private fact reads when notifying session listeners (#234146)
+- fix(sessions): use the same room settings for follow-up turns (#234111)
+- fix(ios): keep daily TestFlight builds on an approved version (#234131)
+- fix: keep a node's saved proxy when reinstalling the service (#233987)
+- fix(cli): report missing subcommands as JSON when --json is set (#233017)
+- fix: skip tool inventories for nameless chat activity (#234086)
+- fix(ios): keep the chat width fixed while the sidebar slides (#234102)
 
 ## Releases This Week
 
-- `v2026.12.24-beta.1` | beta | 2026-12-25T19:32:36Z | openclaw 2026.12.24-beta.1
-- `v2026.12.21` | stable | 2026-12-25T23:17:27Z | openclaw 2026.12.21
+- No GitHub releases were published in this window.
 
 ## Most Active Change Scopes
 
-- `fix`: 100
-- `test`: 22
-- `ui`: 19
-- `deps`: 10
-- `agents`: 8
-- `sessions`: 7
-- `gateway`: 7
-- `ci`: 6
-- `cli`: 5
-- `doctor`: 4
-- `ios`: 4
-- `update`: 4
+- `fix`: 126
+- `ui`: 28
+- `ci`: 22
+- `ios`: 21
+- `pr`: 15
+- `gateway`: 12
+- `test`: 12
+- `i18n`: 11
+- `android`: 9
+- `improve`: 8
+- `plugins`: 7
+- `models`: 5
 
 ## Recent Commit Headlines
 
-- 2026-12-26T16:56:39Z | fix: release the Telegram test account when Telegram refuses a creation (#233502)
-- 2026-12-26T16:54:45Z | fix(acp): tell the parent agent when a stalled agent was stopped (#233517)
-- 2026-12-26T16:53:35Z | fix(ci): use the same Ruff version locally and in CI (#233504)
-- 2026-12-26T16:52:35Z | fix(ui): keep the selected chat when a search ends in a space (#219125)
-- 2026-12-26T16:51:30Z | fix(deps): update Babel's semver lock to 6.3.2 (#232792)
-- 2026-12-26T16:46:59Z | fix: report incomplete session cleanup and confirmed removals (#232600)
-- 2026-12-26T16:46:00Z | fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)
-- 2026-12-26T16:45:06Z | fix(doctor): keep people written as a bare number in allowlists (#233488)
-- 2026-12-26T16:39:18Z | fix: keep messages sent as a reply finishes from going unanswered (#231138)
-- 2026-12-26T16:36:35Z | fix(deps): update the Control UI Zag packages together (#232815)
-- 2026-12-26T16:27:35Z | fix(cron): keep open child sessions reachable when an isolated run finishes (#232384)
-- 2026-12-26T16:27:03Z | fix: keep the first chat message sending after saving preferences (#231565)
-- 2026-12-26T16:19:47Z | chore: verify Desktop clipboard updates before dropping the noVNC patch (#233505)
-- 2026-12-26T16:18:19Z | docs: clarify when to retire dependency patches (#233503)
-- 2026-12-26T16:16:43Z | fix: stop the reader-floor check from being killed after it passes (#233499)
-- 2026-12-26T16:13:20Z | improve(ios): open All models at full height in the model picker (#233481)
-- 2026-12-26T16:11:07Z | fix: keep Close clicks and taps while dialogs open (#232889)
-- 2026-12-26T16:06:10Z | fix(ios): show the chat sooner when opening the app (#230836)
-- 2026-12-26T15:53:28Z | improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)
-- 2026-12-26T15:53:11Z | fix(sandbox): keep sandboxed chats responsive while another Podman sandbox stops (#233463)
+- 2026-12-27T17:24:05Z | feat(ios): let people drag screenshots into the chat message box (#234133)
+- 2026-12-27T17:23:01Z | fix: keep Skill Workshop scripts executable after Undo (#234082)
+- 2026-12-27T17:21:38Z | fix: find older chat messages when refining a CJK search (#234088)
+- 2026-12-27T17:18:28Z | perf(sessions): snapshot current worker entries without intermediate arrays (#234156)
+- 2026-12-27T17:13:21Z | fix: show saved chat messages while Details loads
+- 2026-12-27T17:10:22Z | fix: keep replies going when an account runs out of quota (#234040)
+- 2026-12-27T17:04:42Z | refactor: share SQLite reader warmup across retirement tests (#234087)
+- 2026-12-27T16:53:55Z | fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)
+- 2026-12-27T16:49:21Z | fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)
+- 2026-12-27T16:47:58Z | fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)
+- 2026-12-27T16:46:46Z | feat(macos): show unread sessions on the Dock icon (#224374)
+- 2026-12-27T16:42:32Z | perf(sessions): skip private fact reads when notifying session listeners (#234146)
+- 2026-12-27T16:40:12Z | fix(sessions): use the same room settings for follow-up turns (#234111)
+- 2026-12-27T16:37:05Z | fix(ios): keep daily TestFlight builds on an approved version (#234131)
+- 2026-12-27T16:35:02Z | chore(i18n): refresh native locales (#234138)
+- 2026-12-27T16:26:37Z | revert: restore the sidebar icon for chat Panels in every layout (#234136)
+- 2026-12-27T16:21:39Z | fix: keep a node's saved proxy when reinstalling the service (#233987)
+- 2026-12-27T16:18:04Z | refactor(deep-research): share job test waits and mock responses (#234076)
+- 2026-12-27T16:01:03Z | fix(cli): report missing subcommands as JSON when --json is set (#233017)
+- 2026-12-27T15:55:17Z | fix: skip tool inventories for nameless chat activity (#234086)
 
 ## Sources
 

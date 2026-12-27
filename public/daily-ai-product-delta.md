@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-27T01:01:11+08:00
-- Requested window: 2026-12-26 to 2026-12-27
+- Generated at: 2026-12-28T01:33:11+08:00
+- Requested window: 2026-12-27 to 2026-12-28
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-26 to 2026-12-27
-- Generated at: 2026-12-27T01:00:55.766082+08:00
-- 窗口: 2026-12-26 至 2026-12-27
-- GitHub 增量: 272 commits / 2 releases
-- 最近 push: 2026-12-26
+- Window: 2026-12-27 to 2026-12-28
+- Generated at: 2026-12-28T01:32:54.657421+08:00
+- 窗口: 2026-12-27 至 2026-12-28
+- GitHub 增量: 381 commits / 0 releases
+- 最近 push: 2026-12-27
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - Remote access: new setups use OpenClaw ID v2, and admins signed in through Tailscale or Cloudflare Access can set it up from their account. (#231390) (#231518) Thanks @jalehman. [v2026.12.24-beta.1]
-  - Models: choose MiniMax-M4, or DeepSeek-Flash when your MiniMax Token Plan account lists it. Abliteration adds Arlen-1 and Large Flash v2. (#211479) (#221683) (#231675) (Related #211478) Authored by @steipete. Thanks @SaladDay, @fuller-stack-dev, and @jogunox. [v2026.12.24-beta.1]
-  - Plugin SDK: add actions to individual assistant answers, detect attached files and queued input, or display a plugin board across the session dashboard. (#229819) (#230346) (#231859) (#231112) (Related #229674) Thanks @PollyBot13, @Patrick-Erichsen, @vyctorbrzezowski, @obviyus, and @daniel-lxs. [v2026.12.24-beta.1]
-  - macOS: a temporary arrow marks Peekaboo clicks without moving your pointer. On macOS 27 or later, Peekaboo can click controls in individually approved apps. New profiles leave Option-Space available until you enable Quick Chat. (#230654) (#231498) (#230763) Thanks @daniel-lxs. [v2026.12.24-beta.1]
-  - Updates: check the installed version and release gap on Mac, update an older device from New Session, and see manual steps if the device refuses the update. (#223776) (#231263) (#231369) (#231408) Thanks @TheRealUnknownSoldier and @obviyus. [v2026.12.24-beta.1]
-  - improve(ios): put search beside New Chat and the Gateway button at the top of the sidebar (#233475)
-  - feat(telegram): show whether a message was queued or joined the run (#233237)
-  - feat: let replies wait out an internet outage and continue by themselves (#232337)
+  - feat(ios): let people drag screenshots into the chat message box (#234133)
+  - feat(macos): show unread sessions on the Dock icon (#224374)
+  - feat(ios): put sidebar actions and pages in the iPhone Duo side rail (#233965)
+  - feat: let a command run without the secret proxy so it can outlive a Gateway restart (#233887)
+  - feat(ios): keep queued messages above the composer, out of the transcript (#220696)
+  - feat(ios): keep the chat open beside widgets, code and diagrams on iPhone Duo (#233651)
+  - feat: find archived chats by message and rank closer word matches first (#233563)
+  - feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile (#233485)
 - Fixes and constraints:
-  - fix: release the Telegram test account when Telegram refuses a creation (#233502)
-  - fix(acp): tell the parent agent when a stalled agent was stopped (#233517)
-  - fix(ci): use the same Ruff version locally and in CI (#233504)
-  - fix(ui): keep the selected chat when a search ends in a space (#219125)
-  - fix(deps): update Babel's semver lock to 6.3.2 (#232792)
-  - fix: report incomplete session cleanup and confirmed removals (#232600)
-  - fix(ui): let Talk speak the answer when the final chat event arrives without text (#233061)
-  - fix(doctor): keep people written as a bare number in allowlists (#233488)
+  - fix: keep Skill Workshop scripts executable after Undo (#234082)
+  - fix: find older chat messages when refining a CJK search (#234088)
+  - perf(sessions): snapshot current worker entries without intermediate arrays (#234156)
+  - fix: show saved chat messages while Details loads
+  - fix: keep replies going when an account runs out of quota (#234040)
+  - fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)
+  - fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)
+  - fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT
