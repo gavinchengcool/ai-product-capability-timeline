@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-28T01:33:11+08:00
-- Requested window: 2026-12-27 to 2026-12-28
+- Generated at: 2026-12-29T05:44:43+08:00
+- Requested window: 2026-12-28 to 2026-12-29
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-27 to 2026-12-28
-- Generated at: 2026-12-28T01:32:54.657421+08:00
-- 窗口: 2026-12-27 至 2026-12-28
-- GitHub 增量: 381 commits / 0 releases
-- 最近 push: 2026-12-27
+- Window: 2026-12-28 to 2026-12-29
+- Generated at: 2026-12-29T05:44:20.953923+08:00
+- 窗口: 2026-12-28 至 2026-12-29
+- GitHub 增量: 343 commits / 4 releases
+- 最近 push: 2026-12-28
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - feat(ios): let people drag screenshots into the chat message box (#234133)
-  - feat(macos): show unread sessions on the Dock icon (#224374)
-  - feat(ios): put sidebar actions and pages in the iPhone Duo side rail (#233965)
-  - feat: let a command run without the secret proxy so it can outlive a Gateway restart (#233887)
-  - feat(ios): keep queued messages above the composer, out of the transcript (#220696)
-  - feat(ios): keep the chat open beside widgets, code and diagrams on iPhone Duo (#233651)
-  - feat: find archived chats by message and rank closer word matches first (#233563)
-  - feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile (#233485)
+  - New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]
+  - Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]
+  - feat(matrix): react when a message joins a running task (#234815)
+  - feat(slack): show a 👍 when your message joins the running task (#234802)
+  - feat(whatsapp): show when a message joined the running task (#234799)
+  - feat(signal): show when a message joined the running task (#234804)
+  - feat(discord): show when a message joined the running task (#234798)
+  - feat(gateway): recreate Docker sandboxes while the Gateway runs (#230997)
 - Fixes and constraints:
-  - fix: keep Skill Workshop scripts executable after Undo (#234082)
-  - fix: find older chat messages when refining a CJK search (#234088)
-  - perf(sessions): snapshot current worker entries without intermediate arrays (#234156)
-  - fix: show saved chat messages while Details loads
-  - fix: keep replies going when an account runs out of quota (#234040)
-  - fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)
-  - fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)
-  - fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)
+  - fix(doctor): point bundled discovery guidance at machine state (#234967)
+  - fix(doctor): target the selected profile in missing-key memory search steps (#234994)
+  - fix: keep the start of a job error beside a long final status (#234968)
+  - fix: show a way out when two profiles share one OpenClaw installation (#234937)
+  - fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)
+  - fix(cli): keep the selected profile or container in plugin path repair hints (#234983)
+  - fix: load tool artwork when you open the details in Chat (#234226)
+  - fix(openshell): keep workspace root sorting private (#234972)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

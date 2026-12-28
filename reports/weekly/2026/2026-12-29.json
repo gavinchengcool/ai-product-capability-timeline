@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-12-29T05:44:20.953923+08:00",
+  "window": {
+    "start_local": "2026-12-28T05:44:20.953923+08:00",
+    "end_local": "2026-12-29T05:44:20.953923+08:00",
+    "start_utc": "2026-12-27T21:44:20Z",
+    "end_utc": "2026-12-28T21:44:20Z"
+  },
+  "repo": {
+    "slug": "openclaw/openclaw",
+    "stars": 396991,
+    "forks": 83302,
+    "open_issues": 10256,
+    "pushed_at": "2026-12-28T21:44:13Z"
+  },
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.24-beta.3",
+      "published_at": "2026-12-28T20:38:42Z",
+      "name": "openclaw 2026.12.24-beta.3",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3"
+    },
+    {
+      "tag_name": "v2026.12.24-beta.2",
+      "published_at": "2026-12-28T19:23:37Z",
+      "name": "openclaw 2026.12.24-beta.2",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2"
+    },
+    {
+      "tag_name": "v2026.12.22",
+      "published_at": "2026-12-28T05:32:38Z",
+      "name": "openclaw 2026.12.22",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
+    },
+    {
+      "tag_name": "v2026.11.35",
+      "published_at": "2026-12-28T20:28:40Z",
+      "name": "openclaw 2026.11.35",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35"
+    }
+  ],
+  "commit_count": 343,
+  "commit_headlines": [
+    "fix(doctor): point bundled discovery guidance at machine state (#234967)",
+    "fix(doctor): target the selected profile in missing-key memory search steps (#234994)",
+    "fix: keep the start of a job error beside a long final status (#234968)",
+    "docs(update): explain the database copies that update cleanup does not list (#234980)",
+    "fix: show a way out when two profiles share one OpenClaw installation (#234937)",
+    "fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)",
+    "fix(cli): keep the selected profile or container in plugin path repair hints (#234983)",
+    "fix: load tool artwork when you open the details in Chat (#234226)",
+    "docs: drop a wrong note about Incognito and remote workers (#234932)",
+    "chore: make the worktree tests reliable and a third faster (#234975)",
+    "improve(ci): share the private QA runtime across profile shards (#234944)",
+    "refactor(perf): use Node for offline session row churn tools (#234911)",
+    "fix(openshell): keep workspace root sorting private (#234972)",
+    "fix(test): make memory session retry timing deterministic (#234958)",
+    "docs: add OpenClaw 2026.12.22 patch release notes (#234943)",
+    "fix: shorten errors from failed background MCP jobs (#234879)",
+    "fix: stop empty Claude thinking steps from filling chat history pages (#232617)",
+    "refactor(perf): count retained run tools from saved snapshots with Node (#234865)",
+    "fix(ui): keep Latest at the bottom when chat rows grow mid-scroll (#234917)",
+    "fix(codex): authorize canonical copy sources (#233655)",
+    "fix: let an owner's automations use nodes, portal and other owner tools (#232318)",
+    "fix: stop background results from holding back your messages (#232440)",
+    "fix(agents): preserve explicit reasoning clears across copied requests (#233764)",
+    "test(ios): observe the rendered chat cover during desktop reconnect (#234916)",
+    "fix: keep SSH sandboxes working when only one copy of the skills fits (#234870)",
+    "refactor(skills): run GitHub CI waiter checks without Python (#234860)",
+    "fix: settle finalized background commands read with process log (#234883)",
+    "fix(test): expect Opus 5.6 in System Agent first run (#234925)",
+    "fix: avoid false delivery failures when a final reply retry is refused (#234848)",
+    "fix(mcp): let mcp doctor resolve relative paths through symlinked directories (#232400)",
+    "fix(ui): start the app again after its import failed in Safari (#234198)",
+    "docs: restore release approval guidance (#234920)",
+    "fix(test): wait for both background results before checking their queue (#234909)",
+    "fix: let queued messages be reordered by dragging in the web chat (#234878)",
+    "fix(test): isolate the CLI installer Bash login profile (#234904)",
+    "fix: keep long tool results from Incognito chats off disk (#234877)",
+    "docs: explain how to re-enable Windows companion publishing (#234898)",
+    "refactor: share transcript reader lifetime and projection repair checks (#234897)",
+    "chore(ui): refresh control ui locales (#234908)",
+    "fix(ci): run bounded Git without a TypeScript loader (#234753)",
+    "fix(exec): keep local blobs out of fetches on older Git (#234874)",
+    "refactor: use one helper for missing files and one for optional real paths (#234869)",
+    "fix: keep long commands and answers inside question cards (#234222)",
+    "docs: clarify Docker release self-approval (#234881)",
+    "improve(test): keep compiler hooks out of timed card renders on Windows CI (#234875)",
+    "docs: diagnose Docker sandbox startup failures under AppArmor (#234855)",
+    "improve: speed up fork refusal recovery tests for PR merges",
+    "fix: show the model why a tool failed, not a huge error dump (#234757)",
+    "refactor(discord): simplify response setup in offline playback tests (#234777)",
+    "test(infra): count only restart warnings during intent cleanup (#234851)"
+  ],
+  "feature_items": [
+    "New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]",
+    "Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]",
+    "feat(matrix): react when a message joins a running task (#234815)",
+    "feat(slack): show a 👍 when your message joins the running task (#234802)",
+    "feat(whatsapp): show when a message joined the running task (#234799)",
+    "feat(signal): show when a message joined the running task (#234804)",
+    "feat(discord): show when a message joined the running task (#234798)",
+    "feat(gateway): recreate Docker sandboxes while the Gateway runs (#230997)",
+    "feat: preview workspace files with installed viewer plugins (#234610)",
+    "feat(sandbox): run standalone Node skills in the default image (#234571)",
+    "feat: find and manage devices, people and invites from a short Remote access list (#234323)",
+    "improve(ios): keep New Chat, Search and chat actions within reach on a folded iPhone Duo (#234174)",
+    "feat: sign in to saved SSH machines with a password or private key (#233914)",
+    "feat: open plugin panels and answer in chat from the iPhone Dashboard (#233969)",
+    "feat: let a trusted agent message chats the owner can write to (#231516)"
+  ],
+  "fix_items": [
+    "fix(doctor): point bundled discovery guidance at machine state (#234967)",
+    "fix(doctor): target the selected profile in missing-key memory search steps (#234994)",
+    "fix: keep the start of a job error beside a long final status (#234968)",
+    "fix: show a way out when two profiles share one OpenClaw installation (#234937)",
+    "fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)",
+    "fix(cli): keep the selected profile or container in plugin path repair hints (#234983)",
+    "fix: load tool artwork when you open the details in Chat (#234226)",
+    "fix(openshell): keep workspace root sorting private (#234972)",
+    "fix(test): make memory session retry timing deterministic (#234958)",
+    "fix: shorten errors from failed background MCP jobs (#234879)",
+    "fix: stop empty Claude thinking steps from filling chat history pages (#232617)",
+    "fix(ui): keep Latest at the bottom when chat rows grow mid-scroll (#234917)",
+    "fix(codex): authorize canonical copy sources (#233655)",
+    "fix: let an owner's automations use nodes, portal and other owner tools (#232318)",
+    "fix: stop background results from holding back your messages (#232440)",
+    "fix(agents): preserve explicit reasoning clears across copied requests (#233764)",
+    "fix: keep SSH sandboxes working when only one copy of the skills fits (#234870)",
+    "fix: settle finalized background commands read with process log (#234883)",
+    "fix(test): expect Opus 5.6 in System Agent first run (#234925)",
+    "fix: avoid false delivery failures when a final reply retry is refused (#234848)",
+    "fix(mcp): let mcp doctor resolve relative paths through symlinked directories (#232400)",
+    "fix(ui): start the app again after its import failed in Safari (#234198)",
+    "fix(test): wait for both background results before checking their queue (#234909)",
+    "fix: let queued messages be reordered by dragging in the web chat (#234878)",
+    "fix(test): isolate the CLI installer Bash login profile (#234904)",
+    "fix: keep long tool results from Incognito chats off disk (#234877)",
+    "fix(ci): run bounded Git without a TypeScript loader (#234753)",
+    "fix(exec): keep local blobs out of fetches on older Git (#234874)",
+    "fix: keep long commands and answers inside question cards (#234222)",
+    "fix: show the model why a tool failed, not a huge error dump (#234757)"
+  ],
+  "top_scopes": [
+    {
+      "scope": "fix",
+      "count": 79
+    },
+    {
+      "scope": "test",
+      "count": 30
+    },
+    {
+      "scope": "ci",
+      "count": 18
+    },
+    {
+      "scope": "ui",
+      "count": 16
+    },
+    {
+      "scope": "improve",
+      "count": 14
+    },
+    {
+      "scope": "refactor",
+      "count": 13
+    },
+    {
+      "scope": "gateway",
+      "count": 13
+    },
+    {
+      "scope": "cli",
+      "count": 11
+    },
+    {
+      "scope": "docs",
+      "count": 11
+    },
+    {
+      "scope": "ios",
+      "count": 11
+    },
+    {
+      "scope": "agents",
+      "count": 10
+    },
+    {
+      "scope": "update",
+      "count": 9
+    },
+    {
+      "scope": "doctor",
+      "count": 6
+    },
+    {
+      "scope": "chore",
+      "count": 5
+    },
+    {
+      "scope": "plugins",
+      "count": 5
+    }
+  ]
+}

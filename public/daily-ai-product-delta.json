@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T01:33:11+08:00",
+  "generatedAt": "2026-12-29T05:44:43+08:00",
   "timezone": "Asia/Shanghai",
   "requestedWindow": {
-    "start_local": "2026-12-27T01:33:11+08:00",
-    "end_local": "2026-12-28T01:33:11+08:00"
+    "start_local": "2026-12-28T05:44:43+08:00",
+    "end_local": "2026-12-29T05:44:43+08:00"
   },
   "note": "OpenClaw is currently the only true daily 24-hour feed. The other five products still expose the latest official dated update window until their collectors are automated.",
   "summary": {
@@ -22,25 +22,25 @@
         "is_live_24h": true,
         "note": "True rolling 24-hour delta refreshed daily at 20:00 Asia/Shanghai."
       },
-      "generatedAt": "2026-12-28T01:32:54.657421+08:00",
+      "generatedAt": "2026-12-29T05:44:20.953923+08:00",
       "window": {
-        "start_local": "2026-12-27T01:32:54.657421+08:00",
-        "end_local": "2026-12-28T01:32:54.657421+08:00",
-        "start_utc": "2026-12-26T17:32:54Z",
-        "end_utc": "2026-12-27T17:32:54Z"
+        "start_local": "2026-12-28T05:44:20.953923+08:00",
+        "end_local": "2026-12-29T05:44:20.953923+08:00",
+        "start_utc": "2026-12-27T21:44:20Z",
+        "end_utc": "2026-12-28T21:44:20Z"
       },
       "meta": [
         {
           "label": "窗口",
-          "value": "2026-12-27 至 2026-12-28"
+          "value": "2026-12-28 至 2026-12-29"
         },
         {
           "label": "GitHub 增量",
-          "value": "381 commits / 0 releases"
+          "value": "343 commits / 4 releases"
         },
         {
           "label": "最近 push",
-          "value": "2026-12-27"
+          "value": "2026-12-28"
         },
         {
           "label": "来源",
@@ -52,57 +52,86 @@
         }
       ],
       "featureItems": [
-        "feat(ios): let people drag screenshots into the chat message box (#234133)",
-        "feat(macos): show unread sessions on the Dock icon (#224374)",
-        "feat(ios): put sidebar actions and pages in the iPhone Duo side rail (#233965)",
-        "feat: let a command run without the secret proxy so it can outlive a Gateway restart (#233887)",
-        "feat(ios): keep queued messages above the composer, out of the transcript (#220696)",
-        "feat(ios): keep the chat open beside widgets, code and diagrams on iPhone Duo (#233651)",
-        "feat: find archived chats by message and rank closer word matches first (#233563)",
-        "feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile (#233485)"
+        "New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]",
+        "Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]",
+        "feat(matrix): react when a message joins a running task (#234815)",
+        "feat(slack): show a 👍 when your message joins the running task (#234802)",
+        "feat(whatsapp): show when a message joined the running task (#234799)",
+        "feat(signal): show when a message joined the running task (#234804)",
+        "feat(discord): show when a message joined the running task (#234798)",
+        "feat(gateway): recreate Docker sandboxes while the Gateway runs (#230997)"
       ],
       "fixItems": [
-        "fix: keep Skill Workshop scripts executable after Undo (#234082)",
-        "fix: find older chat messages when refining a CJK search (#234088)",
-        "perf(sessions): snapshot current worker entries without intermediate arrays (#234156)",
-        "fix: show saved chat messages while Details loads",
-        "fix: keep replies going when an account runs out of quota (#234040)",
-        "fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)",
-        "fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)",
-        "fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)"
+        "fix(doctor): point bundled discovery guidance at machine state (#234967)",
+        "fix(doctor): target the selected profile in missing-key memory search steps (#234994)",
+        "fix: keep the start of a job error beside a long final status (#234968)",
+        "fix: show a way out when two profiles share one OpenClaw installation (#234937)",
+        "fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)",
+        "fix(cli): keep the selected profile or container in plugin path repair hints (#234983)",
+        "fix: load tool artwork when you open the details in Chat (#234226)",
+        "fix(openshell): keep workspace root sorting private (#234972)"
       ],
-      "releases": [],
+      "releases": [
+        {
+          "tag_name": "v2026.12.24-beta.3",
+          "published_at": "2026-12-28T20:38:42Z",
+          "name": "openclaw 2026.12.24-beta.3",
+          "prerelease": true,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3"
+        },
+        {
+          "tag_name": "v2026.12.24-beta.2",
+          "published_at": "2026-12-28T19:23:37Z",
+          "name": "openclaw 2026.12.24-beta.2",
+          "prerelease": true,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2"
+        },
+        {
+          "tag_name": "v2026.12.22",
+          "published_at": "2026-12-28T05:32:38Z",
+          "name": "openclaw 2026.12.22",
+          "prerelease": false,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
+        },
+        {
+          "tag_name": "v2026.11.35",
+          "published_at": "2026-12-28T20:28:40Z",
+          "name": "openclaw 2026.11.35",
+          "prerelease": false,
+          "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35"
+        }
+      ],
       "topScopes": [
         {
           "scope": "fix",
-          "count": 126
-        },
-        {
-          "scope": "ui",
-          "count": 28
-        },
-        {
-          "scope": "ci",
-          "count": 22
-        },
-        {
-          "scope": "ios",
-          "count": 21
-        },
-        {
-          "scope": "pr",
-          "count": 15
-        },
-        {
-          "scope": "gateway",
-          "count": 12
+          "count": 79
         },
         {
           "scope": "test",
-          "count": 12
+          "count": 30
         },
         {
-          "scope": "i18n",
+          "scope": "ci",
+          "count": 18
+        },
+        {
+          "scope": "ui",
+          "count": 16
+        },
+        {
+          "scope": "improve",
+          "count": 14
+        },
+        {
+          "scope": "refactor",
+          "count": 13
+        },
+        {
+          "scope": "gateway",
+          "count": 13
+        },
+        {
+          "scope": "cli",
           "count": 11
         }
       ],

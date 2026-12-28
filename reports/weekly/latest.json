@@ -1,182 +1,210 @@
 {
-  "generated_at": "2026-12-28T01:32:54.657421+08:00",
+  "generated_at": "2026-12-29T05:44:20.953923+08:00",
   "window": {
-    "start_local": "2026-12-27T01:32:54.657421+08:00",
-    "end_local": "2026-12-28T01:32:54.657421+08:00",
-    "start_utc": "2026-12-26T17:32:54Z",
-    "end_utc": "2026-12-27T17:32:54Z"
+    "start_local": "2026-12-28T05:44:20.953923+08:00",
+    "end_local": "2026-12-29T05:44:20.953923+08:00",
+    "start_utc": "2026-12-27T21:44:20Z",
+    "end_utc": "2026-12-28T21:44:20Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 396920,
-    "forks": 83310,
-    "open_issues": 10313,
-    "pushed_at": "2026-12-27T17:31:46Z"
+    "stars": 396991,
+    "forks": 83302,
+    "open_issues": 10256,
+    "pushed_at": "2026-12-28T21:44:13Z"
   },
-  "releases_in_window": [],
-  "commit_count": 381,
+  "releases_in_window": [
+    {
+      "tag_name": "v2026.12.24-beta.3",
+      "published_at": "2026-12-28T20:38:42Z",
+      "name": "openclaw 2026.12.24-beta.3",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3"
+    },
+    {
+      "tag_name": "v2026.12.24-beta.2",
+      "published_at": "2026-12-28T19:23:37Z",
+      "name": "openclaw 2026.12.24-beta.2",
+      "prerelease": true,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2"
+    },
+    {
+      "tag_name": "v2026.12.22",
+      "published_at": "2026-12-28T05:32:38Z",
+      "name": "openclaw 2026.12.22",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22"
+    },
+    {
+      "tag_name": "v2026.11.35",
+      "published_at": "2026-12-28T20:28:40Z",
+      "name": "openclaw 2026.11.35",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35"
+    }
+  ],
+  "commit_count": 343,
   "commit_headlines": [
-    "feat(ios): let people drag screenshots into the chat message box (#234133)",
-    "fix: keep Skill Workshop scripts executable after Undo (#234082)",
-    "fix: find older chat messages when refining a CJK search (#234088)",
-    "perf(sessions): snapshot current worker entries without intermediate arrays (#234156)",
-    "fix: show saved chat messages while Details loads",
-    "fix: keep replies going when an account runs out of quota (#234040)",
-    "refactor: share SQLite reader warmup across retirement tests (#234087)",
-    "fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)",
-    "fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)",
-    "fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)",
-    "feat(macos): show unread sessions on the Dock icon (#224374)",
-    "perf(sessions): skip private fact reads when notifying session listeners (#234146)",
-    "fix(sessions): use the same room settings for follow-up turns (#234111)",
-    "fix(ios): keep daily TestFlight builds on an approved version (#234131)",
-    "chore(i18n): refresh native locales (#234138)",
-    "revert: restore the sidebar icon for chat Panels in every layout (#234136)",
-    "fix: keep a node's saved proxy when reinstalling the service (#233987)",
-    "refactor(deep-research): share job test waits and mock responses (#234076)",
-    "fix(cli): report missing subcommands as JSON when --json is set (#233017)",
-    "fix: skip tool inventories for nameless chat activity (#234086)",
-    "improve: allocate less memory when refreshing session diffs (#234115)",
-    "fix(ios): keep the chat width fixed while the sidebar slides (#234102)",
-    "fix(doctor): warn that QQBot toolPolicy restricted blocks no tools (#234072)",
-    "fix: keep quoted chat messages in view when rows resize during a jump (#234119)",
-    "improve(ios): catch up sooner when you return to a chat (#233565)",
-    "fix: deliver background command results when a Claude CLI slot opens (#231430)",
-    "refactor(memory): share fixture setup in memory forget tests (#233982)",
-    "docs(onboarding): say automatic setup tries at most three detected connections (#233333)",
-    "perf(ios): skip chat updates when an event changes nothing (#234103)",
-    "fix(plugins): let non-admin plugin commands schedule their follow-up (#233832)",
-    "fix(ios): stop redrawing the open chat when other chats update (#234097)",
-    "fix: keep Send from turning into Stop when a chat draft is blocked",
-    "fix(gateway): retry reading queued messages during restart recovery (#234105)",
-    "fix: keep Claude CLI turns alive when one tool call returns many images (#234046)",
-    "fix(android): reconnect faster when the app reopens on a dead connection",
-    "test(ios): run desktop, tab and sidebar gesture suites hourly (#234094)",
-    "refactor(feishu): share monitor startup and shutdown in event tests (#232671)",
-    "chore(i18n): refresh native locales (#234099)",
-    "fix: show how many reconnect attempts a stopped channel made (#234063)",
-    "perf(gateway): reuse reverse membership when indexing session list rows (#234093)",
-    "fix: point to the base URL when a model server returns a web page (#233597)",
-    "fix: stop node reinstalls from silently switching a custom config file (#233487)",
-    "fix(ui): preserve Home reading position across split views (#234029)",
-    "fix(android): start new chats at the top level so they can be pinned",
-    "fix(android): stop an existing chat from opening as an empty new one (#232417)",
-    "perf(gateway): reuse the JSON and byte count from one session row lookup (#234084)",
-    "fix(android): show when a reply was stopped (#232244)",
-    "fix(android): auto-load older chat messages when scrolling up (#229370)",
-    "refactor: share single-plugin configuration in loader tests (#232570)",
-    "fix(database): let verify-preservation finish when an agent has a vector memory index (#234071)"
+    "fix(doctor): point bundled discovery guidance at machine state (#234967)",
+    "fix(doctor): target the selected profile in missing-key memory search steps (#234994)",
+    "fix: keep the start of a job error beside a long final status (#234968)",
+    "docs(update): explain the database copies that update cleanup does not list (#234980)",
+    "fix: show a way out when two profiles share one OpenClaw installation (#234937)",
+    "fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)",
+    "fix(cli): keep the selected profile or container in plugin path repair hints (#234983)",
+    "fix: load tool artwork when you open the details in Chat (#234226)",
+    "docs: drop a wrong note about Incognito and remote workers (#234932)",
+    "chore: make the worktree tests reliable and a third faster (#234975)",
+    "improve(ci): share the private QA runtime across profile shards (#234944)",
+    "refactor(perf): use Node for offline session row churn tools (#234911)",
+    "fix(openshell): keep workspace root sorting private (#234972)",
+    "fix(test): make memory session retry timing deterministic (#234958)",
+    "docs: add OpenClaw 2026.12.22 patch release notes (#234943)",
+    "fix: shorten errors from failed background MCP jobs (#234879)",
+    "fix: stop empty Claude thinking steps from filling chat history pages (#232617)",
+    "refactor(perf): count retained run tools from saved snapshots with Node (#234865)",
+    "fix(ui): keep Latest at the bottom when chat rows grow mid-scroll (#234917)",
+    "fix(codex): authorize canonical copy sources (#233655)",
+    "fix: let an owner's automations use nodes, portal and other owner tools (#232318)",
+    "fix: stop background results from holding back your messages (#232440)",
+    "fix(agents): preserve explicit reasoning clears across copied requests (#233764)",
+    "test(ios): observe the rendered chat cover during desktop reconnect (#234916)",
+    "fix: keep SSH sandboxes working when only one copy of the skills fits (#234870)",
+    "refactor(skills): run GitHub CI waiter checks without Python (#234860)",
+    "fix: settle finalized background commands read with process log (#234883)",
+    "fix(test): expect Opus 5.6 in System Agent first run (#234925)",
+    "fix: avoid false delivery failures when a final reply retry is refused (#234848)",
+    "fix(mcp): let mcp doctor resolve relative paths through symlinked directories (#232400)",
+    "fix(ui): start the app again after its import failed in Safari (#234198)",
+    "docs: restore release approval guidance (#234920)",
+    "fix(test): wait for both background results before checking their queue (#234909)",
+    "fix: let queued messages be reordered by dragging in the web chat (#234878)",
+    "fix(test): isolate the CLI installer Bash login profile (#234904)",
+    "fix: keep long tool results from Incognito chats off disk (#234877)",
+    "docs: explain how to re-enable Windows companion publishing (#234898)",
+    "refactor: share transcript reader lifetime and projection repair checks (#234897)",
+    "chore(ui): refresh control ui locales (#234908)",
+    "fix(ci): run bounded Git without a TypeScript loader (#234753)",
+    "fix(exec): keep local blobs out of fetches on older Git (#234874)",
+    "refactor: use one helper for missing files and one for optional real paths (#234869)",
+    "fix: keep long commands and answers inside question cards (#234222)",
+    "docs: clarify Docker release self-approval (#234881)",
+    "improve(test): keep compiler hooks out of timed card renders on Windows CI (#234875)",
+    "docs: diagnose Docker sandbox startup failures under AppArmor (#234855)",
+    "improve: speed up fork refusal recovery tests for PR merges",
+    "fix: show the model why a tool failed, not a huge error dump (#234757)",
+    "refactor(discord): simplify response setup in offline playback tests (#234777)",
+    "test(infra): count only restart warnings during intent cleanup (#234851)"
   ],
   "feature_items": [
-    "feat(ios): let people drag screenshots into the chat message box (#234133)",
-    "feat(macos): show unread sessions on the Dock icon (#224374)",
-    "feat(ios): put sidebar actions and pages in the iPhone Duo side rail (#233965)",
-    "feat: let a command run without the secret proxy so it can outlive a Gateway restart (#233887)",
-    "feat(ios): keep queued messages above the composer, out of the transcript (#220696)",
-    "feat(ios): keep the chat open beside widgets, code and diagrams on iPhone Duo (#233651)",
-    "feat: find archived chats by message and rank closer word matches first (#233563)",
-    "feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile (#233485)",
-    "feat: keep saved automations up to date when you mention a change of plans (#232294)",
-    "feat(database): limit how many Doctor server recovery captures PostgreSQL keeps (#231576)",
-    "improve(ui): show only new requests on the Notifications badge (#233125)",
-    "feat(memory): let people who search past chats switch to Knowledge (#233587)",
-    "feat: offer reminders in chat when you mention a trip, deadline or price (#232209)",
-    "feat(tui): add screen reader mode (#185921)",
-    "feat(ios): show how each tool step ended and how long it took (#220239)",
-    "feat(knowledge): keep all-time chat learning caught up (#231651)"
+    "New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]",
+    "Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]",
+    "feat(matrix): react when a message joins a running task (#234815)",
+    "feat(slack): show a 👍 when your message joins the running task (#234802)",
+    "feat(whatsapp): show when a message joined the running task (#234799)",
+    "feat(signal): show when a message joined the running task (#234804)",
+    "feat(discord): show when a message joined the running task (#234798)",
+    "feat(gateway): recreate Docker sandboxes while the Gateway runs (#230997)",
+    "feat: preview workspace files with installed viewer plugins (#234610)",
+    "feat(sandbox): run standalone Node skills in the default image (#234571)",
+    "feat: find and manage devices, people and invites from a short Remote access list (#234323)",
+    "improve(ios): keep New Chat, Search and chat actions within reach on a folded iPhone Duo (#234174)",
+    "feat: sign in to saved SSH machines with a password or private key (#233914)",
+    "feat: open plugin panels and answer in chat from the iPhone Dashboard (#233969)",
+    "feat: let a trusted agent message chats the owner can write to (#231516)"
   ],
   "fix_items": [
-    "fix: keep Skill Workshop scripts executable after Undo (#234082)",
-    "fix: find older chat messages when refining a CJK search (#234088)",
-    "perf(sessions): snapshot current worker entries without intermediate arrays (#234156)",
-    "fix: show saved chat messages while Details loads",
-    "fix: keep replies going when an account runs out of quota (#234040)",
-    "fix(doctor): keep repairing sessions when a saved chat reference is damaged (#217527)",
-    "fix(gateway): stop repeating replayed chat in embedded Chat Completions follow-ups (#233916)",
-    "fix(codex): keep the chat's prompt cache when a helper returns its result (#233583)",
-    "perf(sessions): skip private fact reads when notifying session listeners (#234146)",
-    "fix(sessions): use the same room settings for follow-up turns (#234111)",
-    "fix(ios): keep daily TestFlight builds on an approved version (#234131)",
-    "fix: keep a node's saved proxy when reinstalling the service (#233987)",
-    "fix(cli): report missing subcommands as JSON when --json is set (#233017)",
-    "fix: skip tool inventories for nameless chat activity (#234086)",
-    "fix(ios): keep the chat width fixed while the sidebar slides (#234102)",
-    "fix(doctor): warn that QQBot toolPolicy restricted blocks no tools (#234072)",
-    "fix: keep quoted chat messages in view when rows resize during a jump (#234119)",
-    "fix: deliver background command results when a Claude CLI slot opens (#231430)",
-    "perf(ios): skip chat updates when an event changes nothing (#234103)",
-    "fix(plugins): let non-admin plugin commands schedule their follow-up (#233832)",
-    "fix(ios): stop redrawing the open chat when other chats update (#234097)",
-    "fix: keep Send from turning into Stop when a chat draft is blocked",
-    "fix(gateway): retry reading queued messages during restart recovery (#234105)",
-    "fix: keep Claude CLI turns alive when one tool call returns many images (#234046)",
-    "fix(android): reconnect faster when the app reopens on a dead connection",
-    "fix: show how many reconnect attempts a stopped channel made (#234063)",
-    "perf(gateway): reuse reverse membership when indexing session list rows (#234093)",
-    "fix: point to the base URL when a model server returns a web page (#233597)",
-    "fix: stop node reinstalls from silently switching a custom config file (#233487)",
-    "fix(ui): preserve Home reading position across split views (#234029)"
+    "fix(doctor): point bundled discovery guidance at machine state (#234967)",
+    "fix(doctor): target the selected profile in missing-key memory search steps (#234994)",
+    "fix: keep the start of a job error beside a long final status (#234968)",
+    "fix: show a way out when two profiles share one OpenClaw installation (#234937)",
+    "fix(ci): keep Android screenshot and saved-selection commands reachable in Knip (#234884)",
+    "fix(cli): keep the selected profile or container in plugin path repair hints (#234983)",
+    "fix: load tool artwork when you open the details in Chat (#234226)",
+    "fix(openshell): keep workspace root sorting private (#234972)",
+    "fix(test): make memory session retry timing deterministic (#234958)",
+    "fix: shorten errors from failed background MCP jobs (#234879)",
+    "fix: stop empty Claude thinking steps from filling chat history pages (#232617)",
+    "fix(ui): keep Latest at the bottom when chat rows grow mid-scroll (#234917)",
+    "fix(codex): authorize canonical copy sources (#233655)",
+    "fix: let an owner's automations use nodes, portal and other owner tools (#232318)",
+    "fix: stop background results from holding back your messages (#232440)",
+    "fix(agents): preserve explicit reasoning clears across copied requests (#233764)",
+    "fix: keep SSH sandboxes working when only one copy of the skills fits (#234870)",
+    "fix: settle finalized background commands read with process log (#234883)",
+    "fix(test): expect Opus 5.6 in System Agent first run (#234925)",
+    "fix: avoid false delivery failures when a final reply retry is refused (#234848)",
+    "fix(mcp): let mcp doctor resolve relative paths through symlinked directories (#232400)",
+    "fix(ui): start the app again after its import failed in Safari (#234198)",
+    "fix(test): wait for both background results before checking their queue (#234909)",
+    "fix: let queued messages be reordered by dragging in the web chat (#234878)",
+    "fix(test): isolate the CLI installer Bash login profile (#234904)",
+    "fix: keep long tool results from Incognito chats off disk (#234877)",
+    "fix(ci): run bounded Git without a TypeScript loader (#234753)",
+    "fix(exec): keep local blobs out of fetches on older Git (#234874)",
+    "fix: keep long commands and answers inside question cards (#234222)",
+    "fix: show the model why a tool failed, not a huge error dump (#234757)"
   ],
   "top_scopes": [
     {
       "scope": "fix",
-      "count": 126
-    },
-    {
-      "scope": "ui",
-      "count": 28
-    },
-    {
-      "scope": "ci",
-      "count": 22
-    },
-    {
-      "scope": "ios",
-      "count": 21
-    },
-    {
-      "scope": "pr",
-      "count": 15
-    },
-    {
-      "scope": "gateway",
-      "count": 12
+      "count": 79
     },
     {
       "scope": "test",
-      "count": 12
+      "count": 30
     },
     {
-      "scope": "i18n",
-      "count": 11
+      "scope": "ci",
+      "count": 18
     },
     {
-      "scope": "android",
-      "count": 9
+      "scope": "ui",
+      "count": 16
     },
     {
       "scope": "improve",
-      "count": 8
+      "count": 14
     },
     {
-      "scope": "plugins",
-      "count": 7
+      "scope": "refactor",
+      "count": 13
     },
     {
-      "scope": "models",
-      "count": 5
+      "scope": "gateway",
+      "count": 13
+    },
+    {
+      "scope": "cli",
+      "count": 11
+    },
+    {
+      "scope": "docs",
+      "count": 11
+    },
+    {
+      "scope": "ios",
+      "count": 11
+    },
+    {
+      "scope": "agents",
+      "count": 10
+    },
+    {
+      "scope": "update",
+      "count": 9
+    },
+    {
+      "scope": "doctor",
+      "count": 6
     },
     {
       "scope": "chore",
       "count": 5
     },
     {
-      "scope": "update",
+      "scope": "plugins",
       "count": 5
-    },
-    {
-      "scope": "sessions",
-      "count": 4
     }
   ]
 }
