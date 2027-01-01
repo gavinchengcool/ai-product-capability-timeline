@@ -1,7 +1,7 @@
 # Daily AI Product Delta
 
-- Generated at: 2026-12-30T03:17:25+08:00
-- Requested window: 2026-12-29 to 2026-12-30
+- Generated at: 2027-01-02T03:09:06+08:00
+- Requested window: 2027-01-01 to 2027-01-02
 - Coverage: 6 products
 - Live 24h feeds: 1
 - Latest official wave snapshots: 5
@@ -10,31 +10,31 @@
 ## OpenClaw
 
 - Freshness: live_24h
-- Window: 2026-12-29 to 2026-12-30
-- Generated at: 2026-12-30T03:16:55.407336+08:00
-- 窗口: 2026-12-29 至 2026-12-30
-- GitHub 增量: 534 commits / 4 releases
-- 最近 push: 2026-12-29
+- Window: 2027-01-01 to 2027-01-02
+- Generated at: 2027-01-02T03:08:46.308897+08:00
+- 窗口: 2027-01-01 至 2027-01-02
+- GitHub 增量: 660 commits / 4 releases
+- 最近 push: 2027-01-01
 - 来源: GitHub releases / commits / merged PR
 - 自动化状态: 已接每天 20:00 自动刷新
 - Feature signals:
-  - New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]
-  - Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]
-  - feat: let users set operation timeouts, starting with automatic session titles
-  - feat: let automations stop themselves at a token budget (#234921)
-  - feat: start free during setup without an AI subscription (#231947)
-  - feat(ci): stage the POSIX Git owner from a pinned action (#234973)
-  - feat: keep your work running when you remove one of your devices (#234638)
-  - improve: guide new agents through the right opening question (#235287)
+  - **Before upgrading direct Gateway clients:** If your HTTP `/tools/invoke` or WebSocket `tools.invoke` client needs `sessions_create`, add it to `gateway.tools.allow` without removing existing entries. `sessions_spawn` is separate. If a new child needs both, allow both before spawning it; later changes do not lift saved restrictions. [Upgrade guide](https://docs.openclaw.ai/gateway/tools-invoke-http-api#upgrading-direct-session-clients). (#236499) Thanks @eleqtrizit. [v2027.1.1-beta.1]
+  - **Waiting messages.** Clients can reorder queued messages or use Stop to hold the existing queue across restarts. New messages can still run while the older ones wait. (#237798) (#238062) Thanks @obviyus. [v2027.1.1-beta.1]
+  - **Telegram.** Find commands and skills beyond the first 100 entries, stop a running task with a button and see whether a new message joined the task or went into the queue. (#232597) (#232910) (#233237) Thanks @obviyus. [v2027.1.1-beta.1]
+  - feat: let operators bound how long user turns wait for a Claude CLI session
+  - feat: let Linux operators count part of free swap toward the Claude CLI memory floor
+  - feat(models): support private Astra verbosity ancestors (#238583)
+  - feat: keep queued web chat messages in the Gateway instead of the browser (#238363)
+  - feat: let operators pin the Claude CLI live-session cap
 - Fixes and constraints:
-  - fix(linux): keep Quick Chat compact on first open and fit reply widgets (#235769)
-  - fix(agents): preserve earlier files when a host delete targets a directory (#235788)
-  - fix: keep ChatGPT prompt caching and Code Mode with configured model limits (#235689)
-  - fix: stop doctor from flagging a paired Mac's working device auth (#230277)
-  - fix: stop logging a naming failure when the Gateway closes (#235742)
-  - fix: stop Doctor asking agents with memory turned off to install a memory system (#226436)
-  - fix(ci): skip unused npm lookups in installer smoke tests (#235754)
-  - fix(android): keep brief gateway drops from covering the chat (#233448)
+  - fix(gateway): keep chats started by an automation in a chat running (#238592)
+  - fix(update): preview going back by what the older version can read (#238638)
+  - fix(ui): keep the text of a copied automation when you leave the editor (#238654)
+  - fix: owners keep their tools in a group's helper chats (#238588)
+  - fix(codex): deliver command results when a subagent pauses in the same step (#238525)
+  - fix: resume a chat after a crash when a plugin checks each message (#238081)
+  - fix: show the new order of waiting messages in every open window (#238637)
+  - fix: keep your Gateway's accent color on Android when the connection drops (#237500)
 - Note: 每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。
 
 ## ChatGPT

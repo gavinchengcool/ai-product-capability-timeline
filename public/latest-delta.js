@@ -1,120 +1,120 @@
 window.OPENCLAW_LATEST_DELTA = {
-  "generatedAt": "2026-12-30T03:16:55.407336+08:00",
+  "generatedAt": "2027-01-02T03:08:46.308897+08:00",
   "window": {
-    "start_local": "2026-12-29T03:16:55.407336+08:00",
-    "end_local": "2026-12-30T03:16:55.407336+08:00",
-    "start_utc": "2026-12-28T19:16:55Z",
-    "end_utc": "2026-12-29T19:16:55Z"
+    "start_local": "2027-01-01T03:08:46.308897+08:00",
+    "end_local": "2027-01-02T03:08:46.308897+08:00",
+    "start_utc": "2026-12-31T19:08:46Z",
+    "end_utc": "2027-01-01T19:08:46Z"
   },
   "repo": {
     "slug": "openclaw/openclaw",
-    "stars": 397027,
-    "forks": 83301,
-    "open_issues": 10168,
-    "pushed_at": "2026-12-29T19:16:35Z"
+    "stars": 397247,
+    "forks": 83365,
+    "open_issues": 10123,
+    "pushed_at": "2027-01-01T19:08:26Z"
   },
   "summary": {
-    "commitCount": 534,
+    "commitCount": 660,
     "releaseCount": 4,
-    "stableReleaseCount": 2,
-    "betaReleaseCount": 2,
-    "stars": 397027,
-    "forks": 83301,
-    "openIssues": 10168
+    "stableReleaseCount": 3,
+    "betaReleaseCount": 1,
+    "stars": 397247,
+    "forks": 83365,
+    "openIssues": 10123
   },
   "releases": [
     {
-      "tag_name": "v2026.12.23",
-      "published_at": "2026-12-29T06:20:53Z",
-      "name": "openclaw 2026.12.23",
-      "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23"
-    },
-    {
-      "tag_name": "v2026.12.24-beta.3",
-      "published_at": "2026-12-28T20:38:42Z",
-      "name": "openclaw 2026.12.24-beta.3",
+      "tag_name": "v2027.1.1-beta.1",
+      "published_at": "2027-01-01T12:19:28Z",
+      "name": "openclaw 2027.1.1-beta.1",
       "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1"
     },
     {
-      "tag_name": "v2026.12.24-beta.2",
-      "published_at": "2026-12-28T19:23:37Z",
-      "name": "openclaw 2026.12.24-beta.2",
-      "prerelease": true,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2"
-    },
-    {
-      "tag_name": "v2026.11.35",
-      "published_at": "2026-12-28T20:28:40Z",
-      "name": "openclaw 2026.11.35",
+      "tag_name": "v2026.12.27",
+      "published_at": "2027-01-01T15:43:47Z",
+      "name": "openclaw 2026.12.27",
       "prerelease": false,
-      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35"
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.27"
+    },
+    {
+      "tag_name": "v2026.12.26",
+      "published_at": "2027-01-01T05:54:53Z",
+      "name": "openclaw 2026.12.26",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.26"
+    },
+    {
+      "tag_name": "v2026.11.36",
+      "published_at": "2026-12-31T22:33:07Z",
+      "name": "openclaw 2026.11.36",
+      "prerelease": false,
+      "html_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36"
     }
   ],
   "featureItems": [
-    "New A2A routes take effect without a Gateway restart, and Linux plugin reloads detect edits even when file size stays the same. Fixes #232579. (#232605) (#234000) Thanks @kitiyeung, @VACInc, and @vincentkoc. [v2026.12.24-beta.3]",
-    "Abliteration adds Arlen-1 and Large Flash v2 without changing your default model. (#231675) Authored by @steipete. Thanks @jogunox. [v2026.11.35]",
-    "feat: let users set operation timeouts, starting with automatic session titles",
-    "feat: let automations stop themselves at a token budget (#234921)",
-    "feat: start free during setup without an AI subscription (#231947)",
-    "feat(ci): stage the POSIX Git owner from a pinned action (#234973)",
-    "feat: keep your work running when you remove one of your devices (#234638)",
-    "improve: guide new agents through the right opening question (#235287)"
+    "**Before upgrading direct Gateway clients:** If your HTTP `/tools/invoke` or WebSocket `tools.invoke` client needs `sessions_create`, add it to `gateway.tools.allow` without removing existing entries. `sessions_spawn` is separate. If a new child needs both, allow both before spawning it; later changes do not lift saved restrictions. [Upgrade guide](https://docs.openclaw.ai/gateway/tools-invoke-http-api#upgrading-direct-session-clients). (#236499) Thanks @eleqtrizit. [v2027.1.1-beta.1]",
+    "**Waiting messages.** Clients can reorder queued messages or use Stop to hold the existing queue across restarts. New messages can still run while the older ones wait. (#237798) (#238062) Thanks @obviyus. [v2027.1.1-beta.1]",
+    "**Telegram.** Find commands and skills beyond the first 100 entries, stop a running task with a button and see whether a new message joined the task or went into the queue. (#232597) (#232910) (#233237) Thanks @obviyus. [v2027.1.1-beta.1]",
+    "feat: let operators bound how long user turns wait for a Claude CLI session",
+    "feat: let Linux operators count part of free swap toward the Claude CLI memory floor",
+    "feat(models): support private Astra verbosity ancestors (#238583)",
+    "feat: keep queued web chat messages in the Gateway instead of the browser (#238363)",
+    "feat: let operators pin the Claude CLI live-session cap"
   ],
   "fixItems": [
-    "fix(linux): keep Quick Chat compact on first open and fit reply widgets (#235769)",
-    "fix(agents): preserve earlier files when a host delete targets a directory (#235788)",
-    "fix: keep ChatGPT prompt caching and Code Mode with configured model limits (#235689)",
-    "fix: stop doctor from flagging a paired Mac's working device auth (#230277)",
-    "fix: stop logging a naming failure when the Gateway closes (#235742)",
-    "fix: stop Doctor asking agents with memory turned off to install a memory system (#226436)",
-    "fix(ci): skip unused npm lookups in installer smoke tests (#235754)",
-    "fix(android): keep brief gateway drops from covering the chat (#233448)"
+    "fix(gateway): keep chats started by an automation in a chat running (#238592)",
+    "fix(update): preview going back by what the older version can read (#238638)",
+    "fix(ui): keep the text of a copied automation when you leave the editor (#238654)",
+    "fix: owners keep their tools in a group's helper chats (#238588)",
+    "fix(codex): deliver command results when a subagent pauses in the same step (#238525)",
+    "fix: resume a chat after a crash when a plugin checks each message (#238081)",
+    "fix: show the new order of waiting messages in every open window (#238637)",
+    "fix: keep your Gateway's accent color on Android when the connection drops (#237500)"
   ],
   "topScopes": [
     {
       "scope": "fix",
-      "count": 157
-    },
-    {
-      "scope": "test",
-      "count": 44
+      "count": 261
     },
     {
       "scope": "ui",
-      "count": 34
-    },
-    {
-      "scope": "ci",
-      "count": 28
-    },
-    {
-      "scope": "agents",
-      "count": 20
-    },
-    {
-      "scope": "cli",
-      "count": 19
+      "count": 41
     },
     {
       "scope": "docs",
-      "count": 15
+      "count": 32
+    },
+    {
+      "scope": "agents",
+      "count": 28
+    },
+    {
+      "scope": "ios",
+      "count": 28
+    },
+    {
+      "scope": "test",
+      "count": 27
+    },
+    {
+      "scope": "cli",
+      "count": 18
     },
     {
       "scope": "gateway",
-      "count": 14
+      "count": 17
     }
   ],
   "headlineCommits": [
-    "fix(linux): keep Quick Chat compact on first open and fit reply widgets (#235769)",
-    "fix(agents): preserve earlier files when a host delete targets a directory (#235788)",
-    "fix: keep ChatGPT prompt caching and Code Mode with configured model limits (#235689)",
-    "fix: stop doctor from flagging a paired Mac's working device auth (#230277)",
-    "refactor(agents): skip unused controls and runtimes in tool search tests (#235687)",
-    "fix: stop logging a naming failure when the Gateway closes (#235742)",
-    "improve: show where trajectory cleanup stalls (#235766)",
-    "chore: let the setup revocation test finish on time (#235765)"
+    "fix(gateway): keep chats started by an automation in a chat running (#238592)",
+    "fix(update): preview going back by what the older version can read (#238638)",
+    "fix(ui): keep the text of a copied automation when you leave the editor (#238654)",
+    "fix: owners keep their tools in a group's helper chats (#238588)",
+    "fix(codex): deliver command results when a subagent pauses in the same step (#238525)",
+    "docs: explain registered project access for agents (#236987)",
+    "fix: resume a chat after a crash when a plugin checks each message (#238081)",
+    "fix: show the new order of waiting messages in every open window (#238637)"
   ],
   "note": "每天 20:00（Asia/Shanghai）自动刷新，展示最近 24 小时 GitHub 增量。"
 };
